@@ -64,7 +64,7 @@ public static class EditorMenuSwitch
     /// <summary>
     /// 「像素图导入设置」开关的切换菜单路径。
     /// </summary>
-    const string MENU_PIXEL_TEXTURE_SETTING = "Custom/菜单开关/像素图导入右键菜单";
+    const string MENU_PIXEL_TEXTURE_SETTING = "框架/菜单开关/像素图导入右键菜单";
 
     /// <summary>
     /// 菜单栏开关：切换「像素图导入设置」右键菜单的显隐。

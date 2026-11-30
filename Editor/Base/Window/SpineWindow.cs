@@ -27,7 +27,7 @@ public partial class SpineWindow : EditorWindow
     private GUIStyle sectionTitleStyle;
     private bool stylesInitialized;
 
-    [MenuItem("Custom/工具弹窗/Spine工具")]
+    [MenuItem("框架/工具弹窗/Spine工具")]
     static void Init()
     {
         var window = GetWindow<SpineWindow>();

@@ -22,7 +22,7 @@ public static class IconHelper
 
 public class BaseUICreateWindow : EditorWindow
 {
-    [MenuItem("Custom/工具弹窗/UI脚本创建")]
+    [MenuItem("框架/工具弹窗/UI脚本创建")]
     static void CreateWindows()
     {
         BaseUICreateWindow window = GetWindow<BaseUICreateWindow>();

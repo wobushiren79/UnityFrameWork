@@ -116,7 +116,7 @@ public class ImageResWindow : EditorWindow
     /// <summary>
     /// 创建窗口菜单项
     /// </summary>
-    [MenuItem("Custom/工具弹窗/图片资源处理")]
+    [MenuItem("框架/工具弹窗/图片资源处理")]
     static void CreateWindows()
     {
         var window = GetWindow<ImageResWindow>();

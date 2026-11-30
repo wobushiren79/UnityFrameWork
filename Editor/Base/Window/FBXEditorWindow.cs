@@ -9,7 +9,7 @@ using UnityEngine;
 /// </summary>
 public class FBXEditorWindow : EditorWindow
 {
-    [MenuItem("Custom/工具弹窗/FBX处理")]
+    [MenuItem("框架/工具弹窗/FBX处理")]
     static void CreateWindows()
     {
         var window = GetWindowWithRect<FBXEditorWindow>(new Rect(0, 0, 400, 200));

@@ -22,7 +22,7 @@ public class MVCEditorWindow : EditorWindow
     protected string mvcServicePath = "Assets/Scripts/MVC/Service";
     protected bool showPathSettings = false;
 
-    [MenuItem("Custom/工具弹窗/创建数据模块")]
+    [MenuItem("框架/工具弹窗/创建数据模块")]
     static void CreateWindows()
     {
         var window = GetWindow<MVCEditorWindow>("创建数据模块");

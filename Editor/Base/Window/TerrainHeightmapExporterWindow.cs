@@ -26,7 +26,7 @@ public class TerrainHeightmapExporterWindow : EditorWindow
 
     #region 生命周期(窗口)
     /// <summary>打开地形高度图导出器窗口</summary>
-    [MenuItem("Custom/工具弹窗/地形高度图导出")]
+    [MenuItem("框架/工具弹窗/地形高度图导出")]
     public static void ShowWindow()
     {
         var window = GetWindow<TerrainHeightmapExporterWindow>("地形高度图导出");

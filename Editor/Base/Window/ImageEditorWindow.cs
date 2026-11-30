@@ -26,7 +26,7 @@ public class ImageEditorWindow : EditorWindow
 
     private Vector2 _scrollPosition;
 
-    [MenuItem("Custom/工具弹窗/图片处理")]
+    [MenuItem("框架/工具弹窗/图片处理")]
     static void CreateWindows()
     {
         var window = GetWindow<ImageEditorWindow>();

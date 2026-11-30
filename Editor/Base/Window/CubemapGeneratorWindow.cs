@@ -64,7 +64,7 @@ public class CubemapGeneratorWindow : EditorWindow
     private bool showFaces = true;
     private Vector2 scrollPos;
 
-    [MenuItem("Custom/工具弹窗/Cubemap生成器")]
+    [MenuItem("框架/工具弹窗/Cubemap生成器")]
     public static void ShowWindow()
     {
         var window = GetWindow<CubemapGeneratorWindow>("Cubemap生成器");

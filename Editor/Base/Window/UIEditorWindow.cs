@@ -12,7 +12,7 @@ using TMPro;
 public class UIEditorWindow : EditorWindow
 {
     // 菜单项
-    [MenuItem("Custom/工具弹窗/字体处理")]
+    [MenuItem("框架/工具弹窗/字体处理")]
     public static void Open()
     {
         GetWindow<UIEditorWindow>("字体处理工具");

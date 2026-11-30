@@ -34,7 +34,7 @@ public class PlaneMeshGeneratorWindow : EditorWindow
 
     #region 生命周期(窗口)
     /// <summary>打开细分平面网格生成器窗口</summary>
-    [MenuItem("Custom/工具弹窗/细分平面网格生成器")]
+    [MenuItem("框架/工具弹窗/细分平面网格生成器")]
     public static void ShowWindow()
     {
         var window = GetWindow<PlaneMeshGeneratorWindow>("细分平面网格生成器");

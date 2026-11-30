@@ -23,7 +23,7 @@ public class ExcelEditorWindow : EditorWindow
     /// 菜单项：在 Unity 菜单栏创建"处理 Excel"入口
     /// 路径：Custom/工具弹窗/处理 Excel
     /// </summary>
-    [MenuItem("Custom/工具弹窗/处理 Excel")]
+    [MenuItem("框架/工具弹窗/处理 Excel")]
     private static void CreateWindow()
     {
         var window = EditorWindow.GetWindow<ExcelEditorWindow>();

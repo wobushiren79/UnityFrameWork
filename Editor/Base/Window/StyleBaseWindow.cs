@@ -51,7 +51,7 @@ public class StyleBaseWindow : EditorWindow
     };
     private const string CATEGORY_OTHER = "其他";
 
-    [MenuItem("Custom/工具弹窗/样式预览工具")]
+    [MenuItem("框架/工具弹窗/样式预览工具")]
     static void CreateWindows()
     {
         var window = GetWindow<StyleBaseWindow>();

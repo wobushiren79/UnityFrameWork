@@ -74,7 +74,7 @@ public class ProjectAssetCollectorWindow : EditorWindow
     private bool stylesInitialized = false;
 
     // --- 窗口初始化 ---
-    [MenuItem("Custom/工具弹窗/资源收藏夹")]
+    [MenuItem("框架/工具弹窗/资源收藏夹")]
     public static void ShowWindow()
     {
         var window = GetWindow<ProjectAssetCollectorWindow>("资源收藏夹");

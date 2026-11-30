@@ -10,7 +10,7 @@ public class SpineEditor : Editor
     // public static string pathSkeletonData = "Assets/LoadResources/Spine";
     // public static string shaderName = "Universal Render Pipeline/Spine/Sprite";
 
-    // [MenuItem("Custom/Spine/设置所有资源")]
+    // [MenuItem("框架/Spine/设置所有资源")]
     // public static void SpineAllInit()
     // {
     //     SpineInit(pathSkeletonData);
@@ -88,7 +88,7 @@ public class SpineEditor : Editor
     //     LogUtil.Log($"初始化完成");
     // }
 
-    // //[MenuItem("Custom/Spine/修改版号")]
+    // //[MenuItem("框架/Spine/修改版号")]
     // public static void SpineChangeVersion()
     // {
     //     Object obj = Selection.activeObject;

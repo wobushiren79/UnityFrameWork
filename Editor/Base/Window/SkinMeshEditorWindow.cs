@@ -3,7 +3,7 @@ using UnityEngine;
 
 public class SkinMeshEditorWindow : EditorWindow
 {
-    [MenuItem("Custom/工具弹窗/创建蒙皮Mesh")]
+    [MenuItem("框架/工具弹窗/创建蒙皮Mesh")]
     public static void Open()
     {
         EditorWindow.GetWindow(typeof(SkinMeshEditorWindow));

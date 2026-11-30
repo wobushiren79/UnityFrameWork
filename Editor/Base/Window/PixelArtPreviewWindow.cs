@@ -74,7 +74,7 @@ public class PixelArtPreviewWindow : EditorWindow
     /// <summary>
     /// 打开像素图预览工具窗口
     /// </summary>
-    [MenuItem("Custom/工具弹窗/像素图预览工具")]
+    [MenuItem("框架/工具弹窗/像素图预览工具")]
     public static void ShowWindow()
     {
         var window = GetWindow<PixelArtPreviewWindow>("像素图预览");

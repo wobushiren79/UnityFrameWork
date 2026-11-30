@@ -7,7 +7,7 @@ using System.Linq;
 
 public class AnimEditor : Editor
 {
-    [MenuItem("Custom/Anim/CreateAnim 10张每秒 Render")]
+    [MenuItem("框架/Anim/CreateAnim 10张每秒 Render")]
     public static void CreateAnim10sForSR()
     {
         Object obj = Selection.activeObject;
@@ -22,7 +22,7 @@ public class AnimEditor : Editor
         CreateAnimForImage(tex2d, path, 10);
     }
 
-    [MenuItem("Custom/Anim/CreateAnim 10张每秒 UI")]
+    [MenuItem("框架/Anim/CreateAnim 10张每秒 UI")]
     public static void CreateAnim10sForImage()
     {
         Object obj = Selection.activeObject;

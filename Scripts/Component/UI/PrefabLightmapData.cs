@@ -108,7 +108,7 @@ public class PrefabLightmapData : MonoBehaviour
     }
 
 #if UNITY_EDITOR
-    [MenuItem("Custom/Light/更新场景中的光照贴图")]
+    [MenuItem("框架/Light/更新场景中的光照贴图")]
     static void UpdateLightmaps()
     {
         PrefabLightmapData[] prefabs = FindObjectsByType<PrefabLightmapData>(FindObjectsSortMode.None);
@@ -121,7 +121,7 @@ public class PrefabLightmapData : MonoBehaviour
         Debug.Log("Prefab lightmaps updated");
     }
 
-    [MenuItem("Custom/Light/烘培场景并设置相关参数")]
+    [MenuItem("框架/Light/烘培场景并设置相关参数")]
     static void GenerateLightmapInfo()
     {
         Debug.ClearDeveloperConsole();

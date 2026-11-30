@@ -13,7 +13,7 @@ public class AddressableWindow : EditorWindow
         AddressableUtil.AddCallBackForAssetChange(HandleForAssetChange);
     }
 
-    [MenuItem("Custom/工具弹窗/资源Addressable")]
+    [MenuItem("框架/工具弹窗/资源Addressable")]
     static void CreateWindows()
     {
         var window = GetWindow<AddressableWindow>();

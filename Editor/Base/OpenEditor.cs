@@ -8,7 +8,7 @@ using UnityEngine.UIElements;
 
 public class OpenEditor : Editor
 {
-    [MenuItem("Custom/Open/使用Notepad++打开文件", false, 1)]
+    [MenuItem("框架/Open/使用Notepad++打开文件", false, 1)]
     static void OpenByNotepadPP()
     {
         if (Selection.objects.Length != 1)//由于文本文件不属于GameObject类型，因此这里使用Selection.gameObjects是无法获取选择的文本文件的
@@ -31,7 +31,7 @@ public class OpenEditor : Editor
         Process.Start("notepad++.exe", path);//使用notepad++打开，需要机器安装了该软件
     }
 
-    [MenuItem("Custom/Open/打开存档路径")]
+    [MenuItem("框架/Open/打开存档路径")]
     static void OpenPersistantPath()
     {
         string path = Application.persistentDataPath;

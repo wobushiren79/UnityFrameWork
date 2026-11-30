@@ -22,7 +22,7 @@ public class AnimSearchWindow : EditorWindow
         public string subStateMachinePath;
     }
 
-    [MenuItem("Custom/工具弹窗/Animator搜索动画")]
+    [MenuItem("框架/工具弹窗/Animator搜索动画")]
     static void Init()
     {
         AnimSearchWindow window = GetWindow<AnimSearchWindow>("Animator动画搜索");

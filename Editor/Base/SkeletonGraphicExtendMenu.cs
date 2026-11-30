@@ -20,7 +20,7 @@ public static class SkeletonGraphicExtendMenu
     /// <summary>
     /// 批量把 UI 预制体中的 SkeletonGraphic 替换为 SkeletonGraphicExtend（换 m_Script，引用零改动）
     /// </summary>
-    [MenuItem("Custom/Spine/替换 SkeletonGraphic 为 SkeletonGraphicExtend")]
+    [MenuItem("框架/Spine/替换 SkeletonGraphic 为 SkeletonGraphicExtend")]
     static void ReplaceSkeletonGraphicInPrefabs()
     {
         if (!EditorUtility.DisplayDialog("替换 SkeletonGraphic",

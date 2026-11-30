@@ -18,7 +18,7 @@ namespace PixelDa
         /// <summary>
         /// 菜单项：Custom/AI/像素图生成
         /// </summary>
-        [MenuItem("Custom/AI/像素图生成")]
+        [MenuItem("框架/AI/像素图生成")]
         private static void OpenWindow()
         {
             var window = GetWindow<PixelDaEditorWindow>();

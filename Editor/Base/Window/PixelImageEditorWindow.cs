@@ -158,7 +158,7 @@ namespace PixelImageEditor
         #region 菜单项与窗口创建
 
         /// <summary>菜单项：打开像素图编辑器窗口。</summary>
-        [MenuItem("Custom/工具弹窗/像素图编辑器")]
+        [MenuItem("框架/工具弹窗/像素图编辑器")]
         public static void Open()
         {
             var win = GetWindow<PixelImageEditorWindow>("像素图编辑器");

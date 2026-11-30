@@ -33,7 +33,7 @@ public class SearchEditorWindow : EditorWindow
 {
     #region MenuItem
 
-    [MenuItem("Custom/工具弹窗/查找资源被哪些prefab引用")]
+    [MenuItem("框架/工具弹窗/查找资源被哪些prefab引用")]
     static void DoSearchRefrence()
     {
         OpenWindow();

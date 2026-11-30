@@ -9,7 +9,7 @@ public class NodeBaseEditorWindow : EditorWindow
 {
     private NodeBaseView nodeView;
 
-    [MenuItem("Custom/Node/NodeBaseEditor")]
+    [MenuItem("框架/Node/NodeBaseEditor")]
     public static void OpenWindow()
     {
         var window = GetWindow<NodeBaseEditorWindow>();
