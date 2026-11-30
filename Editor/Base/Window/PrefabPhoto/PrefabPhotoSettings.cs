@@ -18,6 +18,17 @@ public enum PrefabPhotoBackgroundMode
 }
 
 /// <summary>
+/// 预制照片的相机偏移方式
+/// </summary>
+public enum PrefabPhotoCameraOffsetMode
+{
+    /// <summary>相机原地看向偏移后的观察目标</summary>
+    LookAtTarget = 0,
+    /// <summary>相机与观察目标一起平移</summary>
+    TranslateCamera = 1
+}
+
+/// <summary>
 /// 预制照片工具的项目共享配置
 /// </summary>
 [Serializable]
@@ -43,9 +54,11 @@ public class PrefabPhotoSettings
     public Vector3 cameraAngles = new Vector3(20f, 30f, 0f);
     /// <summary>透视相机垂直 FOV</summary>
     public float fieldOfView = 30f;
-    /// <summary>自动取景留白倍率</summary>
+    /// <summary>自动取景缩放倍率，越小越靠近</summary>
     public float frameMargin = 1.2f;
-    /// <summary>相对包围盒中心的取景偏移</summary>
+    /// <summary>观察目标偏移时相机采用的行为</summary>
+    public PrefabPhotoCameraOffsetMode cameraOffsetMode = PrefabPhotoCameraOffsetMode.LookAtTarget;
+    /// <summary>相对包围盒中心的观察目标偏移</summary>
     public Vector3 targetOffset = Vector3.zero;
     /// <summary>方向光颜色</summary>
     public Color lightColor = Color.white;
@@ -150,7 +163,7 @@ public class PrefabPhotoSettings
         outputWidth = Mathf.Clamp(outputWidth, 1, MaxOutputSize);
         outputHeight = Mathf.Clamp(outputHeight, 1, MaxOutputSize);
         fieldOfView = Mathf.Clamp(fieldOfView, 1f, 120f);
-        frameMargin = Mathf.Clamp(frameMargin, 0.1f, 5f);
+        frameMargin = Mathf.Clamp(frameMargin, 0.05f, 5f);
         cameraAngles.x = Mathf.Clamp(cameraAngles.x, -90f, 90f);
         cameraAngles.y = Mathf.Repeat(cameraAngles.y, 360f);
         cameraAngles.z = Mathf.Clamp(cameraAngles.z, -180f, 180f);
@@ -159,6 +172,7 @@ public class PrefabPhotoSettings
         shadowStrength = Mathf.Clamp01(shadowStrength);
         gradientAngle = Mathf.Repeat(gradientAngle, 360f);
         if (!Enum.IsDefined(typeof(PrefabPhotoBackgroundMode), backgroundMode)) backgroundMode = PrefabPhotoBackgroundMode.Transparent;
+        if (!Enum.IsDefined(typeof(PrefabPhotoCameraOffsetMode), cameraOffsetMode)) cameraOffsetMode = PrefabPhotoCameraOffsetMode.LookAtTarget;
         lightColor.a = 1f;
         ambientColor.a = 1f;
         solidBackgroundColor.a = 1f;

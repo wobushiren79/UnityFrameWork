@@ -247,7 +247,10 @@ public class PrefabPhotoRenderer : IDisposable
         Vector3 right = rotation * Vector3.right;
         Vector3 up = rotation * Vector3.up;
         Vector3 forward = rotation * Vector3.forward;
-        Vector3 target = rendererBounds.center + settings.targetOffset;
+        Vector3 center = rendererBounds.center;
+        Vector3 target = center + settings.targetOffset;
+        bool lookAtTarget = settings.cameraOffsetMode == PrefabPhotoCameraOffsetMode.LookAtTarget;
+        Vector3 framingCenter = lookAtTarget ? center : target;
         float distance = 0.001f;
         for (int x = 0; x < 2; x++)
         {
@@ -258,7 +261,7 @@ public class PrefabPhotoRenderer : IDisposable
                     Vector3 corner = new Vector3(x == 0 ? rendererBounds.min.x : rendererBounds.max.x,
                         y == 0 ? rendererBounds.min.y : rendererBounds.max.y,
                         z == 0 ? rendererBounds.min.z : rendererBounds.max.z);
-                    Vector3 offset = corner - target;
+                    Vector3 offset = corner - framingCenter;
                     float depth = Vector3.Dot(offset, forward);
                     float distanceX = Mathf.Abs(Vector3.Dot(offset, right)) * settings.frameMargin / Mathf.Max(0.0001f, tanHorizontal) - depth;
                     float distanceY = Mathf.Abs(Vector3.Dot(offset, up)) * settings.frameMargin / Mathf.Max(0.0001f, tanVertical) - depth;
@@ -266,11 +269,27 @@ public class PrefabPhotoRenderer : IDisposable
                 }
             }
         }
-        previewCamera.transform.SetPositionAndRotation(target - forward * distance, rotation);
+        Vector3 cameraPosition = framingCenter - forward * distance;
+        Quaternion cameraRotation = rotation;
+        if (lookAtTarget && settings.targetOffset.sqrMagnitude > 0.000001f)
+        {
+            Vector3 lookDirection = target - cameraPosition;
+            if (lookDirection.sqrMagnitude > 0.000001f)
+            {
+                Quaternion unrolledRotation = Quaternion.Euler(settings.cameraAngles.x, settings.cameraAngles.y, 0f);
+                Vector3 direction = lookDirection.normalized;
+                Vector3 lookUp = unrolledRotation * Vector3.up;
+                if (Mathf.Abs(Vector3.Dot(direction, lookUp)) > 0.999f) lookUp = unrolledRotation * Vector3.right;
+                Quaternion lookRotation = Quaternion.LookRotation(direction, lookUp);
+                cameraRotation = lookRotation * Quaternion.Euler(0f, 0f, settings.cameraAngles.z);
+            }
+        }
+        previewCamera.transform.SetPositionAndRotation(cameraPosition, cameraRotation);
         previewCamera.fieldOfView = settings.fieldOfView;
         previewCamera.aspect = aspect;
-        previewCamera.nearClipPlane = Mathf.Max(0.001f, distance - radius * 1.05f);
-        previewCamera.farClipPlane = Mathf.Max(previewCamera.nearClipPlane + 0.01f, distance + radius * 1.05f + 0.01f);
+        float centerDepth = lookAtTarget ? Vector3.Dot(center - cameraPosition, cameraRotation * Vector3.forward) : distance;
+        previewCamera.nearClipPlane = Mathf.Max(0.001f, centerDepth - radius * 1.05f);
+        previewCamera.farClipPlane = Mathf.Max(previewCamera.nearClipPlane + 0.01f, centerDepth + radius * 1.05f + 0.01f);
         UniversalAdditionalCameraData cameraData = previewCamera.GetUniversalAdditionalCameraData();
         cameraData.renderShadows = settings.shadowsEnabled;
     }

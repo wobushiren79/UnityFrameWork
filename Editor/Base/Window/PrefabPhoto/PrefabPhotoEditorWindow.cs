@@ -190,8 +190,12 @@ public class PrefabPhotoEditorWindow : EditorWindow
         settings.cameraAngles.y = EditorGUILayout.Slider("偏航角", settings.cameraAngles.y, 0f, 360f);
         settings.cameraAngles.z = EditorGUILayout.Slider("滚转角", settings.cameraAngles.z, -180f, 180f);
         settings.fieldOfView = EditorGUILayout.Slider("FOV", settings.fieldOfView, 1f, 120f);
-        settings.frameMargin = EditorGUILayout.Slider("取景留白", settings.frameMargin, 0.5f, 2f);
-        settings.targetOffset = EditorGUILayout.Vector3Field("取景中心偏移", settings.targetOffset);
+        settings.frameMargin = EditorGUILayout.Slider("取景缩放（小=近）", settings.frameMargin, 0.05f, 3f);
+        string[] offsetOptions = { "局部观察点（相机原地转向）", "整体平移（旧方式）" };
+        settings.cameraOffsetMode = (PrefabPhotoCameraOffsetMode)EditorGUILayout.Popup("偏移方式", (int)settings.cameraOffsetMode, offsetOptions);
+        settings.targetOffset = EditorGUILayout.Vector3Field("观察目标偏移", settings.targetOffset);
+        if (settings.cameraOffsetMode == PrefabPhotoCameraOffsetMode.LookAtTarget)
+            EditorGUILayout.HelpBox("偏移只改变观察目标，相机位置不动；降低取景缩放可拉近局部。", MessageType.None);
     }
 
     /// <summary>
