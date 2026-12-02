@@ -3,6 +3,7 @@ using UnityEditor;
 using UnityEngine;
 using UnityEngine.Rendering;
 using UnityEngine.Rendering.Universal;
+using UnityEngine.VFX;
 
 /// <summary>
 /// 使用独立预览场景拍摄 Prefab，并负责所有临时渲染资源的生命周期
@@ -13,6 +14,17 @@ public class PrefabPhotoRenderer : IDisposable
 
     /// <summary>预览实例所在层</summary>
     private const int PreviewLayer = 30;
+    /// <summary>以 30 Hz 取样至 1.5 秒，给连续发射的粒子留出生成时间</summary>
+    private const uint VisualEffectSampleSteps = 45;
+    /// <summary>Unity 6 编辑器后台可能只派发编辑器回调，此入口可执行已排队的场景更新</summary>
+    private static readonly Action UpdateSceneIfNeeded = (Action)Delegate.CreateDelegate(
+        typeof(Action), typeof(EditorApplication), "UpdateSceneIfNeeded", false, false);
+    /// <summary>异步取样结束后通知窗口重绘</summary>
+    public event Action VisualEffectSampleCompleted;
+    /// <summary>提交粒子模拟时的引擎帧号</summary>
+    private int visualEffectRequestFrame = -1;
+    /// <summary>是否只有特效参与取景，需要在模拟后取得其实际边界</summary>
+    private bool useVisualEffectBounds;
     /// <summary>预览工具</summary>
     private PreviewRenderUtility previewUtility;
     /// <summary>当前 Prefab 临时实例</summary>
@@ -25,7 +37,10 @@ public class PrefabPhotoRenderer : IDisposable
     private GUIStyle previewBackgroundStyle;
 
     /// <summary>当前实例是否可以拍摄</summary>
-    public bool IsReady => previewUtility != null && previewContainer != null && hasRendererBounds;
+    public bool IsReady => previewUtility != null && previewContainer != null && hasRendererBounds && !IsSamplingVisualEffects;
+
+    /// <summary>临时副本是否正在等待 Unity 处理特效模拟</summary>
+    public bool IsSamplingVisualEffects => visualEffectRequestFrame >= 0;
 
     /// <summary>最近一次加载或拍摄错误</summary>
     public string LastError { get; private set; } = string.Empty;
@@ -35,7 +50,7 @@ public class PrefabPhotoRenderer : IDisposable
     #region 实例生命周期
 
     /// <summary>
-    /// 加载新的 Prefab 临时副本并建立独立预览环境
+    /// 加载新的 Prefab 临时副本，静态模型立即就绪，含 VFX 的副本先准备拍摄帧
     /// </summary>
     /// <param name="prefab">待拍摄 Prefab</param>
     /// <returns>是否加载成功</returns>
@@ -73,8 +88,9 @@ public class PrefabPhotoRenderer : IDisposable
             DisableInstanceBehaviours(model);
             previewContainer.SetActive(true);
             if (!model.activeSelf) model.SetActive(true);
-            hasRendererBounds = TryCalculateRendererBounds(previewContainer, out rendererBounds);
+            hasRendererBounds = TryCalculateRendererBounds(previewContainer, out rendererBounds, out useVisualEffectBounds);
             if (!hasRendererBounds) throw new InvalidOperationException("Prefab 中没有启用且可见的 Renderer");
+            QueueVisualEffectSample(model);
             return true;
         }
         catch (Exception ex)
@@ -102,18 +118,21 @@ public class PrefabPhotoRenderer : IDisposable
     }
 
     /// <summary>
-    /// 合并临时副本中所有有效 Renderer 的世界边界
+    /// 合并临时副本中有效 Renderer 的世界边界，并识别仅靠粒子边界取景的预制
     /// </summary>
     /// <param name="instance">Prefab 临时副本</param>
     /// <param name="bounds">合并后的边界</param>
+    /// <param name="onlyVisualEffects">所有有效 Renderer 是否均为 VFX</param>
     /// <returns>是否存在有效 Renderer</returns>
-    private static bool TryCalculateRendererBounds(GameObject instance, out Bounds bounds)
+    private static bool TryCalculateRendererBounds(GameObject instance, out Bounds bounds, out bool onlyVisualEffects)
     {
         bounds = new Bounds();
         bool initialized = false;
+        onlyVisualEffects = true;
         foreach (Renderer childRenderer in instance.GetComponentsInChildren<Renderer>(false))
         {
             if (!childRenderer.enabled || !childRenderer.gameObject.activeInHierarchy) continue;
+            if (!(childRenderer is VFXRenderer)) onlyVisualEffects = false;
             if (!initialized)
             {
                 bounds = childRenderer.bounds;
@@ -129,6 +148,8 @@ public class PrefabPhotoRenderer : IDisposable
     /// </summary>
     private void ClearInstance()
     {
+        EditorApplication.update -= CompleteVisualEffectSample;
+        visualEffectRequestFrame = -1;
         if (previewContainer != null)
         {
             UnityEngine.Object.DestroyImmediate(previewContainer);
@@ -149,6 +170,53 @@ public class PrefabPhotoRenderer : IDisposable
     {
         ClearInstance();
         GC.SuppressFinalize(this);
+    }
+
+    #endregion
+
+    #region 特效取样
+
+    /// <summary>暂停副本上的活动特效并提交固定步长模拟，让预览与导出拍摄同一份粒子状态</summary>
+    private void QueueVisualEffectSample(GameObject model)
+    {
+        foreach (VisualEffect effect in model.GetComponentsInChildren<VisualEffect>())
+        {
+            if (!effect.isActiveAndEnabled || effect.visualEffectAsset == null) continue;
+            effect.pause = true;
+            effect.Simulate(1f / 30f, VisualEffectSampleSteps);
+            visualEffectRequestFrame = Time.frameCount;
+        }
+        if (!IsSamplingVisualEffects) return;
+        EditorApplication.QueuePlayerLoopUpdate();
+        EditorApplication.update += CompleteVisualEffectSample;
+    }
+
+    /// <summary>在 GUI 绘制之外等待 VFX 完成更新，再开放拍摄并刷新纯特效预制的边界</summary>
+    private void CompleteVisualEffectSample()
+    {
+        EditorApplication.update -= CompleteVisualEffectSample;
+        if (!IsSamplingVisualEffects || EditorApplication.isPlayingOrWillChangePlaymode) return;
+        GameObject sampledContainer = previewContainer;
+        try
+        {
+            if (Time.frameCount == visualEffectRequestFrame) UpdateSceneIfNeeded?.Invoke();
+            if (sampledContainer != previewContainer || !IsSamplingVisualEffects) return;
+            if (Time.frameCount == visualEffectRequestFrame)
+            {
+                EditorApplication.QueuePlayerLoopUpdate();
+                EditorApplication.update += CompleteVisualEffectSample;
+                return;
+            }
+            if (useVisualEffectBounds)
+                hasRendererBounds = TryCalculateRendererBounds(previewContainer, out rendererBounds, out _);
+        }
+        catch (Exception ex)
+        {
+            hasRendererBounds = false;
+            LastError = $"特效采样失败：{ex.Message}";
+        }
+        visualEffectRequestFrame = -1;
+        VisualEffectSampleCompleted?.Invoke();
     }
 
     #endregion

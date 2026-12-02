@@ -56,13 +56,16 @@ public class PrefabPhotoEditorWindow : EditorWindow
     {
         string loadError;
         settings = PrefabPhotoSettings.Load(out loadError);
-        photoRenderer = new PrefabPhotoRenderer();
         selectedPrefab = settings.ResolvePrefab();
         loadedPrefab = selectedPrefab;
-        if (selectedPrefab != null) photoRenderer.LoadPrefab(selectedPrefab);
+        if (!EditorApplication.isPlayingOrWillChangePlaymode)
+        {
+            photoRenderer = CreatePhotoRenderer();
+            if (selectedPrefab != null) photoRenderer.LoadPrefab(selectedPrefab);
+        }
         previewDirty = true;
         if (!string.IsNullOrEmpty(loadError)) SetStatus(loadError, MessageType.Warning);
-        else if (!string.IsNullOrEmpty(photoRenderer.LastError)) SetStatus(photoRenderer.LastError, MessageType.Error);
+        else if (photoRenderer != null && !string.IsNullOrEmpty(photoRenderer.LastError)) SetStatus(photoRenderer.LastError, MessageType.Error);
         EditorApplication.playModeStateChanged += HandlePlayModeStateChanged;
     }
 
@@ -261,8 +264,10 @@ public class PrefabPhotoEditorWindow : EditorWindow
         EditorGUILayout.LabelField("实时预览", EditorStyles.boldLabel);
         EditorGUILayout.LabelField($"正式导出：{settings.outputWidth} × {settings.outputHeight} px（预览最高 {PreviewMaxSize}px）", EditorStyles.miniLabel);
         Rect previewRect = GUILayoutUtility.GetRect(100f, float.MaxValue, 100f, float.MaxValue, GUILayout.ExpandWidth(true), GUILayout.ExpandHeight(true));
-        if (Event.current.type == EventType.Repaint && previewDirty) RenderPreview();
+        if (Event.current.type == EventType.Repaint && previewDirty && photoRenderer != null && photoRenderer.IsReady) RenderPreview();
         if (previewTexture != null) EditorGUI.DrawTextureTransparent(previewRect, previewTexture, ScaleMode.ScaleToFit);
+        else if (photoRenderer != null && photoRenderer.IsSamplingVisualEffects)
+            EditorGUILayout.HelpBox("正在采样预制中的粒子特效…", MessageType.Info);
         else EditorGUILayout.HelpBox("选择有效 Prefab 后在此显示拍摄效果。", MessageType.None);
         EditorGUILayout.EndVertical();
     }
@@ -270,6 +275,22 @@ public class PrefabPhotoEditorWindow : EditorWindow
     #endregion
 
     #region 设置变更与预览
+
+    /// <summary>创建拍摄器并在异步粒子取样结束后重新绘制窗口</summary>
+    private PrefabPhotoRenderer CreatePhotoRenderer()
+    {
+        var renderer = new PrefabPhotoRenderer();
+        renderer.VisualEffectSampleCompleted += HandleVisualEffectSampleCompleted;
+        return renderer;
+    }
+
+    /// <summary>显示特效取样结果并请求拍摄已准备好的副本</summary>
+    private void HandleVisualEffectSampleCompleted()
+    {
+        if (!string.IsNullOrEmpty(photoRenderer.LastError)) SetStatus(photoRenderer.LastError, MessageType.Error);
+        previewDirty = true;
+        Repaint();
+    }
 
     /// <summary>
     /// 处理任意参数变更，按需更换 Prefab 并保存项目配置
@@ -311,7 +332,7 @@ public class PrefabPhotoEditorWindow : EditorWindow
     private void EnsurePreviewRenderer()
     {
         if (photoRenderer != null || selectedPrefab == null) return;
-        photoRenderer = new PrefabPhotoRenderer();
+        photoRenderer = CreatePhotoRenderer();
         loadedPrefab = selectedPrefab;
         photoRenderer.LoadPrefab(selectedPrefab);
         previewDirty = true;
@@ -322,7 +343,7 @@ public class PrefabPhotoEditorWindow : EditorWindow
     /// </summary>
     private void RebuildPreviewRenderer()
     {
-        if (photoRenderer == null) photoRenderer = new PrefabPhotoRenderer();
+        if (photoRenderer == null) photoRenderer = CreatePhotoRenderer();
         loadedPrefab = selectedPrefab;
         photoRenderer.LoadPrefab(selectedPrefab);
         DestroyPreviewTexture();
