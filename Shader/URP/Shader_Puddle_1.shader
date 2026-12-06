@@ -9,6 +9,7 @@ Shader "FrameWork/URP/Puddle1"
     Properties
     {
         _DeepColor("深水颜色", Color) = (0.16, 0.24, 0.28, 1)
+        _Opacity("水面不透明度", Range(0, 1)) = 1
         _SkyTint("天空反射染色", Color) = (1, 1, 1, 1)
         _SkyBrightness("天空反射亮度", Float) = 1.0
         [NoScaleOffset]_SkyCube("天空反射贴图(Cube)", Cube) = "" {}
@@ -41,6 +42,7 @@ Shader "FrameWork/URP/Puddle1"
             Cull Back
             ZWrite Off
             ZTest LEqual
+            Blend SrcAlpha OneMinusSrcAlpha, One OneMinusSrcAlpha
 
             HLSLPROGRAM
             #pragma vertex vert
@@ -59,6 +61,7 @@ Shader "FrameWork/URP/Puddle1"
             CBUFFER_START(UnityPerMaterial)
                 half4 _DeepColor;
                 half4 _SkyTint;
+                float _Opacity;
                 float _SkyBrightness;
                 float _BaseReflect;
                 float _SkyElevation;
@@ -157,7 +160,8 @@ Shader "FrameWork/URP/Puddle1"
                 float n = Fbm(p * _EdgeNoiseScale + seed);
                 float dist = length(p * float2(1.0, 1.12));
                 float edge = 0.72 + (n - 0.5) * 2.0 * _EdgeWobble;
-                clip(edge - dist - 0.001);
+                float edgeDistance = edge - dist;
+                clip(edgeDistance - 0.001);
 
                 // 雨滴涟漪 + 低频慢速摆动合成反射扰动
                 float t = _Time.y * _RippleSpeed;
@@ -186,11 +190,14 @@ Shader "FrameWork/URP/Puddle1"
                 half3 col = lerp(_DeepColor.rgb, reflectCol, fresnel);
 
                 // 边缘湿润压暗（水洼与湿土的过渡圈）
-                float rim = smoothstep(0.08, 0.0, edge - dist);
+                float rim = smoothstep(0.08, 0.0, edgeDistance);
                 col *= 1.0 - rim * _RimDarken;
 
+                // 降低不透明度时让薄水沿边缘淡出；满不透明度保留原轮廓。
+                float fadeWidth = max(0.001, 0.12 * (1.0 - _Opacity));
+                half alpha = _Opacity * smoothstep(0.0, fadeWidth, edgeDistance);
                 col = MixFog(col, input.fogFactor);
-                return half4(col, 1);
+                return half4(col, alpha);
             }
             ENDHLSL
         }
