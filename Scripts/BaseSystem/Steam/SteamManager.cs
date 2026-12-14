@@ -29,8 +29,14 @@ public class SteamManager : MonoBehaviour {
 	private static bool s_EverInialized;
 
 	private bool m_bInitialized;
+	/// <summary>是否已完成 Steam API 初始化；编辑态只查询真实状态，不为查询而创建对象（防止 LanguageCfg 静态构造等在场景里生成 SteamManager），Play 下保持原有的懒创建初始化</summary>
 	public static bool Initialized {
 		get {
+#if UNITY_EDITOR
+			if (!Application.isPlaying) {
+				return s_instance != null && s_instance.m_bInitialized;
+			}
+#endif
 			return Instance.m_bInitialized;
 		}
 	}
