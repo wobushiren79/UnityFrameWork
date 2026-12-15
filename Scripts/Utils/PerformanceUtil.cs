@@ -67,7 +67,7 @@ public static class PerformanceUtil
     }
 
     /// <summary>
-    /// 刷新帧耗时快照：平均缓冲内最近若干帧的 CPU 主线程/GPU 耗时
+    /// 对 Unity 已按毫秒提供的主线程和 GPU 帧耗时取平均。
     /// </summary>
     private static void RefreshFrameTiming()
     {
@@ -80,8 +80,8 @@ public static class PerformanceUtil
             cpuSum += frameTimings[i].cpuMainThreadFrameTime;
             gpuSum += frameTimings[i].gpuFrameTime;
         }
-        CpuFrameMs = cpuSum / count * 1000.0;
-        GpuFrameMs = gpuSum / count * 1000.0;
+        CpuFrameMs = cpuSum / count;
+        GpuFrameMs = gpuSum / count;
         HasGpuFrameMs = gpuSum > 0; //编辑器下 gpuFrameTime 恒 0
     }
     #endregion
@@ -95,9 +95,10 @@ public static class PerformanceUtil
 #if UNITY_STANDALONE_WIN || UNITY_EDITOR_WIN
         if (pdhQuery != IntPtr.Zero)
             return; //已初始化（句柄即幂等标志，兼容禁用域重载的 Play 模式）
-        pidPrefix = $"pid_{SDProcess.GetCurrentProcess().Id}_";
+        using var process = SDProcess.GetCurrentProcess();
+        pidPrefix = $"pid_{process.Id}_";
         //CPU 首次采样仅建立基线，下个刷新点才有差分数据
-        lastProcessorTime = SDProcess.GetCurrentProcess().TotalProcessorTime;
+        lastProcessorTime = process.TotalProcessorTime;
         lastCpuWallTime = Time.realtimeSinceStartup;
         cpuBaseReady = true;
         //GPU Engine 计数器：英文路径无视中文系统本地化；通配符挂全部实例，进程生灭免管理
@@ -109,7 +110,8 @@ public static class PerformanceUtil
         }
         else
         {
-            pdhQuery = IntPtr.Zero; //初始化失败永久不重试，GPU% 恒显示 -
+            if (pdhQuery != IntPtr.Zero) PdhCloseQuery(pdhQuery);
+            pdhQuery = IntPtr.Zero;
         }
 #endif
     }
@@ -144,7 +146,8 @@ public static class PerformanceUtil
     /// <param name="now">当前墙钟时间（Time.realtimeSinceStartup）</param>
     private static void RefreshCpuPercent(float now)
     {
-        TimeSpan processorTime = SDProcess.GetCurrentProcess().TotalProcessorTime;
+        using var process = SDProcess.GetCurrentProcess();
+        TimeSpan processorTime = process.TotalProcessorTime;
         if (cpuBaseReady)
         {
             double wallDelta = now - lastCpuWallTime;
@@ -205,7 +208,7 @@ public static class PerformanceUtil
             return;
         }
         //两遍调用：先取所需缓冲大小，再读数据（实例数量随进程生灭动态变化）
-        int bufferSize = pdhBuffer?.Length ?? 0;
+        int bufferSize = 0;
         int itemCount;
         uint result = PdhGetFormattedCounterArray(pdhCounter, PDH_FMT_DOUBLE, ref bufferSize, out itemCount, IntPtr.Zero);
         if (result == 0 && itemCount == 0)

@@ -3,10 +3,7 @@ using UnityEngine;
 public partial class FPSHandler : BaseHandler<FPSHandler, BaseManager>
 {
     #region 帧率计算
-    private float m_LastUpdateShowTime = 0f;    //上一次更新帧率的时间;
-    private float m_UpdateShowDeltaTime = 0.01f;//更新帧率的时间间隔;
     private int m_FrameUpdate = 0;//帧数;
-    private float m_FPS = 0;
     #endregion
 
     #region 性能浮层
@@ -21,33 +18,27 @@ public partial class FPSHandler : BaseHandler<FPSHandler, BaseManager>
     #endregion
 
     #region 生命周期
+    /// <summary>测试包直接显示性能信息，无需读取正式包的显示偏好。</summary>
     protected void Start()
     {
-        m_LastUpdateShowTime = Time.realtimeSinceStartup;
         m_IsShowDebug = Debug.isDebugBuild;
-        m_GameConfig = GameDataHandler.Instance.manager.GetGameConfig();
         PerformanceUtil.Init();
         m_ShowText = BuildShowText(); //先构建一次，避免开局 0.5 秒空黑条
     }
 
+    /// <summary>每秒按累计帧数与实际经过时间计算平均帧率，半秒刷新一次性能读数。</summary>
     void Update()
     {
-        m_FrameUpdate++;
-        if (Time.realtimeSinceStartup - m_LastUpdateShowTime >= m_UpdateShowDeltaTime)
-        {
-            m_FPS = m_FrameUpdate / (Time.realtimeSinceStartup - m_LastUpdateShowTime);
-            m_FrameUpdate = 0;
-            m_LastUpdateShowTime = Time.realtimeSinceStartup;
-        }
         //浮层隐藏时不做性能采样与文本刷新
         if (!IsShow())
             return;
         PerformanceUtil.CaptureFrame();
-        //FPS 计时从 OnGUI 移入 Update（修正原双倍累加：OnGUI 每帧被调 2 次）
+        m_FrameUpdate++;
         timeFPSShow += Time.unscaledDeltaTime;
         if (timeFPSShow >= 1f)
         {
-            FPSShow = Mathf.FloorToInt(m_FPS);
+            FPSShow = Mathf.RoundToInt(m_FrameUpdate / timeFPSShow);
+            m_FrameUpdate = 0;
             timeFPSShow = 0;
         }
         m_TextTimer += Time.unscaledDeltaTime;
@@ -59,11 +50,13 @@ public partial class FPSHandler : BaseHandler<FPSHandler, BaseManager>
         }
     }
 
+    /// <summary>释放平台采样句柄。</summary>
     void OnDestroy()
     {
         PerformanceUtil.Dispose();
     }
 
+    /// <summary>在右上角绘制单行性能信息。</summary>
     void OnGUI()
     {
         if (!IsShow())
@@ -153,7 +146,8 @@ public partial class FPSHandler : BaseHandler<FPSHandler, BaseManager>
         string cpuPercent = PerformanceUtil.HasCpuPercent ? $"{PerformanceUtil.CpuPercent:F0}%" : "-";
         string gpuFrame = PerformanceUtil.HasGpuFrameMs ? $"{PerformanceUtil.GpuFrameMs:F1}ms" : "-";
         string gpuPercent = PerformanceUtil.HasGpuPercent ? $"{PerformanceUtil.GpuPercent:F0}%" : "-";
-        return $"FPS: {FPSShow} | CPU: {PerformanceUtil.CpuFrameMs:F1}ms {cpuPercent} | GPU: {gpuFrame} {gpuPercent} | MEM: {PerformanceUtil.MemMB}MB";
+        string cpuFrame = PerformanceUtil.CpuFrameMs > 0 ? $"{PerformanceUtil.CpuFrameMs:F1}ms" : "-";
+        return $"FPS: {FPSShow} | CPU: {cpuFrame} {cpuPercent} | GPU: {gpuFrame} {gpuPercent} | MEM: {PerformanceUtil.MemMB}MB";
     }
     #endregion
 }

@@ -49,12 +49,13 @@ public class AddressableUtil
     }
 
     /// <summary>
-    /// 增加修改回调
+    /// 增加修改回调，尚未创建 Addressables 配置的项目跳过注册。
     /// </summary>
     /// <param name="callBack"></param>
     public static void AddCallBackForAssetChange(Action<AddressableAssetSettings, ModificationEvent, object> callBack)
     {
         AddressableAssetSettings Settings = AddressableAssetSettingsDefaultObject.Settings;
+        if (Settings == null) return;
         Settings.OnModification += callBack;
     }
 
