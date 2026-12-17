@@ -1,0 +1,3913 @@
+fileFormatVersion: 2
+guid: ace2af367e84fba4080a22300ce69324
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5146637630438088310
+    second: BeamCore_0
+  - first:
+      213: -412858532520310496
+    second: BeamCore_1
+  - first:
+      213: 8166735458306928277
+    second: BeamCore_2
+  - first:
+      213: 4438825567981179372
+    second: BeamCore_3
+  - first:
+      213: -2695199807962544576
+    second: BeamCore_4
+  - first:
+      213: -8994371210064591515
+    second: BeamCore_5
+  - first:
+      213: -5845111777230473172
+    second: BeamCore_6
+  - first:
+      213: 8422663451772474549
+    second: BeamCore_7
+  - first:
+      213: 8724179595946078066
+    second: BeamCore_8
+  - first:
+      213: 56679828287833649
+    second: BeamCore_9
+  - first:
+      213: 394752586616482499
+    second: BeamCore_10
+  - first:
+      213: 2075709743372775748
+    second: BeamCore_11
+  - first:
+      213: -6725786864688809287
+    second: BeamCore_12
+  - first:
+      213: -5563972083978058065
+    second: BeamCore_13
+  - first:
+      213: 5975962259021262339
+    second: BeamCore_14
+  - first:
+      213: 1038016959080768686
+    second: BeamCore_15
+  - first:
+      213: -7988577283529587635
+    second: BeamCore_16
+  - first:
+      213: 8074820486789801228
+    second: BeamCore_17
+  - first:
+      213: -136491485285607992
+    second: BeamCore_18
+  - first:
+      213: -2324786267869176065
+    second: BeamCore_19
+  - first:
+      213: 5080161304006116853
+    second: BeamCore_20
+  - first:
+      213: -3028056973244587178
+    second: BeamCore_21
+  - first:
+      213: 4119152243762998294
+    second: BeamCore_22
+  - first:
+      213: -7006028109050768680
+    second: BeamCore_23
+  - first:
+      213: -5518578791158017742
+    second: BeamCore_24
+  - first:
+      213: 4293480656198385752
+    second: BeamCore_25
+  - first:
+      213: -3077970577084647849
+    second: BeamCore_26
+  - first:
+      213: -4671298264931510861
+    second: BeamCore_27
+  - first:
+      213: 363655709253311245
+    second: BeamCore_28
+  - first:
+      213: 7874723412265073708
+    second: BeamCore_29
+  - first:
+      213: 4609947433574676352
+    second: BeamCore_30
+  - first:
+      213: -5677178538401805529
+    second: BeamCore_31
+  - first:
+      213: 1989425625440502583
+    second: BeamCore_32
+  - first:
+      213: 4985027580912621209
+    second: BeamCore_33
+  - first:
+      213: -6006220509066918695
+    second: BeamCore_34
+  - first:
+      213: 6706279412246848470
+    second: BeamCore_35
+  - first:
+      213: 6468821406414089361
+    second: BeamCore_36
+  - first:
+      213: 3928737211813313334
+    second: BeamCore_37
+  - first:
+      213: -2927083167716150594
+    second: BeamCore_38
+  - first:
+      213: 4543673391974958907
+    second: BeamCore_39
+  - first:
+      213: -7699224677738498949
+    second: BeamCore_40
+  - first:
+      213: 5308812655616209689
+    second: BeamCore_41
+  - first:
+      213: 7369737039391939452
+    second: BeamCore_42
+  - first:
+      213: 6727404848590710057
+    second: BeamCore_43
+  - first:
+      213: 9196332761898416145
+    second: BeamCore_44
+  - first:
+      213: 3913436209555801819
+    second: BeamCore_45
+  - first:
+      213: 7925159901312952797
+    second: BeamCore_46
+  - first:
+      213: 8966038085000273890
+    second: BeamCore_47
+  - first:
+      213: 8869763543218561204
+    second: BeamCore_48
+  - first:
+      213: -5265554260528869790
+    second: BeamCore_49
+  - first:
+      213: -3750576979783330501
+    second: BeamCore_50
+  - first:
+      213: -5605800111897879568
+    second: BeamCore_51
+  - first:
+      213: 8341489880822213018
+    second: BeamCore_52
+  - first:
+      213: -7695321938947015698
+    second: BeamCore_53
+  - first:
+      213: 5140892480129396349
+    second: BeamCore_54
+  - first:
+      213: 5074737335371975015
+    second: BeamCore_55
+  - first:
+      213: -3575066901435830921
+    second: BeamCore_56
+  - first:
+      213: 1688961537418746852
+    second: BeamCore_57
+  - first:
+      213: -2693144968619268126
+    second: BeamCore_58
+  - first:
+      213: 6107642666296697032
+    second: BeamCore_59
+  - first:
+      213: -259149283426168729
+    second: BeamCore_60
+  - first:
+      213: -2346633554208103479
+    second: BeamCore_61
+  - first:
+      213: 1170070806660106041
+    second: BeamCore_62
+  - first:
+      213: -2773119661960463749
+    second: BeamCore_63
+  - first:
+      213: 6106689622291231939
+    second: BeamCore_64
+  - first:
+      213: 6520361733720237677
+    second: BeamCore_65
+  - first:
+      213: 5236240540967227630
+    second: BeamCore_66
+  - first:
+      213: -6692663539806981330
+    second: BeamCore_67
+  - first:
+      213: 128347774847506051
+    second: BeamCore_68
+  - first:
+      213: 8255769505997954437
+    second: BeamCore_69
+  - first:
+      213: -7478490916133784573
+    second: BeamCore_70
+  - first:
+      213: 6875037751479314041
+    second: BeamCore_71
+  - first:
+      213: -2752567021690159080
+    second: BeamCore_72
+  - first:
+      213: -491446543344225551
+    second: BeamCore_73
+  - first:
+      213: -8493313730921382438
+    second: BeamCore_74
+  - first:
+      213: 9181419677470601556
+    second: BeamCore_75
+  - first:
+      213: -8780997093933853631
+    second: BeamCore_76
+  - first:
+      213: -202454971099594148
+    second: BeamCore_77
+  - first:
+      213: -2745648232095057191
+    second: BeamCore_78
+  - first:
+      213: -6454479365408077314
+    second: BeamCore_79
+  - first:
+      213: -6364470805301983573
+    second: BeamCore_80
+  - first:
+      213: -5833712037283274293
+    second: BeamCore_81
+  - first:
+      213: 2931569180583138503
+    second: BeamCore_82
+  - first:
+      213: 7393899464676728780
+    second: BeamCore_83
+  - first:
+      213: 951681315764739326
+    second: BeamCore_84
+  - first:
+      213: -508965937057172915
+    second: BeamCore_85
+  - first:
+      213: -4137425057440540843
+    second: BeamCore_86
+  - first:
+      213: -6473344815824073279
+    second: BeamCore_87
+  - first:
+      213: -6593128518062211833
+    second: BeamCore_88
+  - first:
+      213: -5736116241695670666
+    second: BeamCore_89
+  - first:
+      213: 8172693605303457687
+    second: BeamCore_90
+  - first:
+      213: 3269649319432614142
+    second: BeamCore_91
+  - first:
+      213: 841841623647585852
+    second: BeamCore_92
+  - first:
+      213: 685895908158813460
+    second: BeamCore_93
+  - first:
+      213: -6762735984563777538
+    second: BeamCore_94
+  - first:
+      213: -7387917169848527563
+    second: BeamCore_95
+  - first:
+      213: -5726299549863484566
+    second: BeamCore_96
+  - first:
+      213: 7107973097517925977
+    second: BeamCore_97
+  - first:
+      213: 8465517582910068905
+    second: BeamCore_98
+  - first:
+      213: 3298658934370037258
+    second: BeamCore_99
+  - first:
+      213: 8674865387843200343
+    second: BeamCore_100
+  - first:
+      213: 1659718405334147642
+    second: BeamCore_101
+  - first:
+      213: -5194516108551221570
+    second: BeamCore_102
+  - first:
+      213: 5931384544828491973
+    second: BeamCore_103
+  - first:
+      213: -1571899129538686350
+    second: BeamCore_104
+  - first:
+      213: -9196912355682963156
+    second: BeamCore_105
+  - first:
+      213: -348036916759431934
+    second: BeamCore_106
+  - first:
+      213: -4657119448443476001
+    second: BeamCore_107
+  - first:
+      213: 6366299939287102034
+    second: BeamCore_108
+  - first:
+      213: 1818408086485578525
+    second: BeamCore_109
+  - first:
+      213: -2289063670421315352
+    second: BeamCore_110
+  - first:
+      213: -5675991439938517461
+    second: BeamCore_111
+  - first:
+      213: 6233323735844676122
+    second: BeamCore_112
+  - first:
+      213: -3236114028319125881
+    second: BeamCore_113
+  - first:
+      213: 7182336624063940947
+    second: BeamCore_114
+  - first:
+      213: -6494853449789182407
+    second: BeamCore_115
+  - first:
+      213: -6610206918616431930
+    second: BeamCore_116
+  - first:
+      213: -5311973160664697638
+    second: BeamCore_117
+  - first:
+      213: 2949811938986984343
+    second: BeamCore_118
+  - first:
+      213: 8612498812511701473
+    second: BeamCore_119
+  - first:
+      213: -6840725265221001958
+    second: BeamCore_120
+  - first:
+      213: -8279836914841658857
+    second: BeamCore_121
+  - first:
+      213: 1221952738380331013
+    second: BeamCore_122
+  - first:
+      213: 5928873297635338035
+    second: BeamCore_123
+  - first:
+      213: -5353406697832729553
+    second: BeamCore_124
+  - first:
+      213: -3844939037956926989
+    second: BeamCore_125
+  - first:
+      213: -7804453391855279230
+    second: BeamCore_126
+  - first:
+      213: 3601583242847588951
+    second: BeamCore_127
+  - first:
+      213: -7344270274408589831
+    second: BeamCore_128
+  - first:
+      213: -9102732351692332389
+    second: BeamCore_129
+  - first:
+      213: 5343150337574764338
+    second: BeamCore_130
+  - first:
+      213: 524462975161438549
+    second: BeamCore_131
+  - first:
+      213: -4251063439896347443
+    second: BeamCore_132
+  - first:
+      213: 6098659399358483976
+    second: BeamCore_133
+  - first:
+      213: 8407304583810400888
+    second: BeamCore_134
+  - first:
+      213: -624865132628372555
+    second: BeamCore_135
+  - first:
+      213: 1271281540875963024
+    second: BeamCore_136
+  - first:
+      213: 2193800530150668175
+    second: BeamCore_137
+  - first:
+      213: 2694276815550877690
+    second: BeamCore_138
+  - first:
+      213: -8740978427876337916
+    second: BeamCore_139
+  - first:
+      213: -8614653815752485980
+    second: BeamCore_140
+  - first:
+      213: -2870469759062059135
+    second: BeamCore_141
+  - first:
+      213: 6199098152607505347
+    second: BeamCore_142
+  - first:
+      213: -2569823642736222138
+    second: BeamCore_143
+  - first:
+      213: 159818169712367872
+    second: BeamCore_144
+  - first:
+      213: 7167279362887723811
+    second: BeamCore_145
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BeamCore_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 550
+        width: 174
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81641ad7587398b0800000000000000
+      internalID: -5146637630438088310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_1
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 553
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02943a22a5b354af0800000000000000
+      internalID: -412858532520310496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_2
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 553
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ea8fe41a2165170800000000000000
+      internalID: 8166735458306928277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_3
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 553
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1907f0650e99d30800000000000000
+      internalID: 4438825567981179372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_4
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 553
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04601bfed0ab89ad0800000000000000
+      internalID: -2695199807962544576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_5
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 553
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5658916e9039d2380800000000000000
+      internalID: -8994371210064591515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_6
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 556
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28b9bdaecdf1eea0800000000000000
+      internalID: -5845111777230473172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_7
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 556
+        width: 142
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b45091c8cf43e470800000000000000
+      internalID: 8422663451772474549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_8
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 556
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27fa31dae13821970800000000000000
+      internalID: 8724179595946078066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_9
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 556
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 136c607e00e59c000800000000000000
+      internalID: 56679828287833649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_10
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 556
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca2173d2617a7500800000000000000
+      internalID: 394752586616482499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_11
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 556
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4413d8693076ecc10800000000000000
+      internalID: 2075709743372775748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 431
+        width: 25
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba3c373b7439a2a0800000000000000
+      internalID: -6725786864688809287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_13
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 431
+        width: 25
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa64c4a6edcc8c2b0800000000000000
+      internalID: -5563972083978058065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_14
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 431
+        width: 25
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e6a183302eee250800000000000000
+      internalID: 5975962259021262339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_15
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 431
+        width: 25
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea427d4bce6c76e00800000000000000
+      internalID: 1038016959080768686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_16
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 431
+        width: 25
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d44c672394fd22190800000000000000
+      internalID: -7988577283529587635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_17
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 431
+        width: 27
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c05272453768f0070800000000000000
+      internalID: 8074820486789801228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_18
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 449
+        width: 29
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c59fa0a7b51b1ef0800000000000000
+      internalID: -136491485285607992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_19
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 449
+        width: 27
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe93f4e433bcbfd0800000000000000
+      internalID: -2324786267869176065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_20
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 449
+        width: 27
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f548f64acb508640800000000000000
+      internalID: 5080161304006116853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_21
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 449
+        width: 27
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 653ac16e93e2af5d0800000000000000
+      internalID: -3028056973244587178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_22
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 449
+        width: 25
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c2f39342b2a2930800000000000000
+      internalID: 4119152243762998294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_23
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 449
+        width: 25
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d290a9ed8695ce90800000000000000
+      internalID: -7006028109050768680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_24
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 443
+        width: 25
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 231950004d11a63b0800000000000000
+      internalID: -5518578791158017742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_25
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 443
+        width: 25
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85047b2b8e1859b30800000000000000
+      internalID: 4293480656198385752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_26
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 443
+        width: 25
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756f3c3611ad845d0800000000000000
+      internalID: -3077970577084647849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_27
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 443
+        width: 25
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5dbd64af63c2fb0800000000000000
+      internalID: -4671298264931510861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_28
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 443
+        width: 25
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b169ad0f6fb0500800000000000000
+      internalID: 363655709253311245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_29
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 443
+        width: 25
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2cf28ca833a84d60800000000000000
+      internalID: 7874723412265073708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_30
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 403
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087317b24c2d9ff30800000000000000
+      internalID: 4609947433574676352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_31
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 403
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72bc614c23c9631b0800000000000000
+      internalID: -5677178538401805529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_32
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 403
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733c07fd01cdb9b10800000000000000
+      internalID: 1989425625440502583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_33
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 403
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99652db4c206e2540800000000000000
+      internalID: 4985027580912621209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_34
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 403
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d48662f44e95aca0800000000000000
+      internalID: -6006220509066918695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_35
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 403
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d32d73189d711d50800000000000000
+      internalID: 6706279412246848470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_36
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 400
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c21ccbbced5c950800000000000000
+      internalID: 6468821406414089361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_37
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 400
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63bbdf5cdada58630800000000000000
+      internalID: 3928737211813313334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_38
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 400
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb2f0480e59e067d0800000000000000
+      internalID: -2927083167716150594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_39
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 400
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b37cf0860ee5e0f30800000000000000
+      internalID: 4543673391974958907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_40
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 400
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74b975a2fbd62590800000000000000
+      internalID: -7699224677738498949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_41
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 400
+        width: 11
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9133a15abf0bca940800000000000000
+      internalID: 5308812655616209689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_42
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 400
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7bdef07ac0964660800000000000000
+      internalID: 7369737039391939452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_43
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 400
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9256d74011b8c5d50800000000000000
+      internalID: 6727404848590710057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_44
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 400
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118fd353cefef9f70800000000000000
+      internalID: 9196332761898416145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_45
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 400
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd689b19f715f4630800000000000000
+      internalID: 3913436209555801819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_46
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 400
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd9ade1e0f2dbfd60800000000000000
+      internalID: 7925159901312952797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_47
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 400
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef901b5224cd6c70800000000000000
+      internalID: 8966038085000273890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_48
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 299
+        width: 25
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0a043d2fab71b70800000000000000
+      internalID: 8869763543218561204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_49
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 257
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26ec1a35c4efce6b0800000000000000
+      internalID: -5265554260528869790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_50
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 299
+        width: 25
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35d149bb1643fbc0800000000000000
+      internalID: -3750576979783330501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_51
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 257
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb5b70cf723432b0800000000000000
+      internalID: -5605800111897879568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_52
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 299
+        width: 25
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a996cebf9dce2c370800000000000000
+      internalID: 8341489880822213018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_53
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 257
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eebfac4d779b43590800000000000000
+      internalID: -7695321938947015698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_54
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 299
+        width: 25
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7ee69a197e185740800000000000000
+      internalID: 5140892480129396349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_55
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 257
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769424b28b61d6640800000000000000
+      internalID: 5074737335371975015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_56
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 299
+        width: 25
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d29ab389fc26ec0800000000000000
+      internalID: -3575066901435830921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_57
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 257
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4eb542dd195607710800000000000000
+      internalID: 1688961537418746852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_58
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 299
+        width: 25
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e761d08be600aad0800000000000000
+      internalID: -2693144968619268126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_59
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 252
+        width: 11
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c062a335a4b2c450800000000000000
+      internalID: 6107642666296697032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_60
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 299
+        width: 25
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76016998911576cf0800000000000000
+      internalID: -259149283426168729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_61
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 256
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c3e96727351f6fd0800000000000000
+      internalID: -2346633554208103479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_62
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 275
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 937c709033dec3010800000000000000
+      internalID: 1170070806660106041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_63
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 299
+        width: 25
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7af13d2c56e389d0800000000000000
+      internalID: -2773119661960463749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_64
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 256
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c4bb3a5bd15fb450800000000000000
+      internalID: 6106689622291231939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_65
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 275
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d66e171537afc7a50800000000000000
+      internalID: 6520361733720237677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_66
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 299
+        width: 25
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee0d9da770ddaa840800000000000000
+      internalID: 5236240540967227630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_67
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 256
+        width: 11
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23b89448f1ee13a0800000000000000
+      internalID: -6692663539806981330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_68
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 299
+        width: 25
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3865f770f9bf7c100800000000000000
+      internalID: 128347774847506051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_69
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 256
+        width: 11
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d9280ff92629270800000000000000
+      internalID: 8255769505997954437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_70
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 296
+        width: 25
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3043cdf6220173890800000000000000
+      internalID: -7478490916133784573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_71
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 256
+        width: 11
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9762352d86a096f50800000000000000
+      internalID: 6875037751479314041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_72
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 299
+        width: 25
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81004b3a0eaecc9d0800000000000000
+      internalID: -2752567021690159080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_73
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 256
+        width: 11
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f2bfddf8f70e29f0800000000000000
+      internalID: -491446543344225551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_74
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 273
+        width: 25
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: addbb764920b12a80800000000000000
+      internalID: -8493313730921382438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_75
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 273
+        width: 25
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 451ba692d84fa6f70800000000000000
+      internalID: 9181419677470601556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_76
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 273
+        width: 25
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144d552baa1a32680800000000000000
+      internalID: -8780997093933853631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_77
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 273
+        width: 25
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c52c894c64cb03df0800000000000000
+      internalID: -202454971099594148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_78
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 273
+        width: 25
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da7bcfda7f75e9d0800000000000000
+      internalID: -2745648232095057191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_79
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 273
+        width: 25
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef943c6e6351d66a0800000000000000
+      internalID: -6454479365408077314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_80
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 257
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba681a2e58bdca7a0800000000000000
+      internalID: -6364470805301983573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_81
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 257
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc16fc77fcd7a0fa0800000000000000
+      internalID: -5833712037283274293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_82
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 257
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4142b33a60fa820800000000000000
+      internalID: 2931569180583138503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_83
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 257
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccfd10973686c9660800000000000000
+      internalID: 7393899464676728780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_84
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 257
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efc988d4d1d053d00800000000000000
+      internalID: 951681315764739326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_85
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 257
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d42fee64d2acfe8f0800000000000000
+      internalID: -508965937057172915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_86
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 149
+        width: 25
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 557d47ec4d9e496c0800000000000000
+      internalID: -4137425057440540843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_87
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 149
+        width: 25
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cd8030ff2f0a26a0800000000000000
+      internalID: -6473344815824073279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_88
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 149
+        width: 25
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d77627b808084a0800000000000000
+      internalID: -6593128518062211833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_89
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 149
+        width: 25
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67e716f5ba83560b0800000000000000
+      internalID: -5736116241695670666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_90
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 149
+        width: 25
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7971832888d3b6170800000000000000
+      internalID: 8172693605303457687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_91
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 149
+        width: 27
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef0f0e09bb0206d20800000000000000
+      internalID: 3269649319432614142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_92
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 149
+        width: 29
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3607a61f72deab00800000000000000
+      internalID: 841841623647585852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_93
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 149
+        width: 27
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41533b6c1bac48900800000000000000
+      internalID: 685895908158813460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_94
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 149
+        width: 27
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eff035ad37fe522a0800000000000000
+      internalID: -6762735984563777538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_95
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 149
+        width: 27
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5355b251a78d87990800000000000000
+      internalID: -7387917169848527563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_96
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 149
+        width: 25
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6368ec06e81880b0800000000000000
+      internalID: -5726299549863484566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_97
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 149
+        width: 25
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 956c69e5fd794a260800000000000000
+      internalID: 7107973097517925977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_98
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 138
+        width: 25
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a89d21b36f8b7570800000000000000
+      internalID: 8465517582910068905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_99
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 138
+        width: 25
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e6b42e2d037cd20800000000000000
+      internalID: 3298658934370037258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_100
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 138
+        width: 25
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 755a9bcdb10536870800000000000000
+      internalID: 8674865387843200343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_101
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 138
+        width: 25
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32ae199811880710800000000000000
+      internalID: 1659718405334147642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_102
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 138
+        width: 25
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe82c9fe1f59e7b0800000000000000
+      internalID: -5194516108551221570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_103
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 138
+        width: 25
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c88eb451d2805250800000000000000
+      internalID: 5931384544828491973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_104
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 123
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272d919e11e7f2ae0800000000000000
+      internalID: -1571899129538686350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_105
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 123
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21bd1990f00e5080800000000000000
+      internalID: -9196912355682963156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_106
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 123
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205f4d7a4468b2bf0800000000000000
+      internalID: -348036916759431934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_107
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 123
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7a6fe39869e5fb0800000000000000
+      internalID: -4657119448443476001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_108
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 123
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2527cce8014a95850800000000000000
+      internalID: 6366299939287102034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_109
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 123
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d13bba335884c3910800000000000000
+      internalID: 1818408086485578525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_110
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 117
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e0294048bc9b30e0800000000000000
+      internalID: -2289063670421315352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_111
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 117
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b268e4aabd3da31b0800000000000000
+      internalID: -5675991439938517461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_112
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 117
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12680589e6318650800000000000000
+      internalID: 6233323735844676122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_113
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 117
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e4169df630713d0800000000000000
+      internalID: -3236114028319125881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_114
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 117
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3590c9e1b19cca360800000000000000
+      internalID: 7182336624063940947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_115
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 117
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93e6819d235add5a0800000000000000
+      internalID: -6494853449789182407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_116
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 107
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2c90474d3d344a0800000000000000
+      internalID: -6610206918616431930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_117
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 107
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad4fb2eed841846b0800000000000000
+      internalID: -5311973160664697638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_118
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 107
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79386896456dfe820800000000000000
+      internalID: 2949811938986984343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_119
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 107
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9cb3cf90eb58770800000000000000
+      internalID: 8612498812511701473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_120
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 107
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d56707d9cd011a0800000000000000
+      internalID: -6840725265221001958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_121
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 107
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a52b4c13c181d80800000000000000
+      internalID: -8279836914841658857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_122
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 103
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 508b9779a8f35f010800000000000000
+      internalID: 1221952738380331013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_123
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 103
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3376ad70ad6974250800000000000000
+      internalID: 5928873297635338035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_124
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 103
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f24bb7dc8f0e4b5b0800000000000000
+      internalID: -5353406697832729553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_125
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 103
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f19b8bf05804aac0800000000000000
+      internalID: -3844939037956926989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_126
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 103
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283af586df201b390800000000000000
+      internalID: -7804453391855279230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_127
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 103
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7521eea90e46bf130800000000000000
+      internalID: 3601583242847588951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_128
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 0
+        width: 25
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f55a67d819e31a90800000000000000
+      internalID: -7344270274408589831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_129
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 0
+        width: 25
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b922ceb87299ca180800000000000000
+      internalID: -9102732351692332389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_130
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 0
+        width: 25
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ff6ac3ceea62a40800000000000000
+      internalID: 5343150337574764338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_131
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 0
+        width: 25
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55197541c44474700800000000000000
+      internalID: 524462975161438549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_132
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 0
+        width: 25
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dccf35313503105c0800000000000000
+      internalID: -4251063439896347443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_133
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 0
+        width: 25
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e0cd0696ac2a450800000000000000
+      internalID: 6098659399358483976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_134
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 0
+        width: 25
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8724884a9febca470800000000000000
+      internalID: 8407304583810400888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_135
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 0
+        width: 25
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b39829f8780457f0800000000000000
+      internalID: -624865132628372555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_136
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 0
+        width: 25
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a4c6d63df74a110800000000000000
+      internalID: 1271281540875963024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_137
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 0
+        width: 25
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f87b1bb75f1f17e10800000000000000
+      internalID: 2193800530150668175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_138
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 0
+        width: 25
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff0b752d7ef36520800000000000000
+      internalID: 2694276815550877690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_139
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 0
+        width: 25
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40714197e6ec1b680800000000000000
+      internalID: -8740978427876337916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_140
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 0
+        width: 25
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a31c193ff9927880800000000000000
+      internalID: -8614653815752485980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_141
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 0
+        width: 25
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 187da9866fa0a28d0800000000000000
+      internalID: -2870469759062059135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_142
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 0
+        width: 25
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cb53f1fcee970650800000000000000
+      internalID: 6199098152607505347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_143
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 0
+        width: 25
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640ae4f2307265cd0800000000000000
+      internalID: -2569823642736222138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_144
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 0
+        width: 25
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009db5257c9c73200800000000000000
+      internalID: 159818169712367872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamCore_145
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 0
+        width: 25
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b29ee4b9a477360800000000000000
+      internalID: 7167279362887723811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BeamCore_0: -5146637630438088310
+      BeamCore_1: -412858532520310496
+      BeamCore_10: 394752586616482499
+      BeamCore_100: 8674865387843200343
+      BeamCore_101: 1659718405334147642
+      BeamCore_102: -5194516108551221570
+      BeamCore_103: 5931384544828491973
+      BeamCore_104: -1571899129538686350
+      BeamCore_105: -9196912355682963156
+      BeamCore_106: -348036916759431934
+      BeamCore_107: -4657119448443476001
+      BeamCore_108: 6366299939287102034
+      BeamCore_109: 1818408086485578525
+      BeamCore_11: 2075709743372775748
+      BeamCore_110: -2289063670421315352
+      BeamCore_111: -5675991439938517461
+      BeamCore_112: 6233323735844676122
+      BeamCore_113: -3236114028319125881
+      BeamCore_114: 7182336624063940947
+      BeamCore_115: -6494853449789182407
+      BeamCore_116: -6610206918616431930
+      BeamCore_117: -5311973160664697638
+      BeamCore_118: 2949811938986984343
+      BeamCore_119: 8612498812511701473
+      BeamCore_12: -6725786864688809287
+      BeamCore_120: -6840725265221001958
+      BeamCore_121: -8279836914841658857
+      BeamCore_122: 1221952738380331013
+      BeamCore_123: 5928873297635338035
+      BeamCore_124: -5353406697832729553
+      BeamCore_125: -3844939037956926989
+      BeamCore_126: -7804453391855279230
+      BeamCore_127: 3601583242847588951
+      BeamCore_128: -7344270274408589831
+      BeamCore_129: -9102732351692332389
+      BeamCore_13: -5563972083978058065
+      BeamCore_130: 5343150337574764338
+      BeamCore_131: 524462975161438549
+      BeamCore_132: -4251063439896347443
+      BeamCore_133: 6098659399358483976
+      BeamCore_134: 8407304583810400888
+      BeamCore_135: -624865132628372555
+      BeamCore_136: 1271281540875963024
+      BeamCore_137: 2193800530150668175
+      BeamCore_138: 2694276815550877690
+      BeamCore_139: -8740978427876337916
+      BeamCore_14: 5975962259021262339
+      BeamCore_140: -8614653815752485980
+      BeamCore_141: -2870469759062059135
+      BeamCore_142: 6199098152607505347
+      BeamCore_143: -2569823642736222138
+      BeamCore_144: 159818169712367872
+      BeamCore_145: 7167279362887723811
+      BeamCore_15: 1038016959080768686
+      BeamCore_16: -7988577283529587635
+      BeamCore_17: 8074820486789801228
+      BeamCore_18: -136491485285607992
+      BeamCore_19: -2324786267869176065
+      BeamCore_2: 8166735458306928277
+      BeamCore_20: 5080161304006116853
+      BeamCore_21: -3028056973244587178
+      BeamCore_22: 4119152243762998294
+      BeamCore_23: -7006028109050768680
+      BeamCore_24: -5518578791158017742
+      BeamCore_25: 4293480656198385752
+      BeamCore_26: -3077970577084647849
+      BeamCore_27: -4671298264931510861
+      BeamCore_28: 363655709253311245
+      BeamCore_29: 7874723412265073708
+      BeamCore_3: 4438825567981179372
+      BeamCore_30: 4609947433574676352
+      BeamCore_31: -5677178538401805529
+      BeamCore_32: 1989425625440502583
+      BeamCore_33: 4985027580912621209
+      BeamCore_34: -6006220509066918695
+      BeamCore_35: 6706279412246848470
+      BeamCore_36: 6468821406414089361
+      BeamCore_37: 3928737211813313334
+      BeamCore_38: -2927083167716150594
+      BeamCore_39: 4543673391974958907
+      BeamCore_4: -2695199807962544576
+      BeamCore_40: -7699224677738498949
+      BeamCore_41: 5308812655616209689
+      BeamCore_42: 7369737039391939452
+      BeamCore_43: 6727404848590710057
+      BeamCore_44: 9196332761898416145
+      BeamCore_45: 3913436209555801819
+      BeamCore_46: 7925159901312952797
+      BeamCore_47: 8966038085000273890
+      BeamCore_48: 8869763543218561204
+      BeamCore_49: -5265554260528869790
+      BeamCore_5: -8994371210064591515
+      BeamCore_50: -3750576979783330501
+      BeamCore_51: -5605800111897879568
+      BeamCore_52: 8341489880822213018
+      BeamCore_53: -7695321938947015698
+      BeamCore_54: 5140892480129396349
+      BeamCore_55: 5074737335371975015
+      BeamCore_56: -3575066901435830921
+      BeamCore_57: 1688961537418746852
+      BeamCore_58: -2693144968619268126
+      BeamCore_59: 6107642666296697032
+      BeamCore_6: -5845111777230473172
+      BeamCore_60: -259149283426168729
+      BeamCore_61: -2346633554208103479
+      BeamCore_62: 1170070806660106041
+      BeamCore_63: -2773119661960463749
+      BeamCore_64: 6106689622291231939
+      BeamCore_65: 6520361733720237677
+      BeamCore_66: 5236240540967227630
+      BeamCore_67: -6692663539806981330
+      BeamCore_68: 128347774847506051
+      BeamCore_69: 8255769505997954437
+      BeamCore_7: 8422663451772474549
+      BeamCore_70: -7478490916133784573
+      BeamCore_71: 6875037751479314041
+      BeamCore_72: -2752567021690159080
+      BeamCore_73: -491446543344225551
+      BeamCore_74: -8493313730921382438
+      BeamCore_75: 9181419677470601556
+      BeamCore_76: -8780997093933853631
+      BeamCore_77: -202454971099594148
+      BeamCore_78: -2745648232095057191
+      BeamCore_79: -6454479365408077314
+      BeamCore_8: 8724179595946078066
+      BeamCore_80: -6364470805301983573
+      BeamCore_81: -5833712037283274293
+      BeamCore_82: 2931569180583138503
+      BeamCore_83: 7393899464676728780
+      BeamCore_84: 951681315764739326
+      BeamCore_85: -508965937057172915
+      BeamCore_86: -4137425057440540843
+      BeamCore_87: -6473344815824073279
+      BeamCore_88: -6593128518062211833
+      BeamCore_89: -5736116241695670666
+      BeamCore_9: 56679828287833649
+      BeamCore_90: 8172693605303457687
+      BeamCore_91: 3269649319432614142
+      BeamCore_92: 841841623647585852
+      BeamCore_93: 685895908158813460
+      BeamCore_94: -6762735984563777538
+      BeamCore_95: -7387917169848527563
+      BeamCore_96: -5726299549863484566
+      BeamCore_97: 7107973097517925977
+      BeamCore_98: 8465517582910068905
+      BeamCore_99: 3298658934370037258
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

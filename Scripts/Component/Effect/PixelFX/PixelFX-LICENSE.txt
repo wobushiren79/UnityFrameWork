@@ -1,0 +1,44 @@
+PixelFX for Unity — 特效配方与调色板来源
+https://github.com/winkidney/pixelfx-godot
+https://github.com/patch-gg/pixelfx
+https://www.spritefusion.com/pixel-art-vfx
+
+本模块参考 winkidney 的 Godot 移植与 Patch 的原始特效。
+第一组使用 impacts/hit-spark、fire/torch、explosions/small-explosion、
+lightning/lightning-strike 和 ice/frost-nova。
+第二组参考 pixelfx-godot 版本 88eeaaf3033987843265eb81f6061510c0dd664d，
+包含 melee/sword-slash、impacts/shield-block、explosions/dirt-explosion、
+ice/ice-shatter、water/splash、pickups/coin-spin、pickups/collect-burst、
+pickups/loot-beam、holy/heal 和 explosions/firework-burst。
+奥术组使用同一版本的 src/core、src/fx/arcane 与 godot-particle/build/fx/arcane。
+包含 arcane-beam、arcane-missiles、arcane-orb、spell-charge、mana-burst、
+star-fall、rune-circle、magic-circle-cast、portal、blink-in、blink-out 和 time-stop。
+其余 217 项对应同一版本 src/fx/index.js 中的其它条目。21 类共 244 项，
+预制体及源模块的逐项对应关系见同目录下的 README.md。
+图形与光效取自 src/core、src/fx 的程序绘制输出，Unity 原生粒子系统负责选帧、
+发射、运动和碰撞。天气中的雨雪、落叶、花瓣、飞虫和光尘另用原生发射器实现。
+需要角色蒙版的特效使用自绘的水晶轮廓。界面效果中的像素文字由 src/core/font.js 绘制。
+未使用 gallery/fonts 或演示角色资源。
+
+MIT License
+
+Copyright (c) 2026 Patch
+Copyright (c) 2026 Hugo Duprez
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.

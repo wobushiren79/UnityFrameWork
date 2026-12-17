@@ -1,0 +1,871 @@
+fileFormatVersion: 2
+guid: 2a22fc3895057c34daa5230f969bcc89
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3940557085728739849
+    second: GroundShock_0
+  - first:
+      213: 2186082965159134177
+    second: GroundShock_1
+  - first:
+      213: 8233366641826904806
+    second: GroundShock_2
+  - first:
+      213: 2868365828917843329
+    second: GroundShock_3
+  - first:
+      213: 2199077312954941748
+    second: GroundShock_4
+  - first:
+      213: -3799446906020713403
+    second: GroundShock_5
+  - first:
+      213: 9175531415396267979
+    second: GroundShock_6
+  - first:
+      213: 8485646470247334758
+    second: GroundShock_7
+  - first:
+      213: -5756345310014349761
+    second: GroundShock_8
+  - first:
+      213: -7894839477329184776
+    second: GroundShock_9
+  - first:
+      213: 1511309634668795590
+    second: GroundShock_10
+  - first:
+      213: -5851801339222820835
+    second: GroundShock_11
+  - first:
+      213: 7869563787800617761
+    second: GroundShock_12
+  - first:
+      213: -4974193098343250300
+    second: GroundShock_13
+  - first:
+      213: 6447721827685045517
+    second: GroundShock_14
+  - first:
+      213: 5624047749242530729
+    second: GroundShock_15
+  - first:
+      213: 5492802046241640359
+    second: GroundShock_16
+  - first:
+      213: -6118504641944187685
+    second: GroundShock_17
+  - first:
+      213: -6243809677922131686
+    second: GroundShock_18
+  - first:
+      213: -6295487140111785450
+    second: GroundShock_19
+  - first:
+      213: -8830552634916116247
+    second: GroundShock_20
+  - first:
+      213: -699439058958693619
+    second: GroundShock_21
+  - first:
+      213: 3886405044663898870
+    second: GroundShock_22
+  - first:
+      213: 5904966774231409663
+    second: GroundShock_23
+  - first:
+      213: 8370328120112873644
+    second: GroundShock_24
+  - first:
+      213: -6710805478015419286
+    second: GroundShock_25
+  - first:
+      213: 6089857844607354470
+    second: GroundShock_26
+  - first:
+      213: -3343624841078795735
+    second: GroundShock_27
+  - first:
+      213: 1195278929546273244
+    second: GroundShock_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: GroundShock_0
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 489
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9029200aacbafa630800000000000000
+      internalID: 3940557085728739849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_1
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 458
+        width: 35
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e3c7dbdfd6865e10800000000000000
+      internalID: 2186082965159134177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_2
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 452
+        width: 35
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eab4a7a65bc24270800000000000000
+      internalID: 8233366641826904806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_3
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 424
+        width: 65
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 185548e268b7ec720800000000000000
+      internalID: 2868365828917843329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_4
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 416
+        width: 65
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 431cc483a21b48e10800000000000000
+      internalID: 2199077312954941748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_5
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 390
+        width: 89
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54cada75b27a54bc0800000000000000
+      internalID: -3799446906020713403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_6
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 381
+        width: 89
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7b1205539065f70800000000000000
+      internalID: 9175531415396267979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_7
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 356
+        width: 111
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 663c3ac718213c570800000000000000
+      internalID: 8485646470247334758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_8
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 345
+        width: 111
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3edb10607a5d10b0800000000000000
+      internalID: -5756345310014349761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_9
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 322
+        width: 129
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f73013f255ef6290800000000000000
+      internalID: -7894839477329184776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_10
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 310
+        width: 129
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c61f000b1049f410800000000000000
+      internalID: 1511309634668795590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_11
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 288
+        width: 143
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d18f777afa93acea0800000000000000
+      internalID: -5851801339222820835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_12
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 275
+        width: 143
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 123222df19e463d60800000000000000
+      internalID: 7869563787800617761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_13
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 254
+        width: 155
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4860d014bbd18fab0800000000000000
+      internalID: -4974193098343250300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_14
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 240
+        width: 155
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0513bd37d8ea7950800000000000000
+      internalID: 6447721827685045517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_15
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 221
+        width: 163
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9abaf6561a1ac0e40800000000000000
+      internalID: 5624047749242530729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_16
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 206
+        width: 163
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af85c3eb5a5a3c40800000000000000
+      internalID: 5492802046241640359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_17
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 186
+        width: 171
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdc86540274b61ba0800000000000000
+      internalID: -6118504641944187685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_18
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 172
+        width: 171
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a112e46dd288959a0800000000000000
+      internalID: -6243809677922131686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_19
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 153
+        width: 175
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 612e89d0dcfe1a8a0800000000000000
+      internalID: -6295487140111785450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_20
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 137
+        width: 175
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e86f613a23937580800000000000000
+      internalID: -8830552634916116247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_21
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 118
+        width: 179
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0bcbb4b1e71b46f0800000000000000
+      internalID: -699439058958693619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_22
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 103
+        width: 179
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f25a7c0cc84fe530800000000000000
+      internalID: 3886405044663898870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_23
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 84
+        width: 181
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff32c8ccef7a2f150800000000000000
+      internalID: 5904966774231409663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_24
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 69
+        width: 181
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca08accc311692470800000000000000
+      internalID: 8370328120112873644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_25
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 51
+        width: 181
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c352e19fd6ed2a0800000000000000
+      internalID: -6710805478015419286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_26
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 35
+        width: 181
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6668278b175838450800000000000000
+      internalID: 6089857844607354470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_27
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 17
+        width: 181
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 922935d1cee0991d0800000000000000
+      internalID: -3343624841078795735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: GroundShock_28
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 1
+        width: 181
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd16d138adb769010800000000000000
+      internalID: 1195278929546273244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      GroundShock_0: 3940557085728739849
+      GroundShock_1: 2186082965159134177
+      GroundShock_10: 1511309634668795590
+      GroundShock_11: -5851801339222820835
+      GroundShock_12: 7869563787800617761
+      GroundShock_13: -4974193098343250300
+      GroundShock_14: 6447721827685045517
+      GroundShock_15: 5624047749242530729
+      GroundShock_16: 5492802046241640359
+      GroundShock_17: -6118504641944187685
+      GroundShock_18: -6243809677922131686
+      GroundShock_19: -6295487140111785450
+      GroundShock_2: 8233366641826904806
+      GroundShock_20: -8830552634916116247
+      GroundShock_21: -699439058958693619
+      GroundShock_22: 3886405044663898870
+      GroundShock_23: 5904966774231409663
+      GroundShock_24: 8370328120112873644
+      GroundShock_25: -6710805478015419286
+      GroundShock_26: 6089857844607354470
+      GroundShock_27: -3343624841078795735
+      GroundShock_28: 1195278929546273244
+      GroundShock_3: 2868365828917843329
+      GroundShock_4: 2199077312954941748
+      GroundShock_5: -3799446906020713403
+      GroundShock_6: 9175531415396267979
+      GroundShock_7: 8485646470247334758
+      GroundShock_8: -5756345310014349761
+      GroundShock_9: -7894839477329184776
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

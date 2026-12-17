@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: 3d19428c9dbbb1742a3bec851ff981cd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5160659805313422567
+    second: WaterCrown_0
+  - first:
+      213: -83293732923094602
+    second: WaterCrown_1
+  - first:
+      213: -4760984600551820596
+    second: WaterCrown_2
+  - first:
+      213: 1646401024229065440
+    second: WaterCrown_3
+  - first:
+      213: -6451051892237586233
+    second: WaterCrown_4
+  - first:
+      213: -718734995365474175
+    second: WaterCrown_5
+  - first:
+      213: -6966092687528396867
+    second: WaterCrown_6
+  - first:
+      213: -4310766373748145069
+    second: WaterCrown_7
+  - first:
+      213: -6041146670967858503
+    second: WaterCrown_8
+  - first:
+      213: 3631562510642795205
+    second: WaterCrown_9
+  - first:
+      213: -5041288302917147397
+    second: WaterCrown_10
+  - first:
+      213: -5650517954648686859
+    second: WaterCrown_11
+  - first:
+      213: 3071724249689912596
+    second: WaterCrown_12
+  - first:
+      213: 3237504350706308980
+    second: WaterCrown_13
+  - first:
+      213: -7199175300135392653
+    second: WaterCrown_14
+  - first:
+      213: 8621871160213569
+    second: WaterCrown_15
+  - first:
+      213: 5988451926759576621
+    second: WaterCrown_16
+  - first:
+      213: 8583065990646590082
+    second: WaterCrown_17
+  - first:
+      213: -6107457502028102578
+    second: WaterCrown_18
+  - first:
+      213: -2634435266741489194
+    second: WaterCrown_19
+  - first:
+      213: 623045828166993456
+    second: WaterCrown_20
+  - first:
+      213: -6150841999057288601
+    second: WaterCrown_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WaterCrown_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 205
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4d75620c85e9740800000000000000
+      internalID: 5160659805313422567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterCrown_1
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 204
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b94a1d8ac418def0800000000000000
+      internalID: -83293732923094602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterCrown_2
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 204
+        width: 41
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2f0070bb59dedb0800000000000000
+      internalID: -4760984600551820596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterCrown_3
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 204
+        width: 43
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e2430f220139d610800000000000000
+      internalID: 1646401024229065440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterCrown_4
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 164
+        width: 43
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0319fab724976a0800000000000000
+      internalID: -6451051892237586233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterCrown_5
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 164
+        width: 43
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1805999645a8606f0800000000000000
+      internalID: -718734995365474175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterCrown_6
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 163
+        width: 38
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db77c6fcb97735f90800000000000000
+      internalID: -6966092687528396867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterCrown_7
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 163
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3540b0f82d41d24c0800000000000000
+      internalID: -4310766373748145069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterCrown_8
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 124
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba5de03c19892ca0800000000000000
+      internalID: -6041146670967858503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterCrown_9
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 123
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c25d72dcd6e56230800000000000000
+      internalID: 3631562510642795205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterCrown_10
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 123
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf4aa469ffeb90ab0800000000000000
+      internalID: -5041288302917147397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterCrown_11
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 126
+        width: 7
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5feb234abd35591b0800000000000000
+      internalID: -5650517954648686859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterCrown_12
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 126
+        width: 7
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41578be2ee4f0aa20800000000000000
+      internalID: 3071724249689912596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterCrown_13
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 86
+        width: 7
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47791aecd0dedec20800000000000000
+      internalID: 3237504350706308980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterCrown_14
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 86
+        width: 7
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ae9a71534671c90800000000000000
+      internalID: -7199175300135392653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterCrown_15
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 86
+        width: 7
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 140cdcfcb81ae1000800000000000000
+      internalID: 8621871160213569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterCrown_16
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 86
+        width: 7
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2412099c414b1350800000000000000
+      internalID: 5988451926759576621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterCrown_17
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 46
+        width: 7
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ae9302b0d2d1770800000000000000
+      internalID: 8583065990646590082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterCrown_18
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 6
+        width: 7
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4402d6b2c3fd3ba0800000000000000
+      internalID: -6107457502028102578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterCrown_19
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 46
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1bc1e251b907bd0800000000000000
+      internalID: -2634435266741489194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterCrown_20
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 46
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036cea231e085a800800000000000000
+      internalID: 623045828166993456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WaterCrown_21
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 6
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76203a85ac1d3aaa0800000000000000
+      internalID: -6150841999057288601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      WaterCrown_0: 5160659805313422567
+      WaterCrown_1: -83293732923094602
+      WaterCrown_10: -5041288302917147397
+      WaterCrown_11: -5650517954648686859
+      WaterCrown_12: 3071724249689912596
+      WaterCrown_13: 3237504350706308980
+      WaterCrown_14: -7199175300135392653
+      WaterCrown_15: 8621871160213569
+      WaterCrown_16: 5988451926759576621
+      WaterCrown_17: 8583065990646590082
+      WaterCrown_18: -6107457502028102578
+      WaterCrown_19: -2634435266741489194
+      WaterCrown_2: -4760984600551820596
+      WaterCrown_20: 623045828166993456
+      WaterCrown_21: -6150841999057288601
+      WaterCrown_3: 1646401024229065440
+      WaterCrown_4: -6451051892237586233
+      WaterCrown_5: -718734995365474175
+      WaterCrown_6: -6966092687528396867
+      WaterCrown_7: -4310766373748145069
+      WaterCrown_8: -6041146670967858503
+      WaterCrown_9: 3631562510642795205
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,793 @@
+fileFormatVersion: 2
+guid: 752ff3200a16c334cbb377cdc9f546f4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5276539401814597578
+    second: RingBack_0
+  - first:
+      213: 7071198831889735502
+    second: RingBack_1
+  - first:
+      213: -6535329993710571323
+    second: RingBack_2
+  - first:
+      213: -6877031183796063450
+    second: RingBack_3
+  - first:
+      213: 1069257553816486355
+    second: RingBack_4
+  - first:
+      213: 7442492388902546868
+    second: RingBack_5
+  - first:
+      213: -2675699181226217572
+    second: RingBack_6
+  - first:
+      213: 8894833082713119813
+    second: RingBack_7
+  - first:
+      213: 5606296937243704969
+    second: RingBack_8
+  - first:
+      213: -3169046849843864391
+    second: RingBack_9
+  - first:
+      213: 1809871566383673929
+    second: RingBack_10
+  - first:
+      213: 955087876347895988
+    second: RingBack_11
+  - first:
+      213: 550672754175500366
+    second: RingBack_12
+  - first:
+      213: 1293688285171375853
+    second: RingBack_13
+  - first:
+      213: -3654746353127661411
+    second: RingBack_14
+  - first:
+      213: -5299411971547910313
+    second: RingBack_15
+  - first:
+      213: -406016131703386316
+    second: RingBack_16
+  - first:
+      213: -6389539118754272534
+    second: RingBack_17
+  - first:
+      213: 5332297678817538801
+    second: RingBack_18
+  - first:
+      213: -4555070712835637721
+    second: RingBack_19
+  - first:
+      213: 7171943459041783202
+    second: RingBack_20
+  - first:
+      213: -3418872094161997035
+    second: RingBack_21
+  - first:
+      213: -5645316460364699240
+    second: RingBack_22
+  - first:
+      213: -2242857535225158031
+    second: RingBack_23
+  - first:
+      213: 1977521797879109836
+    second: RingBack_24
+  - first:
+      213: 5577773147822672473
+    second: RingBack_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RingBack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 101
+        width: 57
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acfd28031a80a3940800000000000000
+      internalID: 5276539401814597578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_1
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 71
+        width: 57
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4fd1fe6fd1f12260800000000000000
+      internalID: 7071198831889735502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_2
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 101
+        width: 57
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0fce21ff7dd45a0800000000000000
+      internalID: -6535329993710571323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_3
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 59
+        width: 35
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6233d8c0390ef80a0800000000000000
+      internalID: -6877031183796063450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_4
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 59
+        width: 39
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d182ac7414c6de00800000000000000
+      internalID: 1069257553816486355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_5
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 65
+        width: 33
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bda51c456b094760800000000000000
+      internalID: 7442492388902546868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_6
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 47
+        width: 45
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9f253965c10edad0800000000000000
+      internalID: -2675699181226217572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_7
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 53
+        width: 41
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c1287df8bc07b70800000000000000
+      internalID: 8894833082713119813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_8
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 47
+        width: 45
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e75c96c519dcd40800000000000000
+      internalID: 5606296937243704969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_9
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 53
+        width: 43
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc5c7e2ea84504d0800000000000000
+      internalID: -3169046849843864391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_10
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 35
+        width: 51
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942f06bb994fd1910800000000000000
+      internalID: 1809871566383673929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_11
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 41
+        width: 47
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0affefc57214d00800000000000000
+      internalID: 955087876347895988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_12
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 35
+        width: 51
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e40ed1cc3f164a700800000000000000
+      internalID: 550672754175500366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_13
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 41
+        width: 49
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dee59bf14aa14f110800000000000000
+      internalID: 1293688285171375853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_14
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 23
+        width: 53
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d90eba53e8bb74dc0800000000000000
+      internalID: -3654746353127661411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_15
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 29
+        width: 51
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75f2f6da3e4b476b0800000000000000
+      internalID: -5299411971547910313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_16
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 23
+        width: 55
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43fcdb8ba7a8d5af0800000000000000
+      internalID: -406016131703386316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_17
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 29
+        width: 53
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea6034560cc357a0800000000000000
+      internalID: -6389539118754272534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 11
+        width: 57
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f23f86bc70200a40800000000000000
+      internalID: 5332297678817538801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_19
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 17
+        width: 55
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e75aa025329c0c0800000000000000
+      internalID: -4555070712835637721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_20
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 11
+        width: 57
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad2f51d39cd78360800000000000000
+      internalID: 7171943459041783202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_21
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 17
+        width: 55
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5137afeb1f9bd80d0800000000000000
+      internalID: -3418872094161997035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5
+        width: 57
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 899eb47e69ec7a1b0800000000000000
+      internalID: -5645316460364699240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_23
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 57
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176a81374f4cfd0e0800000000000000
+      internalID: -2242857535225158031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_24
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 5
+        width: 57
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc81d2a0991917b10800000000000000
+      internalID: 1977521797879109836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RingBack_25
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 0
+        width: 57
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95acea9202b386d40800000000000000
+      internalID: 5577773147822672473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RingBack_0: 5276539401814597578
+      RingBack_1: 7071198831889735502
+      RingBack_10: 1809871566383673929
+      RingBack_11: 955087876347895988
+      RingBack_12: 550672754175500366
+      RingBack_13: 1293688285171375853
+      RingBack_14: -3654746353127661411
+      RingBack_15: -5299411971547910313
+      RingBack_16: -406016131703386316
+      RingBack_17: -6389539118754272534
+      RingBack_18: 5332297678817538801
+      RingBack_19: -4555070712835637721
+      RingBack_2: -6535329993710571323
+      RingBack_20: 7171943459041783202
+      RingBack_21: -3418872094161997035
+      RingBack_22: -5645316460364699240
+      RingBack_23: -2242857535225158031
+      RingBack_24: 1977521797879109836
+      RingBack_25: 5577773147822672473
+      RingBack_3: -6877031183796063450
+      RingBack_4: 1069257553816486355
+      RingBack_5: 7442492388902546868
+      RingBack_6: -2675699181226217572
+      RingBack_7: 8894833082713119813
+      RingBack_8: 5606296937243704969
+      RingBack_9: -3169046849843864391
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

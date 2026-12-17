@@ -1,0 +1,2171 @@
+fileFormatVersion: 2
+guid: bd1f119603fd208429478d3ef78a9dd7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5479129336791610710
+    second: Crescent_0
+  - first:
+      213: -6667201916694635827
+    second: Crescent_1
+  - first:
+      213: -2195105013199534343
+    second: Crescent_2
+  - first:
+      213: 8969558192174556431
+    second: Crescent_3
+  - first:
+      213: -642468808851982722
+    second: Crescent_4
+  - first:
+      213: 593656101530332997
+    second: Crescent_5
+  - first:
+      213: 4878093467342543358
+    second: Crescent_6
+  - first:
+      213: 2804694170893252164
+    second: Crescent_7
+  - first:
+      213: -7157234071198722237
+    second: Crescent_8
+  - first:
+      213: 7713380345194058388
+    second: Crescent_9
+  - first:
+      213: -5691145675627814896
+    second: Crescent_10
+  - first:
+      213: -7245628489644608505
+    second: Crescent_11
+  - first:
+      213: -6894456341090203537
+    second: Crescent_12
+  - first:
+      213: 7238411201597144466
+    second: Crescent_13
+  - first:
+      213: 8322707504352711997
+    second: Crescent_14
+  - first:
+      213: 2770844194233038416
+    second: Crescent_15
+  - first:
+      213: 1217303981327023651
+    second: Crescent_16
+  - first:
+      213: -6612163152420810838
+    second: Crescent_17
+  - first:
+      213: -1547098314827766380
+    second: Crescent_18
+  - first:
+      213: 6042372485386377101
+    second: Crescent_19
+  - first:
+      213: 4310835464109660767
+    second: Crescent_20
+  - first:
+      213: 3144146000852667874
+    second: Crescent_21
+  - first:
+      213: -7025438107042256313
+    second: Crescent_22
+  - first:
+      213: -3494310559127986294
+    second: Crescent_23
+  - first:
+      213: 8619346233817666506
+    second: Crescent_24
+  - first:
+      213: -3701320437445052373
+    second: Crescent_25
+  - first:
+      213: -5996219864505633763
+    second: Crescent_26
+  - first:
+      213: -6348797164394621230
+    second: Crescent_27
+  - first:
+      213: -8303253150772932989
+    second: Crescent_28
+  - first:
+      213: -7529994204782478734
+    second: Crescent_29
+  - first:
+      213: 3482608838706674553
+    second: Crescent_30
+  - first:
+      213: 6701151373378607269
+    second: Crescent_31
+  - first:
+      213: 7319889068298289887
+    second: Crescent_32
+  - first:
+      213: 7808673892779982802
+    second: Crescent_33
+  - first:
+      213: 5202511844724636252
+    second: Crescent_34
+  - first:
+      213: 3284624146156279960
+    second: Crescent_35
+  - first:
+      213: 3204050553207426941
+    second: Crescent_36
+  - first:
+      213: -297534495115682471
+    second: Crescent_37
+  - first:
+      213: -8198956885833975083
+    second: Crescent_38
+  - first:
+      213: 5130077987975641580
+    second: Crescent_39
+  - first:
+      213: -4025907242492414217
+    second: Crescent_40
+  - first:
+      213: -1465502066978154807
+    second: Crescent_41
+  - first:
+      213: -1245582674544675010
+    second: Crescent_42
+  - first:
+      213: 149439799498805326
+    second: Crescent_43
+  - first:
+      213: -4554933571337719480
+    second: Crescent_44
+  - first:
+      213: -3459558133285333192
+    second: Crescent_45
+  - first:
+      213: 615671159558278794
+    second: Crescent_46
+  - first:
+      213: -7488109401989172545
+    second: Crescent_47
+  - first:
+      213: -8957178926022116502
+    second: Crescent_48
+  - first:
+      213: -6587965231720233284
+    second: Crescent_49
+  - first:
+      213: 7368261700767646145
+    second: Crescent_50
+  - first:
+      213: -7834045731982362235
+    second: Crescent_51
+  - first:
+      213: 4859323336524245246
+    second: Crescent_52
+  - first:
+      213: 3795220177585614737
+    second: Crescent_53
+  - first:
+      213: -8330034330118688982
+    second: Crescent_54
+  - first:
+      213: -5033770160026721627
+    second: Crescent_55
+  - first:
+      213: 2235034709437842200
+    second: Crescent_56
+  - first:
+      213: 9181032089176185898
+    second: Crescent_57
+  - first:
+      213: 8921244378173560551
+    second: Crescent_58
+  - first:
+      213: 6346225562414895341
+    second: Crescent_59
+  - first:
+      213: -3169401901078623438
+    second: Crescent_60
+  - first:
+      213: -7479437975620984401
+    second: Crescent_61
+  - first:
+      213: -4725813394309125383
+    second: Crescent_62
+  - first:
+      213: 8761218220083197645
+    second: Crescent_63
+  - first:
+      213: -5590847495315972829
+    second: Crescent_64
+  - first:
+      213: 4985168224008153744
+    second: Crescent_65
+  - first:
+      213: 6428676628176535648
+    second: Crescent_66
+  - first:
+      213: -5994873470883524870
+    second: Crescent_67
+  - first:
+      213: -181404625617290943
+    second: Crescent_68
+  - first:
+      213: 6367990686233507710
+    second: Crescent_69
+  - first:
+      213: -2317544814182789951
+    second: Crescent_70
+  - first:
+      213: -2493446266935348667
+    second: Crescent_71
+  - first:
+      213: -890059769513334401
+    second: Crescent_72
+  - first:
+      213: -6988339534799668833
+    second: Crescent_73
+  - first:
+      213: -4089773438483043940
+    second: Crescent_74
+  - first:
+      213: -8606895110227059315
+    second: Crescent_75
+  - first:
+      213: -2599840238292694186
+    second: Crescent_76
+  - first:
+      213: 2724778645459652089
+    second: Crescent_77
+  - first:
+      213: -2680391249127364968
+    second: Crescent_78
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Crescent_0
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 234
+        width: 53
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa4d1ad5e836f3b0800000000000000
+      internalID: -5479129336791610710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_1
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 222
+        width: 75
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcadc9d5e275973a0800000000000000
+      internalID: -6667201916694635827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_2
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 221
+        width: 75
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f60093ee9b6981e0800000000000000
+      internalID: -2195105013199534343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_3
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 177
+        width: 75
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0562cc27a54a7c70800000000000000
+      internalID: 8969558192174556431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_4
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 177
+        width: 79
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e76fb15b50e7517f0800000000000000
+      internalID: -642468808851982722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_5
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 187
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f657a34171d3800800000000000000
+      internalID: 593656101530332997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_6
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 194
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef91b1ec92872b340800000000000000
+      internalID: 4878093467342543358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_7
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 155
+        width: 68
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44673bf0d764ce620800000000000000
+      internalID: 2804694170893252164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_8
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 195
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34790eb68856cac90800000000000000
+      internalID: -7157234071198722237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_9
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 150
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49295c48e8e6b0b60800000000000000
+      internalID: 7713380345194058388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_10
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 155
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0102437392df401b0800000000000000
+      internalID: -5691145675627814896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_11
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 116
+        width: 51
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7047844174b527b90800000000000000
+      internalID: -7245628489644608505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_12
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 150
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6801e57c78f150a0800000000000000
+      internalID: -6894456341090203537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_13
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 155
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29df76913a0047460800000000000000
+      internalID: 7238411201597144466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_14
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 116
+        width: 51
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35db6e2162308370800000000000000
+      internalID: 8322707504352711997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_15
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 161
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056b6353d14047620800000000000000
+      internalID: 2770844194233038416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_16
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 118
+        width: 48
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e7aae758bb4e010800000000000000
+      internalID: 1217303981327023651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_17
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 152
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aafc70745a0ec34a0800000000000000
+      internalID: -6612163152420810838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_18
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 161
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495e510974a978ae0800000000000000
+      internalID: -1547098314827766380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_19
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 143
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d879c08f2c1dad350800000000000000
+      internalID: 6042372485386377101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_20
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 151
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a996bc30a23db30800000000000000
+      internalID: 4310835464109660767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_21
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 143
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2edc9ce112042ab20800000000000000
+      internalID: 3144146000852667874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_22
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 151
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74ae0469341a08e90800000000000000
+      internalID: -7025438107042256313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_23
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 143
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f97446f07b18fc0800000000000000
+      internalID: -3494310559127986294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_24
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 150
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac39dce7bb11e9770800000000000000
+      internalID: 8619346233817666506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_25
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 151
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b28b13e2ca442acc0800000000000000
+      internalID: -3701320437445052373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_26
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 106
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1430057dc529cca0800000000000000
+      internalID: -5996219864505633763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_27
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 107
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d65049cd9a84e7a0800000000000000
+      internalID: -6348797164394621230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_28
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 111
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e490c704be4cc80800000000000000
+      internalID: -8303253150772932989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_29
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 108
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ab0379a26108790800000000000000
+      internalID: -7529994204782478734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_30
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 102
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b3fb28946b45030800000000000000
+      internalID: 3482608838706674553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_31
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 106
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a85a5c7ba54ffc50800000000000000
+      internalID: 6701151373378607269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_32
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 107
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd24f2f3358759560800000000000000
+      internalID: 7319889068298289887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_33
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 111
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df740a888bfd5c60800000000000000
+      internalID: 7808673892779982802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_34
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 108
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5af29c65f8033840800000000000000
+      internalID: 5202511844724636252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_35
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 89
+        width: 15
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 898d05c1244559d20800000000000000
+      internalID: 3284624146156279960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_36
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 106
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f825a9003177c20800000000000000
+      internalID: 3204050553207426941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_37
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 107
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95d543ef3f1fedbf0800000000000000
+      internalID: -297534495115682471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_38
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 111
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5da7f1bf624773e80800000000000000
+      internalID: -8198956885833975083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_39
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 108
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce9b65fefb2b13740800000000000000
+      internalID: 5130077987975641580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_40
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 89
+        width: 13
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6319071ba1128c0800000000000000
+      internalID: -4025907242492414217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_41
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 99
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c69a2872ad79abe0800000000000000
+      internalID: -1465502066978154807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_42
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 74
+        width: 46
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e373269282dc6bee0800000000000000
+      internalID: -1245582674544675010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_43
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 96
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e409e64b4bae21200800000000000000
+      internalID: 149439799498805326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_44
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 99
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841f9e8cc00a9c0c0800000000000000
+      internalID: -4554933571337719480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_45
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 94
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 837d6b1153e2dffc0800000000000000
+      internalID: -3459558133285333192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_46
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 99
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e8ceb58ad4b8800800000000000000
+      internalID: 615671159558278794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_47
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 94
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb23c2f2c24e41890800000000000000
+      internalID: -7488109401989172545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_48
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 62
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b36d45935b1b380800000000000000
+      internalID: -8957178926022116502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_49
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 63
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb601bab688d294a0800000000000000
+      internalID: -6587965231720233284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_50
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 67
+        width: 19
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c10f566af2514660800000000000000
+      internalID: 7368261700767646145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_51
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 64
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 589b60fc9e0e74390800000000000000
+      internalID: -7834045731982362235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_52
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 45
+        width: 13
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef82b4a24d8cf6340800000000000000
+      internalID: 4859323336524245246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_53
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 62
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19fa261c4a45ba430800000000000000
+      internalID: 3795220177585614737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_54
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 63
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2f677249e5c56c80800000000000000
+      internalID: -8330034330118688982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_55
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 67
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a265a2a5b4742ab0800000000000000
+      internalID: -5033770160026721627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_56
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 34
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81306bcf930740f10800000000000000
+      internalID: 2235034709437842200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_57
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 64
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2c1fcaba04996f70800000000000000
+      internalID: 9181032089176185898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_58
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 62
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e65c73ce70aecb70800000000000000
+      internalID: 8921244378173560551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_59
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 63
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de05e387682521850800000000000000
+      internalID: 6346225562414895341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_60
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 67
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23bc2cf53c50404d0800000000000000
+      internalID: -3169401901078623438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_61
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 45
+        width: 51
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa16b87f9c2b33890800000000000000
+      internalID: -7479437975620984401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_62
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 64
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9faeb6d91c98a6eb0800000000000000
+      internalID: -4725813394309125383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_63
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 55
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc63dbf5d89169970800000000000000
+      internalID: 8761218220083197645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_64
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 50
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d1f4813d15962b0800000000000000
+      internalID: -5590847495315972829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_65
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 55
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a22915610ee2540800000000000000
+      internalID: 4985168224008153744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_66
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 52
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060815e255f373950800000000000000
+      internalID: 6428676628176535648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_67
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 55
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe0396275eedcca0800000000000000
+      internalID: -5994873470883524870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_68
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 52
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 149f77144758b7df0800000000000000
+      internalID: -181404625617290943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_69
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 18
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77b1f14ac5af5850800000000000000
+      internalID: 6367990686233507710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_70
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 27
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc0697354d66dfd0800000000000000
+      internalID: -2317544814182789951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_71
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1
+        width: 51
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5427bc0c4df756dd0800000000000000
+      internalID: -2493446266935348667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_72
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 20
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79aa49fa5fd5a3f0800000000000000
+      internalID: -890059769513334401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_73
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 18
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f99727a083e640f90800000000000000
+      internalID: -6988339534799668833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_74
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 27
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c99e36be9b43e37c0800000000000000
+      internalID: -4089773438483043940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_75
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 1
+        width: 13
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8d9edf9f7a2e8880800000000000000
+      internalID: -8606895110227059315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_76
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 11
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65b0ccbe3138bebd0800000000000000
+      internalID: -2599840238292694186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_77
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 8
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fd4136ddbb50d520800000000000000
+      internalID: 2724778645459652089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Crescent_78
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 11
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 896a2b83c565dcad0800000000000000
+      internalID: -2680391249127364968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Crescent_0: -5479129336791610710
+      Crescent_1: -6667201916694635827
+      Crescent_10: -5691145675627814896
+      Crescent_11: -7245628489644608505
+      Crescent_12: -6894456341090203537
+      Crescent_13: 7238411201597144466
+      Crescent_14: 8322707504352711997
+      Crescent_15: 2770844194233038416
+      Crescent_16: 1217303981327023651
+      Crescent_17: -6612163152420810838
+      Crescent_18: -1547098314827766380
+      Crescent_19: 6042372485386377101
+      Crescent_2: -2195105013199534343
+      Crescent_20: 4310835464109660767
+      Crescent_21: 3144146000852667874
+      Crescent_22: -7025438107042256313
+      Crescent_23: -3494310559127986294
+      Crescent_24: 8619346233817666506
+      Crescent_25: -3701320437445052373
+      Crescent_26: -5996219864505633763
+      Crescent_27: -6348797164394621230
+      Crescent_28: -8303253150772932989
+      Crescent_29: -7529994204782478734
+      Crescent_3: 8969558192174556431
+      Crescent_30: 3482608838706674553
+      Crescent_31: 6701151373378607269
+      Crescent_32: 7319889068298289887
+      Crescent_33: 7808673892779982802
+      Crescent_34: 5202511844724636252
+      Crescent_35: 3284624146156279960
+      Crescent_36: 3204050553207426941
+      Crescent_37: -297534495115682471
+      Crescent_38: -8198956885833975083
+      Crescent_39: 5130077987975641580
+      Crescent_4: -642468808851982722
+      Crescent_40: -4025907242492414217
+      Crescent_41: -1465502066978154807
+      Crescent_42: -1245582674544675010
+      Crescent_43: 149439799498805326
+      Crescent_44: -4554933571337719480
+      Crescent_45: -3459558133285333192
+      Crescent_46: 615671159558278794
+      Crescent_47: -7488109401989172545
+      Crescent_48: -8957178926022116502
+      Crescent_49: -6587965231720233284
+      Crescent_5: 593656101530332997
+      Crescent_50: 7368261700767646145
+      Crescent_51: -7834045731982362235
+      Crescent_52: 4859323336524245246
+      Crescent_53: 3795220177585614737
+      Crescent_54: -8330034330118688982
+      Crescent_55: -5033770160026721627
+      Crescent_56: 2235034709437842200
+      Crescent_57: 9181032089176185898
+      Crescent_58: 8921244378173560551
+      Crescent_59: 6346225562414895341
+      Crescent_6: 4878093467342543358
+      Crescent_60: -3169401901078623438
+      Crescent_61: -7479437975620984401
+      Crescent_62: -4725813394309125383
+      Crescent_63: 8761218220083197645
+      Crescent_64: -5590847495315972829
+      Crescent_65: 4985168224008153744
+      Crescent_66: 6428676628176535648
+      Crescent_67: -5994873470883524870
+      Crescent_68: -181404625617290943
+      Crescent_69: 6367990686233507710
+      Crescent_7: 2804694170893252164
+      Crescent_70: -2317544814182789951
+      Crescent_71: -2493446266935348667
+      Crescent_72: -890059769513334401
+      Crescent_73: -6988339534799668833
+      Crescent_74: -4089773438483043940
+      Crescent_75: -8606895110227059315
+      Crescent_76: -2599840238292694186
+      Crescent_77: 2724778645459652089
+      Crescent_78: -2680391249127364968
+      Crescent_8: -7157234071198722237
+      Crescent_9: 7713380345194058388
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

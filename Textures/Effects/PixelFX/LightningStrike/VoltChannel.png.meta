@@ -1,0 +1,1001 @@
+fileFormatVersion: 2
+guid: 06cc34a847a03eb4aaa50b49e1e8fcc1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7348400962840026781
+    second: VoltChannel_0
+  - first:
+      213: 2463498538563268853
+    second: VoltChannel_1
+  - first:
+      213: 7887396119885251486
+    second: VoltChannel_2
+  - first:
+      213: 3083056501196605105
+    second: VoltChannel_3
+  - first:
+      213: 6054928350167210682
+    second: VoltChannel_4
+  - first:
+      213: 6539643663298606723
+    second: VoltChannel_5
+  - first:
+      213: 433562536157164646
+    second: VoltChannel_6
+  - first:
+      213: -8779079810264651027
+    second: VoltChannel_7
+  - first:
+      213: 3463913052707719628
+    second: VoltChannel_8
+  - first:
+      213: -3646505743308904410
+    second: VoltChannel_9
+  - first:
+      213: 4503124633564047058
+    second: VoltChannel_10
+  - first:
+      213: -7671168396543380317
+    second: VoltChannel_11
+  - first:
+      213: -6073237156881847955
+    second: VoltChannel_12
+  - first:
+      213: -904783425664327983
+    second: VoltChannel_13
+  - first:
+      213: 1441663034134376546
+    second: VoltChannel_14
+  - first:
+      213: -1545485801092383246
+    second: VoltChannel_15
+  - first:
+      213: 5069639243443409157
+    second: VoltChannel_16
+  - first:
+      213: 1064827261215097679
+    second: VoltChannel_17
+  - first:
+      213: -250296472604118922
+    second: VoltChannel_18
+  - first:
+      213: 1248463964560338932
+    second: VoltChannel_19
+  - first:
+      213: 9021352719512747590
+    second: VoltChannel_20
+  - first:
+      213: 3680941037909400279
+    second: VoltChannel_21
+  - first:
+      213: -3330505199506477038
+    second: VoltChannel_22
+  - first:
+      213: -2765215931355828411
+    second: VoltChannel_23
+  - first:
+      213: -8739186481494935680
+    second: VoltChannel_24
+  - first:
+      213: 4509044241617167022
+    second: VoltChannel_25
+  - first:
+      213: -6207214621927874786
+    second: VoltChannel_26
+  - first:
+      213: -8630265381369447000
+    second: VoltChannel_27
+  - first:
+      213: 781355975992605853
+    second: VoltChannel_28
+  - first:
+      213: 7520956493415745741
+    second: VoltChannel_29
+  - first:
+      213: -4014427903064339318
+    second: VoltChannel_30
+  - first:
+      213: 2288814201444271032
+    second: VoltChannel_31
+  - first:
+      213: 7589140261522494388
+    second: VoltChannel_32
+  - first:
+      213: -2020761374387652748
+    second: VoltChannel_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VoltChannel_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 677
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36128cef14c350a90800000000000000
+      internalID: -7348400962840026781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_1
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 659
+        width: 15
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f0f1cf5eda103220800000000000000
+      internalID: 2463498538563268853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_2
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 618
+        width: 51
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e930e885bf8a57d60800000000000000
+      internalID: 7887396119885251486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_3
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 596
+        width: 51
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b648489d8739ca20800000000000000
+      internalID: 3083056501196605105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_4
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 572
+        width: 61
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba982c014d670450800000000000000
+      internalID: 6054928350167210682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_5
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 548
+        width: 66
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3863c84634b71ca50800000000000000
+      internalID: 6539643663298606723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_6
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 524
+        width: 68
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664b09b54d2540600800000000000000
+      internalID: 433562536157164646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_7
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 498
+        width: 68
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea2f561d617a2680800000000000000
+      internalID: -8779079810264651027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_8
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 463
+        width: 76
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc98b7f919a421030800000000000000
+      internalID: 3463913052707719628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_9
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 463
+        width: 76
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 628a6a2b852056dc0800000000000000
+      internalID: -3646505743308904410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_10
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 467
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d665e2eeff4e7e30800000000000000
+      internalID: 4503124633564047058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_11
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 467
+        width: 6
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a434d7acf88a8590800000000000000
+      internalID: -7671168396543380317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_12
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 467
+        width: 7
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d69aa53bbf687bba0800000000000000
+      internalID: -6073237156881847955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_13
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 467
+        width: 7
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dedd92a4409173f0800000000000000
+      internalID: -904783425664327983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_14
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 231
+        width: 65
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 260346b24e0d10410800000000000000
+      internalID: 1441663034134376546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_15
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 231
+        width: 76
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd7a7c2ad45d8ae0800000000000000
+      internalID: -1545485801092383246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_16
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 231
+        width: 76
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50113d4280afa5640800000000000000
+      internalID: 5069639243443409157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_17
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 231
+        width: 76
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f43c0eb90c607ce00800000000000000
+      internalID: 1064827261215097679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_18
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 231
+        width: 65
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670f5ed2fa4c68cf0800000000000000
+      internalID: -250296472604118922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_19
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 236
+        width: 42
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ffae727c5f635110800000000000000
+      internalID: 1248463964560338932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_20
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 231
+        width: 66
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ebf005088423d70800000000000000
+      internalID: 9021352719512747590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_21
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 231
+        width: 66
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7da5fbb1f54551330800000000000000
+      internalID: 3680941037909400279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_22
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 231
+        width: 65
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21033d4ba2ba7c1d0800000000000000
+      internalID: -3330505199506477038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_23
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 231
+        width: 66
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54fe84cd2caff99d0800000000000000
+      internalID: -2765215931355828411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_24
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 0
+        width: 65
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0873990823c28b680800000000000000
+      internalID: -8739186481494935680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_25
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 4
+        width: 43
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea2ac1a09d7539e30800000000000000
+      internalID: 4509044241617167022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_26
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 4
+        width: 43
+        height: 226
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1fd067403b8bd9a0800000000000000
+      internalID: -6207214621927874786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_27
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 0
+        width: 67
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ad7f1a5c532b3880800000000000000
+      internalID: -8630265381369447000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_28
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 0
+        width: 66
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9cfa20de1fe7da00800000000000000
+      internalID: 781355975992605853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_29
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 0
+        width: 66
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc88631451ecf5860800000000000000
+      internalID: 7520956493415745741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_30
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 0
+        width: 67
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c0f6d6713e948c0800000000000000
+      internalID: -4014427903064339318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_31
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 0
+        width: 66
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b384f9b36083cf10800000000000000
+      internalID: 2288814201444271032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_32
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 0
+        width: 67
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3d9aedbda025960800000000000000
+      internalID: 7589140261522494388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltChannel_33
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 0
+        width: 65
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4773bc78c30d4f3e0800000000000000
+      internalID: -2020761374387652748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      VoltChannel_0: -7348400962840026781
+      VoltChannel_1: 2463498538563268853
+      VoltChannel_10: 4503124633564047058
+      VoltChannel_11: -7671168396543380317
+      VoltChannel_12: -6073237156881847955
+      VoltChannel_13: -904783425664327983
+      VoltChannel_14: 1441663034134376546
+      VoltChannel_15: -1545485801092383246
+      VoltChannel_16: 5069639243443409157
+      VoltChannel_17: 1064827261215097679
+      VoltChannel_18: -250296472604118922
+      VoltChannel_19: 1248463964560338932
+      VoltChannel_2: 7887396119885251486
+      VoltChannel_20: 9021352719512747590
+      VoltChannel_21: 3680941037909400279
+      VoltChannel_22: -3330505199506477038
+      VoltChannel_23: -2765215931355828411
+      VoltChannel_24: -8739186481494935680
+      VoltChannel_25: 4509044241617167022
+      VoltChannel_26: -6207214621927874786
+      VoltChannel_27: -8630265381369447000
+      VoltChannel_28: 781355975992605853
+      VoltChannel_29: 7520956493415745741
+      VoltChannel_3: 3083056501196605105
+      VoltChannel_30: -4014427903064339318
+      VoltChannel_31: 2288814201444271032
+      VoltChannel_32: 7589140261522494388
+      VoltChannel_33: -2020761374387652748
+      VoltChannel_4: 6054928350167210682
+      VoltChannel_5: 6539643663298606723
+      VoltChannel_6: 433562536157164646
+      VoltChannel_7: -8779079810264651027
+      VoltChannel_8: 3463913052707719628
+      VoltChannel_9: -3646505743308904410
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

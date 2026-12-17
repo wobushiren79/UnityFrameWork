@@ -1,0 +1,2405 @@
+fileFormatVersion: 2
+guid: 17da3f009d5a6f44898e8a8c59c5b9b9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2924250787913649980
+    second: Ripples_0
+  - first:
+      213: 4202639865851774581
+    second: Ripples_1
+  - first:
+      213: 4782097522522379427
+    second: Ripples_2
+  - first:
+      213: 4090655141518429130
+    second: Ripples_3
+  - first:
+      213: -6192582104944283645
+    second: Ripples_4
+  - first:
+      213: -460206779133829539
+    second: Ripples_5
+  - first:
+      213: 4913190159619245313
+    second: Ripples_6
+  - first:
+      213: 4133963071618946820
+    second: Ripples_7
+  - first:
+      213: -2144099396388451738
+    second: Ripples_8
+  - first:
+      213: 1698922966307093975
+    second: Ripples_9
+  - first:
+      213: 5467612058746977150
+    second: Ripples_10
+  - first:
+      213: -3626992287132900519
+    second: Ripples_11
+  - first:
+      213: -419945885866810478
+    second: Ripples_12
+  - first:
+      213: 1093686800095571886
+    second: Ripples_13
+  - first:
+      213: 6282717337940496558
+    second: Ripples_14
+  - first:
+      213: 2380656201682337846
+    second: Ripples_15
+  - first:
+      213: -8524736027238531310
+    second: Ripples_16
+  - first:
+      213: -3424121179353685654
+    second: Ripples_17
+  - first:
+      213: 5711887441845426873
+    second: Ripples_18
+  - first:
+      213: 7689208034204468188
+    second: Ripples_19
+  - first:
+      213: 2395063597697561681
+    second: Ripples_20
+  - first:
+      213: -8792359351238657697
+    second: Ripples_21
+  - first:
+      213: 5214184688362745993
+    second: Ripples_22
+  - first:
+      213: 5241460268749722610
+    second: Ripples_23
+  - first:
+      213: 4543611384050364112
+    second: Ripples_24
+  - first:
+      213: -3666043218228202768
+    second: Ripples_25
+  - first:
+      213: 4933577789515574585
+    second: Ripples_26
+  - first:
+      213: -1657094350034360037
+    second: Ripples_27
+  - first:
+      213: 4874373258059985149
+    second: Ripples_28
+  - first:
+      213: 644620248891141226
+    second: Ripples_29
+  - first:
+      213: 6206293204267587425
+    second: Ripples_30
+  - first:
+      213: 6502742468051633435
+    second: Ripples_31
+  - first:
+      213: -994345329032396228
+    second: Ripples_32
+  - first:
+      213: 9019420403777246794
+    second: Ripples_33
+  - first:
+      213: -4991712904405845327
+    second: Ripples_34
+  - first:
+      213: 3770011550301868504
+    second: Ripples_35
+  - first:
+      213: 5810430429514477024
+    second: Ripples_36
+  - first:
+      213: 3540383128874701641
+    second: Ripples_37
+  - first:
+      213: 4782836055791020148
+    second: Ripples_38
+  - first:
+      213: 426465330252231812
+    second: Ripples_39
+  - first:
+      213: -2825472217957568839
+    second: Ripples_40
+  - first:
+      213: -6243322346360564329
+    second: Ripples_41
+  - first:
+      213: 2562716855537584636
+    second: Ripples_42
+  - first:
+      213: 5830767525300476930
+    second: Ripples_43
+  - first:
+      213: 5242722813688051873
+    second: Ripples_44
+  - first:
+      213: 4708221816812063315
+    second: Ripples_45
+  - first:
+      213: 2185966583565619339
+    second: Ripples_46
+  - first:
+      213: 6844741392263066914
+    second: Ripples_47
+  - first:
+      213: -8820063315117341187
+    second: Ripples_48
+  - first:
+      213: -5695552390645159201
+    second: Ripples_49
+  - first:
+      213: -2398989980077945734
+    second: Ripples_50
+  - first:
+      213: -4783813292342398507
+    second: Ripples_51
+  - first:
+      213: 1436604272804488521
+    second: Ripples_52
+  - first:
+      213: 6241371986754379907
+    second: Ripples_53
+  - first:
+      213: -2135247411969658932
+    second: Ripples_54
+  - first:
+      213: -1041661648268038857
+    second: Ripples_55
+  - first:
+      213: 1961099552654605859
+    second: Ripples_56
+  - first:
+      213: 8830910896242742864
+    second: Ripples_57
+  - first:
+      213: -1938600028747271746
+    second: Ripples_58
+  - first:
+      213: 3132018102799678091
+    second: Ripples_59
+  - first:
+      213: 514981104490839124
+    second: Ripples_60
+  - first:
+      213: -3076794562553960788
+    second: Ripples_61
+  - first:
+      213: -113031959387483651
+    second: Ripples_62
+  - first:
+      213: -8395674783520832834
+    second: Ripples_63
+  - first:
+      213: 270799847165935694
+    second: Ripples_64
+  - first:
+      213: 7632303605694458583
+    second: Ripples_65
+  - first:
+      213: 2280474568707432925
+    second: Ripples_66
+  - first:
+      213: -5446405747818510560
+    second: Ripples_67
+  - first:
+      213: -7512325477798207861
+    second: Ripples_68
+  - first:
+      213: 1652622086761941106
+    second: Ripples_69
+  - first:
+      213: 4967744981611829618
+    second: Ripples_70
+  - first:
+      213: -2298487546778138951
+    second: Ripples_71
+  - first:
+      213: -7551292270657341904
+    second: Ripples_72
+  - first:
+      213: -2193292362789107737
+    second: Ripples_73
+  - first:
+      213: 4559807400464046065
+    second: Ripples_74
+  - first:
+      213: 2149140144837448350
+    second: Ripples_75
+  - first:
+      213: 8003536918247193760
+    second: Ripples_76
+  - first:
+      213: -1055046243013987114
+    second: Ripples_77
+  - first:
+      213: -7228382315846509925
+    second: Ripples_78
+  - first:
+      213: -363906497658379041
+    second: Ripples_79
+  - first:
+      213: -4404128149097285979
+    second: Ripples_80
+  - first:
+      213: 5841249395351201798
+    second: Ripples_81
+  - first:
+      213: -4065823946673732118
+    second: Ripples_82
+  - first:
+      213: -2424831898566564787
+    second: Ripples_83
+  - first:
+      213: -6134115232096960360
+    second: Ripples_84
+  - first:
+      213: -8420776146815282230
+    second: Ripples_85
+  - first:
+      213: 5252769759513998449
+    second: Ripples_86
+  - first:
+      213: 7519738411972446620
+    second: Ripples_87
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Ripples_0
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 402
+        width: 20
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c03048d669fa67d0800000000000000
+      internalID: -2924250787913649980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_1
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 401
+        width: 24
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5768df201b6c25a30800000000000000
+      internalID: 4202639865851774581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_2
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 401
+        width: 26
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a4d83f2c5c6d5240800000000000000
+      internalID: 4782097522522379427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_3
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 401
+        width: 30
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acbc4d09d2de4c830800000000000000
+      internalID: 4090655141518429130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_4
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 372
+        width: 32
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300fa50a2678f0aa0800000000000000
+      internalID: -6192582104944283645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_5
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 372
+        width: 36
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5e50866f540d99f0800000000000000
+      internalID: -460206779133829539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_6
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 372
+        width: 38
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 105cc024b682f2440800000000000000
+      internalID: 4913190159619245313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_7
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 371
+        width: 42
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4071e6ec289ce5930800000000000000
+      internalID: 4133963071618946820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_8
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 343
+        width: 44
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a032b75f0ae32e0800000000000000
+      internalID: -2144099396388451738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_9
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 343
+        width: 46
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ddbc73cf69c39710800000000000000
+      internalID: 1698922966307093975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_10
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 342
+        width: 50
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b7143e23cd0eb40800000000000000
+      internalID: 5467612058746977150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_11
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 342
+        width: 52
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 953ac524bb55aadc0800000000000000
+      internalID: -3626992287132900519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_12
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 314
+        width: 54
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 293a508117d0c2af0800000000000000
+      internalID: -419945885866810478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_13
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 314
+        width: 58
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eafea3f995e8d2f00800000000000000
+      internalID: 1093686800095571886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_14
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 313
+        width: 60
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea09120b122b03750800000000000000
+      internalID: 6282717337940496558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_15
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 313
+        width: 62
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6304b91c33ac90120800000000000000
+      internalID: 2380656201682337846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_16
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 285
+        width: 64
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21ff87ccfbd02b980800000000000000
+      internalID: -8524736027238531310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_17
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 284
+        width: 66
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a616bbcdde31b70d0800000000000000
+      internalID: -3424121179353685654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_18
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 284
+        width: 70
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba16309d53b44f40800000000000000
+      internalID: 5711887441845426873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_19
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 284
+        width: 72
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd346dac7fd85ba60800000000000000
+      internalID: 7689208034204468188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_20
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 256
+        width: 74
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1547b3b07a9fc3120800000000000000
+      internalID: 2395063597697561681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_21
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 256
+        width: 76
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f59f5d301c34bf580800000000000000
+      internalID: -8792359351238657697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_22
+      rect:
+        serializedVersion: 2
+        x: 251
+        y: 255
+        width: 78
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 980742f19518c5840800000000000000
+      internalID: 5214184688362745993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_23
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 255
+        width: 80
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f3962f08586db840800000000000000
+      internalID: 5241460268749722610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_24
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 227
+        width: 82
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de2ebf0b762e0f30800000000000000
+      internalID: 4543611384050364112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_25
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 227
+        width: 84
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f23746dd199f1dc0800000000000000
+      internalID: -3666043218228202768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_26
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 226
+        width: 86
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93d25df3cd6977440800000000000000
+      internalID: 4933577789515574585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_27
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 226
+        width: 86
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1925e2e771d009e0800000000000000
+      internalID: -1657094350034360037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_28
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 198
+        width: 88
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df0345517a045a340800000000000000
+      internalID: 4874373258059985149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_29
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 198
+        width: 90
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c2e2673b622f800800000000000000
+      internalID: 644620248891141226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_30
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 198
+        width: 92
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1675a4479ce212650800000000000000
+      internalID: 6206293204267587425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_31
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 203
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b15801a52d16e3a50800000000000000
+      internalID: 6502742468051633435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_32
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 198
+        width: 73
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3284f601306332f0800000000000000
+      internalID: -994345329032396228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_33
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 211
+        width: 69
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a469d0ff11b6b2d70800000000000000
+      internalID: 9019420403777246794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_34
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 205
+        width: 25
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1baf7288f8fd9bab0800000000000000
+      internalID: -4991712904405845327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_35
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 204
+        width: 29
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d1dcd6d785c15430800000000000000
+      internalID: 3770011550301868504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_36
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 199
+        width: 24
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eda45fc0bbc2a050800000000000000
+      internalID: 5810430429514477024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_37
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 175
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 943dc5da2b7f12130800000000000000
+      internalID: 3540383128874701641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_38
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 183
+        width: 68
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 478aa5c5d0c006240800000000000000
+      internalID: 4782836055791020148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_39
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 169
+        width: 65
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48434b655fb1be500800000000000000
+      internalID: 426465330252231812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_40
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 177
+        width: 26
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9be67eddcf7e9c8d0800000000000000
+      internalID: -2825472217957568839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_41
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 176
+        width: 30
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7959bee87634b59a0800000000000000
+      internalID: -6243322346360564329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_42
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 175
+        width: 30
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf9493af669909320800000000000000
+      internalID: 2562716855537584636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_43
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 169
+        width: 46
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c1b69eb2c0be050800000000000000
+      internalID: 5830767525300476930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_44
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 183
+        width: 69
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a876b53f94e1c840800000000000000
+      internalID: 5242722813688051873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_45
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 177
+        width: 27
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35ac3d21cc6f65140800000000000000
+      internalID: 4708221816812063315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_46
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 169
+        width: 52
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b809d48a60d165e10800000000000000
+      internalID: 2185966583565619339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_47
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 175
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225b04108086dfe50800000000000000
+      internalID: 6844741392263066914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_48
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 184
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df50af54527d89580800000000000000
+      internalID: -8820063315117341187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_49
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 171
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdae7fbe64555f0b0800000000000000
+      internalID: -5695552390645159201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_50
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 169
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c8bb1d25315bed0800000000000000
+      internalID: -2398989980077945734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_51
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 182
+        width: 68
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1b326082b7c9db0800000000000000
+      internalID: -4783813292342398507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_52
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 175
+        width: 32
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 945e15389f7dfe310800000000000000
+      internalID: 1436604272804488521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_53
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 169
+        width: 53
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380a195f0cecd9650800000000000000
+      internalID: 6241371986754379907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_54
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 175
+        width: 29
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccfe9f5bac31e52e0800000000000000
+      internalID: -2135247411969658932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_55
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 170
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73de5d6ff364b81f0800000000000000
+      internalID: -1041661648268038857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_56
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 182
+        width: 69
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32eb72d17a9373b10800000000000000
+      internalID: 1961099552654605859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_57
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 155
+        width: 70
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056dca50ca2bd8a70800000000000000
+      internalID: 8830910896242742864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_58
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 175
+        width: 31
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1f4f48b85b815e0800000000000000
+      internalID: -1938600028747271746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_59
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 171
+        width: 23
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ab77fced9277b20800000000000000
+      internalID: 3132018102799678091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_60
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 148
+        width: 25
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45cf6370694952700800000000000000
+      internalID: 514981104490839124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_61
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 172
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca62e1c95a70d45d0800000000000000
+      internalID: -3076794562553960788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_62
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 67
+        width: 36
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df15174280e6e6ef0800000000000000
+      internalID: -113031959387483651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_63
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 31
+        width: 121
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb2498e34429c7b80800000000000000
+      internalID: -8395674783520832834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_64
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 143
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e404e87b60312c300800000000000000
+      internalID: 270799847165935694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_65
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 154
+        width: 69
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dae95311b36be960800000000000000
+      internalID: 7632303605694458583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_66
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 145
+        width: 33
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd16e1ba98fd5af10800000000000000
+      internalID: 2280474568707432925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_67
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 52
+        width: 61
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027c1a224da7a64b0800000000000000
+      internalID: -5446405747818510560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_68
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 143
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e98baa7cbdeb790800000000000000
+      internalID: -7512325477798207861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_69
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 151
+        width: 71
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 278096d280b4fe610800000000000000
+      internalID: 1652622086761941106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_70
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 142
+        width: 38
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279d3b39db9f0f440800000000000000
+      internalID: 4967744981611829618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_71
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 148
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b641ad01c12a10e0800000000000000
+      internalID: -2298487546778138951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_72
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 142
+        width: 61
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036f05430bb643790800000000000000
+      internalID: -7551292270657341904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_73
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 31
+        width: 111
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7c063773cdf81e0800000000000000
+      internalID: -2193292362789107737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_74
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 147
+        width: 34
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f75bdcfba0b74f30800000000000000
+      internalID: 4559807400464046065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_75
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 143
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e925199339743dd10800000000000000
+      internalID: 2149140144837448350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_76
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 57
+        width: 78
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac39de2c66421f60800000000000000
+      internalID: 8003536918247193760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_77
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 142
+        width: 36
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d47a872809bb51f0800000000000000
+      internalID: -1055046243013987114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_78
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 144
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ad043d490afab90800000000000000
+      internalID: -7228382315846509925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_79
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 144
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd4ad9be7f423faf0800000000000000
+      internalID: -363906497658379041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_80
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 144
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a6f1cf48c461e2c0800000000000000
+      internalID: -4404128149097285979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_81
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 122
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 608af567069401150800000000000000
+      internalID: 5841249395351201798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_82
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 114
+        width: 35
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae54c3389aa4397c0800000000000000
+      internalID: -4065823946673732118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_83
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 124
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4467ed4c34495ed0800000000000000
+      internalID: -2424831898566564787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_84
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 67
+        width: 49
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8904c8342be3fdaa0800000000000000
+      internalID: -6134115232096960360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_85
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 124
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac31efba5b4632b80800000000000000
+      internalID: -8420776146815282230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_86
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 124
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174feb2144695e840800000000000000
+      internalID: 5252769759513998449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Ripples_87
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 96
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c994a719e3a7b5860800000000000000
+      internalID: 7519738411972446620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Ripples_0: -2924250787913649980
+      Ripples_1: 4202639865851774581
+      Ripples_10: 5467612058746977150
+      Ripples_11: -3626992287132900519
+      Ripples_12: -419945885866810478
+      Ripples_13: 1093686800095571886
+      Ripples_14: 6282717337940496558
+      Ripples_15: 2380656201682337846
+      Ripples_16: -8524736027238531310
+      Ripples_17: -3424121179353685654
+      Ripples_18: 5711887441845426873
+      Ripples_19: 7689208034204468188
+      Ripples_2: 4782097522522379427
+      Ripples_20: 2395063597697561681
+      Ripples_21: -8792359351238657697
+      Ripples_22: 5214184688362745993
+      Ripples_23: 5241460268749722610
+      Ripples_24: 4543611384050364112
+      Ripples_25: -3666043218228202768
+      Ripples_26: 4933577789515574585
+      Ripples_27: -1657094350034360037
+      Ripples_28: 4874373258059985149
+      Ripples_29: 644620248891141226
+      Ripples_3: 4090655141518429130
+      Ripples_30: 6206293204267587425
+      Ripples_31: 6502742468051633435
+      Ripples_32: -994345329032396228
+      Ripples_33: 9019420403777246794
+      Ripples_34: -4991712904405845327
+      Ripples_35: 3770011550301868504
+      Ripples_36: 5810430429514477024
+      Ripples_37: 3540383128874701641
+      Ripples_38: 4782836055791020148
+      Ripples_39: 426465330252231812
+      Ripples_4: -6192582104944283645
+      Ripples_40: -2825472217957568839
+      Ripples_41: -6243322346360564329
+      Ripples_42: 2562716855537584636
+      Ripples_43: 5830767525300476930
+      Ripples_44: 5242722813688051873
+      Ripples_45: 4708221816812063315
+      Ripples_46: 2185966583565619339
+      Ripples_47: 6844741392263066914
+      Ripples_48: -8820063315117341187
+      Ripples_49: -5695552390645159201
+      Ripples_5: -460206779133829539
+      Ripples_50: -2398989980077945734
+      Ripples_51: -4783813292342398507
+      Ripples_52: 1436604272804488521
+      Ripples_53: 6241371986754379907
+      Ripples_54: -2135247411969658932
+      Ripples_55: -1041661648268038857
+      Ripples_56: 1961099552654605859
+      Ripples_57: 8830910896242742864
+      Ripples_58: -1938600028747271746
+      Ripples_59: 3132018102799678091
+      Ripples_6: 4913190159619245313
+      Ripples_60: 514981104490839124
+      Ripples_61: -3076794562553960788
+      Ripples_62: -113031959387483651
+      Ripples_63: -8395674783520832834
+      Ripples_64: 270799847165935694
+      Ripples_65: 7632303605694458583
+      Ripples_66: 2280474568707432925
+      Ripples_67: -5446405747818510560
+      Ripples_68: -7512325477798207861
+      Ripples_69: 1652622086761941106
+      Ripples_7: 4133963071618946820
+      Ripples_70: 4967744981611829618
+      Ripples_71: -2298487546778138951
+      Ripples_72: -7551292270657341904
+      Ripples_73: -2193292362789107737
+      Ripples_74: 4559807400464046065
+      Ripples_75: 2149140144837448350
+      Ripples_76: 8003536918247193760
+      Ripples_77: -1055046243013987114
+      Ripples_78: -7228382315846509925
+      Ripples_79: -363906497658379041
+      Ripples_8: -2144099396388451738
+      Ripples_80: -4404128149097285979
+      Ripples_81: 5841249395351201798
+      Ripples_82: -4065823946673732118
+      Ripples_83: -2424831898566564787
+      Ripples_84: -6134115232096960360
+      Ripples_85: -8420776146815282230
+      Ripples_86: 5252769759513998449
+      Ripples_87: 7519738411972446620
+      Ripples_9: 1698922966307093975
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

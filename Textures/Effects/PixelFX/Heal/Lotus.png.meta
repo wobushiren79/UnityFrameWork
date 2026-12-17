@@ -1,0 +1,1573 @@
+fileFormatVersion: 2
+guid: 91ac95713a466aa49961da1e3c1d17ec
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1917517549228059288
+    second: Lotus_0
+  - first:
+      213: 3135645456707189604
+    second: Lotus_1
+  - first:
+      213: -4121087213637728964
+    second: Lotus_2
+  - first:
+      213: 5162451276534761760
+    second: Lotus_3
+  - first:
+      213: -780857621789464810
+    second: Lotus_4
+  - first:
+      213: 4752228383383513643
+    second: Lotus_5
+  - first:
+      213: 3584417460351122395
+    second: Lotus_6
+  - first:
+      213: 192669583919862955
+    second: Lotus_7
+  - first:
+      213: -3501743294847707419
+    second: Lotus_8
+  - first:
+      213: -6726842924935270251
+    second: Lotus_9
+  - first:
+      213: -3347375231965679879
+    second: Lotus_10
+  - first:
+      213: -4587262531595670885
+    second: Lotus_11
+  - first:
+      213: 5879828391567085043
+    second: Lotus_12
+  - first:
+      213: -2058143821231862239
+    second: Lotus_13
+  - first:
+      213: 3781220704025397811
+    second: Lotus_14
+  - first:
+      213: 246593872262015963
+    second: Lotus_15
+  - first:
+      213: 7608898429599849491
+    second: Lotus_16
+  - first:
+      213: 6563824807858312932
+    second: Lotus_17
+  - first:
+      213: -5814407652826353627
+    second: Lotus_18
+  - first:
+      213: -4708247052970033052
+    second: Lotus_19
+  - first:
+      213: 6358875232495746685
+    second: Lotus_20
+  - first:
+      213: -3711154566555078218
+    second: Lotus_21
+  - first:
+      213: 934572125880665001
+    second: Lotus_22
+  - first:
+      213: -6240970161636633991
+    second: Lotus_23
+  - first:
+      213: 522491564190969997
+    second: Lotus_24
+  - first:
+      213: 3648680672332278323
+    second: Lotus_25
+  - first:
+      213: -7131493167760232320
+    second: Lotus_26
+  - first:
+      213: -6293384073731375661
+    second: Lotus_27
+  - first:
+      213: -1440922847151505858
+    second: Lotus_28
+  - first:
+      213: -5469801434686058254
+    second: Lotus_29
+  - first:
+      213: -8105673791136489933
+    second: Lotus_30
+  - first:
+      213: 4202121562847746584
+    second: Lotus_31
+  - first:
+      213: 8110316452061761309
+    second: Lotus_32
+  - first:
+      213: 973875662676592930
+    second: Lotus_33
+  - first:
+      213: -2720088186729845165
+    second: Lotus_34
+  - first:
+      213: -7516157741288087155
+    second: Lotus_35
+  - first:
+      213: -810975803933736069
+    second: Lotus_36
+  - first:
+      213: -8020814094032607600
+    second: Lotus_37
+  - first:
+      213: 6478919538601055798
+    second: Lotus_38
+  - first:
+      213: -6096706287187319396
+    second: Lotus_39
+  - first:
+      213: -856876460557244008
+    second: Lotus_40
+  - first:
+      213: -5498487540291512818
+    second: Lotus_41
+  - first:
+      213: -5154279833672552637
+    second: Lotus_42
+  - first:
+      213: 2720327123339335397
+    second: Lotus_43
+  - first:
+      213: -5072455037109324616
+    second: Lotus_44
+  - first:
+      213: -8156094340178632162
+    second: Lotus_45
+  - first:
+      213: 8272806128133809507
+    second: Lotus_46
+  - first:
+      213: 6957790436873354594
+    second: Lotus_47
+  - first:
+      213: 6185795913510838558
+    second: Lotus_48
+  - first:
+      213: -8111056950949850447
+    second: Lotus_49
+  - first:
+      213: -7071069033838158487
+    second: Lotus_50
+  - first:
+      213: 5052749622524943956
+    second: Lotus_51
+  - first:
+      213: -1047922606726644223
+    second: Lotus_52
+  - first:
+      213: 7267140561312239856
+    second: Lotus_53
+  - first:
+      213: 5137383222799720358
+    second: Lotus_54
+  - first:
+      213: -5463587236824206272
+    second: Lotus_55
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Lotus_0
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 220
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8651fabc2fb9365e0800000000000000
+      internalID: -1917517549228059288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_1
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 219
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b7994fdec048b20800000000000000
+      internalID: 3135645456707189604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_2
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 220
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3508be7305fec6c0800000000000000
+      internalID: -4121087213637728964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_3
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 219
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029cd1c8516b4a740800000000000000
+      internalID: 5162451276534761760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_4
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 223
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61725115126d925f0800000000000000
+      internalID: -780857621789464810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_5
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 220
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a6a1b498e43f140800000000000000
+      internalID: 4752228383383513643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_6
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 219
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdbbfea60b86eb130800000000000000
+      internalID: 3584417460351122395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_7
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 218
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba4d09c37ff7ca200800000000000000
+      internalID: 192669583919862955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_8
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 195
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e61fffb60f476fc0800000000000000
+      internalID: -3501743294847707419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_9
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 194
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5903267000475a2a0800000000000000
+      internalID: -6726842924935270251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_10
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 195
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9feaeb036fbbb81d0800000000000000
+      internalID: -3347375231965679879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_11
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 193
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ae7c82805c650c0800000000000000
+      internalID: -4587262531595670885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_12
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 195
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fdcc9bf4c8599150800000000000000
+      internalID: 5879828391567085043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_13
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 193
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12e4fce59110073e0800000000000000
+      internalID: -2058143821231862239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_14
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 193
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a49c05238997430800000000000000
+      internalID: 3781220704025397811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_15
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 193
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdb27fff1d31c6300800000000000000
+      internalID: 246593872262015963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_16
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 169
+        width: 32
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31c935cdecc389960800000000000000
+      internalID: 7608898429599849491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_17
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 169
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e69a48d2e3671b50800000000000000
+      internalID: 6563824807858312932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_18
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 169
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 520f8f9bb031f4fa0800000000000000
+      internalID: -5814407652826353627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_19
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 169
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46001fc2042f8aeb0800000000000000
+      internalID: -4708247052970033052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_20
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 169
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e30fb45534f3850800000000000000
+      internalID: 6358875232495746685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_21
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 145
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b17ae195945f7cc0800000000000000
+      internalID: -3711154566555078218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_22
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 145
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3491c956448fc00800000000000000
+      internalID: 934572125880665001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_23
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 145
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97216dd34be9369a0800000000000000
+      internalID: -6240970161636633991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_24
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 145
+        width: 30
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80bdb13f43404700800000000000000
+      internalID: 522491564190969997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_25
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 146
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ae23d6db7b2a230800000000000000
+      internalID: 3648680672332278323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_26
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 122
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 080b6898fb8d70d90800000000000000
+      internalID: -7131493167760232320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_27
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 122
+        width: 31
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ddf32a578869a8a0800000000000000
+      internalID: -6293384073731375661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_28
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 122
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3e3aca0e40d00ce0800000000000000
+      internalID: -1440922847151505858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_29
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 122
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f09d9d439c5714b0800000000000000
+      internalID: -5469801434686058254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_30
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 122
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e9d16f1acd28f80800000000000000
+      internalID: -8105673791136489933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_31
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 98
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a9c803c4fe05a30800000000000000
+      internalID: 4202121562847746584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_32
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 98
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1fc525c7d1ad8070800000000000000
+      internalID: 8110316452061761309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_33
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 98
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2298c3161c6e38d00800000000000000
+      internalID: 973875662676592930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_34
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 98
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35e2b30b43e404ad0800000000000000
+      internalID: -2720088186729845165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_35
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 98
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81a8ba4b5e31b790800000000000000
+      internalID: -7516157741288087155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_36
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 74
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73c7159dc5deb4f0800000000000000
+      internalID: -810975803933736069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_37
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 74
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0966dbbd31850b090800000000000000
+      internalID: -8020814094032607600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_38
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 74
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63657aa5efeb9e950800000000000000
+      internalID: 6478919538601055798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_39
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 74
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c952f4cfee5246ba0800000000000000
+      internalID: -6096706287187319396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_40
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 74
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89967182663cb14f0800000000000000
+      internalID: -856876460557244008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_41
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 50
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06530fd6b271b3b0800000000000000
+      internalID: -5498487540291512818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_42
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 50
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34fecf0ccc15878b0800000000000000
+      internalID: -5154279833672552637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_43
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 50
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e650831b1b80c520800000000000000
+      internalID: 2720327123339335397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_44
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 50
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b435fdc4050b99b0800000000000000
+      internalID: -5072455037109324616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_45
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 50
+        width: 32
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e122413196bbfce80800000000000000
+      internalID: -8156094340178632162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_46
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 26
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3652713a759eec270800000000000000
+      internalID: 8272806128133809507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_47
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 26
+        width: 33
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d3273d9890f8060800000000000000
+      internalID: 6957790436873354594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_48
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 26
+        width: 32
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1160ed0c9c58d550800000000000000
+      internalID: 6185795913510838558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_49
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 27
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2dba56dacbf6f80800000000000000
+      internalID: -8111056950949850447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_50
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 27
+        width: 31
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ddfc78d248edd90800000000000000
+      internalID: -7071069033838158487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_51
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 3
+        width: 29
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e9695d209fe1640800000000000000
+      internalID: 5052749622524943956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_52
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 4
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10ef4f9f0f70571f0800000000000000
+      internalID: -1047922606726644223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_53
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 6
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f059d966d11ad460800000000000000
+      internalID: 7267140561312239856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_54
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 4
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af570672d6ab4740800000000000000
+      internalID: 5137383222799720358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Lotus_55
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 4
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0443cbdfa507d24b0800000000000000
+      internalID: -5463587236824206272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Lotus_0: -1917517549228059288
+      Lotus_1: 3135645456707189604
+      Lotus_10: -3347375231965679879
+      Lotus_11: -4587262531595670885
+      Lotus_12: 5879828391567085043
+      Lotus_13: -2058143821231862239
+      Lotus_14: 3781220704025397811
+      Lotus_15: 246593872262015963
+      Lotus_16: 7608898429599849491
+      Lotus_17: 6563824807858312932
+      Lotus_18: -5814407652826353627
+      Lotus_19: -4708247052970033052
+      Lotus_2: -4121087213637728964
+      Lotus_20: 6358875232495746685
+      Lotus_21: -3711154566555078218
+      Lotus_22: 934572125880665001
+      Lotus_23: -6240970161636633991
+      Lotus_24: 522491564190969997
+      Lotus_25: 3648680672332278323
+      Lotus_26: -7131493167760232320
+      Lotus_27: -6293384073731375661
+      Lotus_28: -1440922847151505858
+      Lotus_29: -5469801434686058254
+      Lotus_3: 5162451276534761760
+      Lotus_30: -8105673791136489933
+      Lotus_31: 4202121562847746584
+      Lotus_32: 8110316452061761309
+      Lotus_33: 973875662676592930
+      Lotus_34: -2720088186729845165
+      Lotus_35: -7516157741288087155
+      Lotus_36: -810975803933736069
+      Lotus_37: -8020814094032607600
+      Lotus_38: 6478919538601055798
+      Lotus_39: -6096706287187319396
+      Lotus_4: -780857621789464810
+      Lotus_40: -856876460557244008
+      Lotus_41: -5498487540291512818
+      Lotus_42: -5154279833672552637
+      Lotus_43: 2720327123339335397
+      Lotus_44: -5072455037109324616
+      Lotus_45: -8156094340178632162
+      Lotus_46: 8272806128133809507
+      Lotus_47: 6957790436873354594
+      Lotus_48: 6185795913510838558
+      Lotus_49: -8111056950949850447
+      Lotus_5: 4752228383383513643
+      Lotus_50: -7071069033838158487
+      Lotus_51: 5052749622524943956
+      Lotus_52: -1047922606726644223
+      Lotus_53: 7267140561312239856
+      Lotus_54: 5137383222799720358
+      Lotus_55: -5463587236824206272
+      Lotus_6: 3584417460351122395
+      Lotus_7: 192669583919862955
+      Lotus_8: -3501743294847707419
+      Lotus_9: -6726842924935270251
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

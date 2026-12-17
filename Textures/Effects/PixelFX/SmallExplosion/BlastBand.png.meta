@@ -1,0 +1,637 @@
+fileFormatVersion: 2
+guid: 6d0050dc53d70ae43866ad383b70cda7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5335149802667698578
+    second: BlastBand_0
+  - first:
+      213: 1295592433488056605
+    second: BlastBand_1
+  - first:
+      213: -3097530788354834252
+    second: BlastBand_2
+  - first:
+      213: 622294564680599171
+    second: BlastBand_3
+  - first:
+      213: 5152619746469327683
+    second: BlastBand_4
+  - first:
+      213: -2623296758195185217
+    second: BlastBand_5
+  - first:
+      213: 5019707501927183213
+    second: BlastBand_6
+  - first:
+      213: -3502030474900091938
+    second: BlastBand_7
+  - first:
+      213: 997701850638177509
+    second: BlastBand_8
+  - first:
+      213: -5335250040636329543
+    second: BlastBand_9
+  - first:
+      213: -3433802574456233435
+    second: BlastBand_10
+  - first:
+      213: -4914687149858215197
+    second: BlastBand_11
+  - first:
+      213: 5742476327130267699
+    second: BlastBand_12
+  - first:
+      213: 5371922630470704513
+    second: BlastBand_13
+  - first:
+      213: -3705112478002599689
+    second: BlastBand_14
+  - first:
+      213: 4973133006364619416
+    second: BlastBand_15
+  - first:
+      213: -2650700701084528132
+    second: BlastBand_16
+  - first:
+      213: 1879801285088309620
+    second: BlastBand_17
+  - first:
+      213: 5314369852029153252
+    second: BlastBand_18
+  - first:
+      213: -6818524551129085750
+    second: BlastBand_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BlastBand_0
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 374
+        width: 28
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299e08b8a724a0a40800000000000000
+      internalID: 5335149802667698578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlastBand_1
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 374
+        width: 16
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d115db3347edaf110800000000000000
+      internalID: 1295592433488056605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlastBand_2
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 325
+        width: 60
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0464fc82c5305d0800000000000000
+      internalID: -3097530788354834252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlastBand_3
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 344
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38681790c95d2a800800000000000000
+      internalID: 622294564680599171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlastBand_4
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 298
+        width: 77
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343b7f21c58c18740800000000000000
+      internalID: 5152619746469327683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlastBand_5
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 315
+        width: 24
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9975b4f7d289bd0800000000000000
+      internalID: -2623296758195185217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlastBand_6
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 243
+        width: 41
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d63bbb0a06599a540800000000000000
+      internalID: 5019707501927183213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlastBand_7
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 269
+        width: 39
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edbccfe66d9466fc0800000000000000
+      internalID: -3502030474900091938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlastBand_8
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 269
+        width: 39
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4d90f0c8c88dd00800000000000000
+      internalID: 997701850638177509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlastBand_9
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 243
+        width: 41
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b1bbfbfa5265f5b0800000000000000
+      internalID: -5335250040636329543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlastBand_10
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 186
+        width: 85
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 522e6b860cea850d0800000000000000
+      internalID: -3433802574456233435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlastBand_11
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 214
+        width: 50
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea268a83168bcbb0800000000000000
+      internalID: -4914687149858215197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlastBand_12
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 214
+        width: 50
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33080b96bcf51bf40800000000000000
+      internalID: 5742476327130267699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlastBand_13
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 186
+        width: 55
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18d9616bb27ec8a40800000000000000
+      internalID: 5371922630470704513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlastBand_14
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 129
+        width: 58
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f8a9cfe4dbc49cc0800000000000000
+      internalID: -3705112478002599689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlastBand_15
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 157
+        width: 89
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8923229de1e140540800000000000000
+      internalID: 4973133006364619416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlastBand_16
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 157
+        width: 56
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf15af1a1c1d63bd0800000000000000
+      internalID: -2650700701084528132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlastBand_17
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 129
+        width: 58
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471f2062f45661a10800000000000000
+      internalID: 1879801285088309620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlastBand_18
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 0
+        width: 99
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef2e33493f60c940800000000000000
+      internalID: 5314369852029153252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BlastBand_19
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 1
+        width: 55
+        height: 130
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac8cbadfb0cbf51a0800000000000000
+      internalID: -6818524551129085750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BlastBand_0: 5335149802667698578
+      BlastBand_1: 1295592433488056605
+      BlastBand_10: -3433802574456233435
+      BlastBand_11: -4914687149858215197
+      BlastBand_12: 5742476327130267699
+      BlastBand_13: 5371922630470704513
+      BlastBand_14: -3705112478002599689
+      BlastBand_15: 4973133006364619416
+      BlastBand_16: -2650700701084528132
+      BlastBand_17: 1879801285088309620
+      BlastBand_18: 5314369852029153252
+      BlastBand_19: -6818524551129085750
+      BlastBand_2: -3097530788354834252
+      BlastBand_3: 622294564680599171
+      BlastBand_4: 5152619746469327683
+      BlastBand_5: -2623296758195185217
+      BlastBand_6: 5019707501927183213
+      BlastBand_7: -3502030474900091938
+      BlastBand_8: 997701850638177509
+      BlastBand_9: -5335250040636329543
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

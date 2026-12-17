@@ -1,0 +1,1417 @@
+fileFormatVersion: 2
+guid: af22b51aad7c4564c8d35b6e93b24344
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2583063217653887720
+    second: CoinTwinkles_0
+  - first:
+      213: 7581044058291162996
+    second: CoinTwinkles_1
+  - first:
+      213: 1935952300863858342
+    second: CoinTwinkles_2
+  - first:
+      213: -4170690647783366717
+    second: CoinTwinkles_3
+  - first:
+      213: -7889286696217662084
+    second: CoinTwinkles_4
+  - first:
+      213: -1051790697331322865
+    second: CoinTwinkles_5
+  - first:
+      213: -7140783779864153982
+    second: CoinTwinkles_6
+  - first:
+      213: 7944827505045267499
+    second: CoinTwinkles_7
+  - first:
+      213: 6544601984402502878
+    second: CoinTwinkles_8
+  - first:
+      213: 772810166532505523
+    second: CoinTwinkles_9
+  - first:
+      213: 7935243260717540273
+    second: CoinTwinkles_10
+  - first:
+      213: 8609259000117808138
+    second: CoinTwinkles_11
+  - first:
+      213: 5603118624528573828
+    second: CoinTwinkles_12
+  - first:
+      213: -537497239920992402
+    second: CoinTwinkles_13
+  - first:
+      213: 732665098311315644
+    second: CoinTwinkles_14
+  - first:
+      213: -2703480213464313563
+    second: CoinTwinkles_15
+  - first:
+      213: -3918348773015368246
+    second: CoinTwinkles_16
+  - first:
+      213: -9001838115034018952
+    second: CoinTwinkles_17
+  - first:
+      213: 318776791442371920
+    second: CoinTwinkles_18
+  - first:
+      213: -3527795193662666614
+    second: CoinTwinkles_19
+  - first:
+      213: 4862438908025529694
+    second: CoinTwinkles_20
+  - first:
+      213: -7223816912684864477
+    second: CoinTwinkles_21
+  - first:
+      213: 3507605262804012068
+    second: CoinTwinkles_22
+  - first:
+      213: -5468622148264572882
+    second: CoinTwinkles_23
+  - first:
+      213: -6610926403058558981
+    second: CoinTwinkles_24
+  - first:
+      213: 7875428576033585562
+    second: CoinTwinkles_25
+  - first:
+      213: -6895112975576694473
+    second: CoinTwinkles_26
+  - first:
+      213: -360452603052365407
+    second: CoinTwinkles_27
+  - first:
+      213: 2127866008999720375
+    second: CoinTwinkles_28
+  - first:
+      213: -5375991474248891648
+    second: CoinTwinkles_29
+  - first:
+      213: 7779218314743703139
+    second: CoinTwinkles_30
+  - first:
+      213: -3136094290127060701
+    second: CoinTwinkles_31
+  - first:
+      213: -426500628017906264
+    second: CoinTwinkles_32
+  - first:
+      213: 9100773232770746486
+    second: CoinTwinkles_33
+  - first:
+      213: -4140784709723345724
+    second: CoinTwinkles_34
+  - first:
+      213: 4711082738973670040
+    second: CoinTwinkles_35
+  - first:
+      213: -8496579285363557308
+    second: CoinTwinkles_36
+  - first:
+      213: 1906026565874885786
+    second: CoinTwinkles_37
+  - first:
+      213: 88089235307966860
+    second: CoinTwinkles_38
+  - first:
+      213: 2086118903463719558
+    second: CoinTwinkles_39
+  - first:
+      213: 5399116643556144873
+    second: CoinTwinkles_40
+  - first:
+      213: 2222037540653482777
+    second: CoinTwinkles_41
+  - first:
+      213: 4161916605826925579
+    second: CoinTwinkles_42
+  - first:
+      213: 3838971625718517426
+    second: CoinTwinkles_43
+  - first:
+      213: -511065497946587345
+    second: CoinTwinkles_44
+  - first:
+      213: -6075279882623793239
+    second: CoinTwinkles_45
+  - first:
+      213: 6349638264249191086
+    second: CoinTwinkles_46
+  - first:
+      213: -2434420615990289896
+    second: CoinTwinkles_47
+  - first:
+      213: 1566794646670043773
+    second: CoinTwinkles_48
+  - first:
+      213: 1922112789913512249
+    second: CoinTwinkles_49
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: CoinTwinkles_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 210
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e233a09f42e8d320800000000000000
+      internalID: 2583063217653887720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_1
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 222
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47fc709a767453960800000000000000
+      internalID: 7581044058291162996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_2
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 218
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a6271b4c52edda10800000000000000
+      internalID: 1935952300863858342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_3
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 219
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cf14def3fabe16c0800000000000000
+      internalID: -4170690647783366717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_4
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 216
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7d2bbc8c8f938290800000000000000
+      internalID: -7889286696217662084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_5
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 217
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f009183fee94761f0800000000000000
+      internalID: -1051790697331322865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_6
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 217
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28073575cf6d6ec90800000000000000
+      internalID: -7140783779864153982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_7
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 218
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b24e9f7b582b14e60800000000000000
+      internalID: 7944827505045267499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_8
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 178
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed4b0ac74d813da50800000000000000
+      internalID: 6544601984402502878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_9
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 182
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bffafe70c299ba00800000000000000
+      internalID: 772810166532505523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_10
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 182
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3a161f3b5af1e60800000000000000
+      internalID: 7935243260717540273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_11
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 184
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0c4b51627b3a7770800000000000000
+      internalID: 8609259000117808138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_12
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 183
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485a661d3b642cd40800000000000000
+      internalID: 5603118624528573828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_13
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 182
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f91caab1d6a88f0800000000000000
+      internalID: -537497239920992402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_14
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 181
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb03c2c6603fa2a00800000000000000
+      internalID: 732665098311315644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_15
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 179
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 521992bc11f4b7ad0800000000000000
+      internalID: -2703480213464313563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_16
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 179
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acdc45e1d8a3f99c0800000000000000
+      internalID: -3918348773015368246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_17
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 139
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b43db9deb031380800000000000000
+      internalID: -9001838115034018952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_18
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 140
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 055bf888dc58c6400800000000000000
+      internalID: 318776791442371920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_19
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 142
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a88086166f0ca0fc0800000000000000
+      internalID: -3527795193662666614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_20
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 137
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5566eeac6ada7340800000000000000
+      internalID: 4862438908025529694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_21
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 143
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32ca5f49ac8dfbb90800000000000000
+      internalID: -7223816912684864477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_22
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 131
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42c49b507648da030800000000000000
+      internalID: 3507605262804012068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_23
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 145
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e284bd1512d8b14b0800000000000000
+      internalID: -5468622148264572882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_24
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 131
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf7917d66754144a0800000000000000
+      internalID: -6610926403058558981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_25
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 131
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99317860942b4d60800000000000000
+      internalID: 7875428576033585562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_26
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 129
+        width: 35
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7318094d743af40a0800000000000000
+      internalID: -6895112975576694473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_27
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 89
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a9e2bc644a6ffaf0800000000000000
+      internalID: -360452603052365407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_28
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 89
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b57e0c7cd2b78d10800000000000000
+      internalID: 2127866008999720375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_29
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 89
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003cdd5cc34a465b0800000000000000
+      internalID: -5375991474248891648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_30
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 90
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366e28857d555fb60800000000000000
+      internalID: 7779218314743703139
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_31
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 93
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32188dedbda5a74d0800000000000000
+      internalID: -3136094290127060701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_32
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 93
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8adf28240f3c41af0800000000000000
+      internalID: -426500628017906264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_33
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 97
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6780fa889017c4e70800000000000000
+      internalID: 9100773232770746486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_34
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 101
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc229dce3af886c0800000000000000
+      internalID: -4140784709723345724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_35
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 60
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89afffb6ac0216140800000000000000
+      internalID: 4711082738973670040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_36
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 58
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c76f12826161a80800000000000000
+      internalID: -8496579285363557308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_37
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 58
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a942e672011937a10800000000000000
+      internalID: 1906026565874885786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_38
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 59
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c81311b51b4f83100800000000000000
+      internalID: 88089235307966860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_39
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 59
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 682be28071263fc10800000000000000
+      internalID: 2086118903463719558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_40
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 61
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e630184bf38dea40800000000000000
+      internalID: 5399116643556144873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_41
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 62
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 913cb30de5346de10800000000000000
+      internalID: 2222037540653482777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_42
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 65
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b040d1b2a1912c930800000000000000
+      internalID: 4161916605826925579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_43
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 18
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be81c59a54c64530800000000000000
+      internalID: 3838971625718517426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_44
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 18
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f7fe923a458e8f0800000000000000
+      internalID: -511065497946587345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_45
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 14
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a7c12d822540bba0800000000000000
+      internalID: -6075279882623793239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_46
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 9
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa0dc80c527e1850800000000000000
+      internalID: 6349638264249191086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_47
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 10
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ad20e0953373ed0800000000000000
+      internalID: -2434420615990289896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_48
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 10
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7a60ce0e6f5eb510800000000000000
+      internalID: 1566794646670043773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CoinTwinkles_49
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 10
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 939a70d0667bcaa10800000000000000
+      internalID: 1922112789913512249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CoinTwinkles_0: 2583063217653887720
+      CoinTwinkles_1: 7581044058291162996
+      CoinTwinkles_10: 7935243260717540273
+      CoinTwinkles_11: 8609259000117808138
+      CoinTwinkles_12: 5603118624528573828
+      CoinTwinkles_13: -537497239920992402
+      CoinTwinkles_14: 732665098311315644
+      CoinTwinkles_15: -2703480213464313563
+      CoinTwinkles_16: -3918348773015368246
+      CoinTwinkles_17: -9001838115034018952
+      CoinTwinkles_18: 318776791442371920
+      CoinTwinkles_19: -3527795193662666614
+      CoinTwinkles_2: 1935952300863858342
+      CoinTwinkles_20: 4862438908025529694
+      CoinTwinkles_21: -7223816912684864477
+      CoinTwinkles_22: 3507605262804012068
+      CoinTwinkles_23: -5468622148264572882
+      CoinTwinkles_24: -6610926403058558981
+      CoinTwinkles_25: 7875428576033585562
+      CoinTwinkles_26: -6895112975576694473
+      CoinTwinkles_27: -360452603052365407
+      CoinTwinkles_28: 2127866008999720375
+      CoinTwinkles_29: -5375991474248891648
+      CoinTwinkles_3: -4170690647783366717
+      CoinTwinkles_30: 7779218314743703139
+      CoinTwinkles_31: -3136094290127060701
+      CoinTwinkles_32: -426500628017906264
+      CoinTwinkles_33: 9100773232770746486
+      CoinTwinkles_34: -4140784709723345724
+      CoinTwinkles_35: 4711082738973670040
+      CoinTwinkles_36: -8496579285363557308
+      CoinTwinkles_37: 1906026565874885786
+      CoinTwinkles_38: 88089235307966860
+      CoinTwinkles_39: 2086118903463719558
+      CoinTwinkles_4: -7889286696217662084
+      CoinTwinkles_40: 5399116643556144873
+      CoinTwinkles_41: 2222037540653482777
+      CoinTwinkles_42: 4161916605826925579
+      CoinTwinkles_43: 3838971625718517426
+      CoinTwinkles_44: -511065497946587345
+      CoinTwinkles_45: -6075279882623793239
+      CoinTwinkles_46: 6349638264249191086
+      CoinTwinkles_47: -2434420615990289896
+      CoinTwinkles_48: 1566794646670043773
+      CoinTwinkles_49: 1922112789913512249
+      CoinTwinkles_5: -1051790697331322865
+      CoinTwinkles_6: -7140783779864153982
+      CoinTwinkles_7: 7944827505045267499
+      CoinTwinkles_8: 6544601984402502878
+      CoinTwinkles_9: 772810166532505523
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

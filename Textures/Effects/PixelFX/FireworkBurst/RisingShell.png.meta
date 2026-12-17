@@ -1,0 +1,2457 @@
+fileFormatVersion: 2
+guid: 08106f2bc5c428149ad4982833d351ab
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2262286001645335925
+    second: RisingShell_0
+  - first:
+      213: 332927185745043475
+    second: RisingShell_1
+  - first:
+      213: 5869068209908531832
+    second: RisingShell_2
+  - first:
+      213: 2306767406134160846
+    second: RisingShell_3
+  - first:
+      213: 7574562525212857570
+    second: RisingShell_4
+  - first:
+      213: -5751519105266438654
+    second: RisingShell_5
+  - first:
+      213: 2231821599495150023
+    second: RisingShell_6
+  - first:
+      213: -7104660170758566232
+    second: RisingShell_7
+  - first:
+      213: -2578919387997695890
+    second: RisingShell_8
+  - first:
+      213: 4779039450840309815
+    second: RisingShell_9
+  - first:
+      213: -5928929708717799137
+    second: RisingShell_10
+  - first:
+      213: -4911422786073756064
+    second: RisingShell_11
+  - first:
+      213: 9216172250296161768
+    second: RisingShell_12
+  - first:
+      213: 496110890897816287
+    second: RisingShell_13
+  - first:
+      213: -8728033936344631520
+    second: RisingShell_14
+  - first:
+      213: -4471848291372077875
+    second: RisingShell_15
+  - first:
+      213: -808576278836687323
+    second: RisingShell_16
+  - first:
+      213: -6095196369607851698
+    second: RisingShell_17
+  - first:
+      213: 5182916292129166265
+    second: RisingShell_18
+  - first:
+      213: -3265235861967717702
+    second: RisingShell_19
+  - first:
+      213: -1917246921317299712
+    second: RisingShell_20
+  - first:
+      213: 53254403085802231
+    second: RisingShell_21
+  - first:
+      213: 3087029762175791636
+    second: RisingShell_22
+  - first:
+      213: -4664501115737989981
+    second: RisingShell_23
+  - first:
+      213: -133758953844633182
+    second: RisingShell_24
+  - first:
+      213: 5656964594645701557
+    second: RisingShell_25
+  - first:
+      213: 5288007339999267844
+    second: RisingShell_26
+  - first:
+      213: 5040739836149811469
+    second: RisingShell_27
+  - first:
+      213: 742444451029144081
+    second: RisingShell_28
+  - first:
+      213: -915763148446777363
+    second: RisingShell_29
+  - first:
+      213: -531172138260440759
+    second: RisingShell_30
+  - first:
+      213: -7637439378195954605
+    second: RisingShell_31
+  - first:
+      213: 699790890314838224
+    second: RisingShell_32
+  - first:
+      213: -276725372885204876
+    second: RisingShell_33
+  - first:
+      213: 4598021715899011896
+    second: RisingShell_34
+  - first:
+      213: -954345544099760137
+    second: RisingShell_35
+  - first:
+      213: -6970558632008264177
+    second: RisingShell_36
+  - first:
+      213: 8876863919312218915
+    second: RisingShell_37
+  - first:
+      213: 3148048701224898906
+    second: RisingShell_38
+  - first:
+      213: -1841883203698414750
+    second: RisingShell_39
+  - first:
+      213: -3487734627373871010
+    second: RisingShell_40
+  - first:
+      213: -5047396682228776828
+    second: RisingShell_41
+  - first:
+      213: -4827980408777561207
+    second: RisingShell_42
+  - first:
+      213: -8179803083538994647
+    second: RisingShell_43
+  - first:
+      213: -6099641684393611473
+    second: RisingShell_44
+  - first:
+      213: 5583447334027430521
+    second: RisingShell_45
+  - first:
+      213: -324961263775834602
+    second: RisingShell_46
+  - first:
+      213: 7340024258964097795
+    second: RisingShell_47
+  - first:
+      213: -1211976557215888573
+    second: RisingShell_48
+  - first:
+      213: 3700095884314539447
+    second: RisingShell_49
+  - first:
+      213: 1929870108689630356
+    second: RisingShell_50
+  - first:
+      213: 5756719485878970751
+    second: RisingShell_51
+  - first:
+      213: 7225435342235682313
+    second: RisingShell_52
+  - first:
+      213: 2685474053546717931
+    second: RisingShell_53
+  - first:
+      213: -478620902679767127
+    second: RisingShell_54
+  - first:
+      213: -8123334564649702908
+    second: RisingShell_55
+  - first:
+      213: 1547162084304414410
+    second: RisingShell_56
+  - first:
+      213: -3963495555864478755
+    second: RisingShell_57
+  - first:
+      213: -8670636470927713461
+    second: RisingShell_58
+  - first:
+      213: 6794863353774878508
+    second: RisingShell_59
+  - first:
+      213: -7312065793132376644
+    second: RisingShell_60
+  - first:
+      213: 6229264323895818135
+    second: RisingShell_61
+  - first:
+      213: 7788964006830796615
+    second: RisingShell_62
+  - first:
+      213: 8100334573538552987
+    second: RisingShell_63
+  - first:
+      213: -7272799387662108281
+    second: RisingShell_64
+  - first:
+      213: 5171426241184833502
+    second: RisingShell_65
+  - first:
+      213: 3856059058757414198
+    second: RisingShell_66
+  - first:
+      213: 5014534698774548336
+    second: RisingShell_67
+  - first:
+      213: 3854182384750999877
+    second: RisingShell_68
+  - first:
+      213: -7407252184736720302
+    second: RisingShell_69
+  - first:
+      213: -7827192045106460969
+    second: RisingShell_70
+  - first:
+      213: 6319115407285972419
+    second: RisingShell_71
+  - first:
+      213: 3164816668346756206
+    second: RisingShell_72
+  - first:
+      213: 4090895029463605811
+    second: RisingShell_73
+  - first:
+      213: -5540179328286807181
+    second: RisingShell_74
+  - first:
+      213: 6699396470124705380
+    second: RisingShell_75
+  - first:
+      213: -7795956815195567077
+    second: RisingShell_76
+  - first:
+      213: -5622591692052574970
+    second: RisingShell_77
+  - first:
+      213: 3917061495726902823
+    second: RisingShell_78
+  - first:
+      213: 378091187778281092
+    second: RisingShell_79
+  - first:
+      213: 6410587327742357647
+    second: RisingShell_80
+  - first:
+      213: -1741722841117096551
+    second: RisingShell_81
+  - first:
+      213: -867205693283836641
+    second: RisingShell_82
+  - first:
+      213: 7843767196802870530
+    second: RisingShell_83
+  - first:
+      213: 5217482084318350319
+    second: RisingShell_84
+  - first:
+      213: -4404660079207954239
+    second: RisingShell_85
+  - first:
+      213: 811699335312587684
+    second: RisingShell_86
+  - first:
+      213: 2515835495170658328
+    second: RisingShell_87
+  - first:
+      213: -9191017905006626178
+    second: RisingShell_88
+  - first:
+      213: -5767118782860702416
+    second: RisingShell_89
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RisingShell_0
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 249
+        width: 11
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a479b1edeba90e0800000000000000
+      internalID: -2262286001645335925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_1
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 245
+        width: 11
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3106762f28bce9400800000000000000
+      internalID: 332927185745043475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_2
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 282
+        width: 11
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 872c226f07e137150800000000000000
+      internalID: 5869068209908531832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_3
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 264
+        width: 11
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd631eebb8430020800000000000000
+      internalID: 2306767406134160846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_4
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 277
+        width: 11
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e45c442c704e1960800000000000000
+      internalID: 7574562525212857570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_5
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 280
+        width: 11
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20ea8bbb8df7e20b0800000000000000
+      internalID: -5751519105266438654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_6
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 296
+        width: 11
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c9d3f78be509fe10800000000000000
+      internalID: 2231821599495150023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_7
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 277
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aec110873d276d90800000000000000
+      internalID: -7104660170758566232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_8
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 306
+        width: 11
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e609706fa76d53cd0800000000000000
+      internalID: -2578919387997695890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_9
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 279
+        width: 9
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7302ae26f0f825240800000000000000
+      internalID: 4779039450840309815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_10
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 304
+        width: 11
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f198d9db7d538bda0800000000000000
+      internalID: -5928929708717799137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_11
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 288
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06e70567ffe17dbb0800000000000000
+      internalID: -4911422786073756064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_12
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 243
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e517bf05db66ef70800000000000000
+      internalID: 9216172250296161768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_13
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 252
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdaba2d0a3a82e600800000000000000
+      internalID: 496110890897816287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_14
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 251
+        width: 11
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027bf94c06bcfd680800000000000000
+      internalID: -8728033936344631520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_15
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 242
+        width: 7
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc645ffbadc0f1c0800000000000000
+      internalID: -4471848291372077875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_16
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 266
+        width: 6
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ec12e882c57c4f0800000000000000
+      internalID: -808576278836687323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_17
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 238
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4106411233896ba0800000000000000
+      internalID: -6095196369607851698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_18
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 260
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b391fc48ea6de740800000000000000
+      internalID: 5182916292129166265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_19
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 234
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba3c83984d8fa2d0800000000000000
+      internalID: -3265235861967717702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_20
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 249
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00acb2445129465e0800000000000000
+      internalID: -1917246921317299712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_21
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 264
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fa97a2f8923db000800000000000000
+      internalID: 53254403085802231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_22
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 264
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412fb81863557da20800000000000000
+      internalID: 3087029762175791636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_23
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 249
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac1606e2fc544fb0800000000000000
+      internalID: -4664501115737989981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_24
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 246
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a1109ea0fac42ef0800000000000000
+      internalID: -133758953844633182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_25
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 263
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b391d2b353918e40800000000000000
+      internalID: 5656964594645701557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_26
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 241
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40c805e98a6c26940800000000000000
+      internalID: 5288007339999267844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_27
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 263
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d09ceda8c2e44f540800000000000000
+      internalID: 5040739836149811469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_28
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 210
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1125d096b41bd4a00800000000000000
+      internalID: 742444451029144081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_29
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 205
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: defbf66b44e8a43f0800000000000000
+      internalID: -915763148446777363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_30
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 201
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 949d66821c5e0a8f0800000000000000
+      internalID: -531172138260440759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_31
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 203
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354cc05b95d520690800000000000000
+      internalID: -7637439378195954605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_32
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 202
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d0354a6b1826b900800000000000000
+      internalID: 699790890314838224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_33
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 199
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47007d05dbfd82cf0800000000000000
+      internalID: -276725372885204876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_34
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 201
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83351b5a3647fcf30800000000000000
+      internalID: 4598021715899011896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_35
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 207
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f7f4f2b8cb71c2f0800000000000000
+      internalID: -954345544099760137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_36
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 202
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f065d151bd9934f90800000000000000
+      internalID: -6970558632008264177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_37
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 202
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b2616f3b4f03b70800000000000000
+      internalID: 8876863919312218915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_38
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 202
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a51d32c5d9d10bb20800000000000000
+      internalID: 3148048701224898906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_39
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 202
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b2cc52cf05076e0800000000000000
+      internalID: -1841883203698414750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_40
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 200
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e501d80d5d3199fc0800000000000000
+      internalID: -3487734627373871010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_41
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 200
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480c443b57b04f9b0800000000000000
+      internalID: -5047396682228776828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_42
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 191
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ba440e5619ffcb0800000000000000
+      internalID: -4827980408777561207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_43
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 188
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a63091f608b7e80800000000000000
+      internalID: -8179803083538994647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_44
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 189
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2fad809438b95ba0800000000000000
+      internalID: -6099641684393611473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_45
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 184
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a8ec694c36c7d40800000000000000
+      internalID: 5583447334027430521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_46
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 185
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e11eac3718d7bf0800000000000000
+      internalID: -324961263775834602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_47
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 193
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b0e46ac210dd560800000000000000
+      internalID: 7340024258964097795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_48
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 191
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34bcb071eb13e2fe0800000000000000
+      internalID: -1211976557215888573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_49
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 186
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b5f3735a91695330800000000000000
+      internalID: 3700095884314539447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_50
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 192
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494071393a648ca10800000000000000
+      internalID: 1929870108689630356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_51
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 191
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79a26b3fd9f3ef40800000000000000
+      internalID: 5756719485878970751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_52
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 191
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 906c2896927e54460800000000000000
+      internalID: 7225435342235682313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_53
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 190
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be23e276c68b44520800000000000000
+      internalID: 2685474053546717931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_54
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 178
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a712b923d89b59f0800000000000000
+      internalID: -478620902679767127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_55
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 177
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ae662b04e144f80800000000000000
+      internalID: -8123334564649702908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_56
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 177
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6eaece7bf987510800000000000000
+      internalID: 1547162084304414410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_57
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 177
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddbbbdb9ac5def8c0800000000000000
+      internalID: -3963495555864478755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_58
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 176
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b9ec59116bba780800000000000000
+      internalID: -8670636470927713461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_59
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 175
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2f221338343c4e50800000000000000
+      internalID: 6794863353774878508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_60
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 175
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd4f02f6e2568a90800000000000000
+      internalID: -7312065793132376644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_61
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 174
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 797f2d506eac27650800000000000000
+      internalID: 6229264323895818135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_62
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 173
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74fe37b1f75f71c60800000000000000
+      internalID: 7788964006830796615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_63
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 173
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ca491906b2a6070800000000000000
+      internalID: 8100334573538552987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_64
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 172
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789b8b76d73d11b90800000000000000
+      internalID: -7272799387662108281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_65
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 172
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf94f754c894c740800000000000000
+      internalID: 5171426241184833502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_66
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 153
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63da92e9849738530800000000000000
+      internalID: 3856059058757414198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_67
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 152
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07fc35a8db4379540800000000000000
+      internalID: 5014534698774548336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_68
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 152
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549b6a6657ecc7530800000000000000
+      internalID: 3854182384750999877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_69
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 152
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a180f1267243990800000000000000
+      internalID: -7407252184736720302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_70
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 151
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d68aa22e4a306390800000000000000
+      internalID: -7827192045106460969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_71
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 150
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cd6af99bf102b750800000000000000
+      internalID: 6319115407285972419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_72
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 150
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c2b00fdffabeb20800000000000000
+      internalID: 3164816668346756206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_73
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 150
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332e694da57c5c830800000000000000
+      internalID: 4090895029463605811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_74
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 149
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ba08901445d13b0800000000000000
+      internalID: -5540179328286807181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_75
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 149
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 466f94b389909fc50800000000000000
+      internalID: 6699396470124705380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_76
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 149
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1c8bf1d4923fc390800000000000000
+      internalID: -7795956815195567077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_77
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 138
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60dc42655aa88f1b0800000000000000
+      internalID: -5622591692052574970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_78
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 138
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e89284da23c5630800000000000000
+      internalID: 3917061495726902823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_79
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 137
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48eda3c9eef3f3500800000000000000
+      internalID: 378091187778281092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_80
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 137
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8034b7b53bf6f850800000000000000
+      internalID: 6410587327742357647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_81
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 137
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9950806dd4824d7e0800000000000000
+      internalID: -1741722841117096551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_82
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 136
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1dde90440117f3f0800000000000000
+      internalID: -867205693283836641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_83
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 80
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20deb4a15b8aadc60800000000000000
+      internalID: 7843767196802870530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_84
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 89
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb82c1ff48386840800000000000000
+      internalID: 5217482084318350319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_85
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 80
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c8477eaef08fd2c0800000000000000
+      internalID: -4404660079207954239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_86
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 89
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ab3ab1be3cb34b00800000000000000
+      internalID: 811699335312587684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_87
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 89
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81057faad0b0ae220800000000000000
+      internalID: 2515835495170658328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_88
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 88
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7a33d759e1f27080800000000000000
+      internalID: -9191017905006626178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RisingShell_89
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 88
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03dca12c50417ffa0800000000000000
+      internalID: -5767118782860702416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RisingShell_0: -2262286001645335925
+      RisingShell_1: 332927185745043475
+      RisingShell_10: -5928929708717799137
+      RisingShell_11: -4911422786073756064
+      RisingShell_12: 9216172250296161768
+      RisingShell_13: 496110890897816287
+      RisingShell_14: -8728033936344631520
+      RisingShell_15: -4471848291372077875
+      RisingShell_16: -808576278836687323
+      RisingShell_17: -6095196369607851698
+      RisingShell_18: 5182916292129166265
+      RisingShell_19: -3265235861967717702
+      RisingShell_2: 5869068209908531832
+      RisingShell_20: -1917246921317299712
+      RisingShell_21: 53254403085802231
+      RisingShell_22: 3087029762175791636
+      RisingShell_23: -4664501115737989981
+      RisingShell_24: -133758953844633182
+      RisingShell_25: 5656964594645701557
+      RisingShell_26: 5288007339999267844
+      RisingShell_27: 5040739836149811469
+      RisingShell_28: 742444451029144081
+      RisingShell_29: -915763148446777363
+      RisingShell_3: 2306767406134160846
+      RisingShell_30: -531172138260440759
+      RisingShell_31: -7637439378195954605
+      RisingShell_32: 699790890314838224
+      RisingShell_33: -276725372885204876
+      RisingShell_34: 4598021715899011896
+      RisingShell_35: -954345544099760137
+      RisingShell_36: -6970558632008264177
+      RisingShell_37: 8876863919312218915
+      RisingShell_38: 3148048701224898906
+      RisingShell_39: -1841883203698414750
+      RisingShell_4: 7574562525212857570
+      RisingShell_40: -3487734627373871010
+      RisingShell_41: -5047396682228776828
+      RisingShell_42: -4827980408777561207
+      RisingShell_43: -8179803083538994647
+      RisingShell_44: -6099641684393611473
+      RisingShell_45: 5583447334027430521
+      RisingShell_46: -324961263775834602
+      RisingShell_47: 7340024258964097795
+      RisingShell_48: -1211976557215888573
+      RisingShell_49: 3700095884314539447
+      RisingShell_5: -5751519105266438654
+      RisingShell_50: 1929870108689630356
+      RisingShell_51: 5756719485878970751
+      RisingShell_52: 7225435342235682313
+      RisingShell_53: 2685474053546717931
+      RisingShell_54: -478620902679767127
+      RisingShell_55: -8123334564649702908
+      RisingShell_56: 1547162084304414410
+      RisingShell_57: -3963495555864478755
+      RisingShell_58: -8670636470927713461
+      RisingShell_59: 6794863353774878508
+      RisingShell_6: 2231821599495150023
+      RisingShell_60: -7312065793132376644
+      RisingShell_61: 6229264323895818135
+      RisingShell_62: 7788964006830796615
+      RisingShell_63: 8100334573538552987
+      RisingShell_64: -7272799387662108281
+      RisingShell_65: 5171426241184833502
+      RisingShell_66: 3856059058757414198
+      RisingShell_67: 5014534698774548336
+      RisingShell_68: 3854182384750999877
+      RisingShell_69: -7407252184736720302
+      RisingShell_7: -7104660170758566232
+      RisingShell_70: -7827192045106460969
+      RisingShell_71: 6319115407285972419
+      RisingShell_72: 3164816668346756206
+      RisingShell_73: 4090895029463605811
+      RisingShell_74: -5540179328286807181
+      RisingShell_75: 6699396470124705380
+      RisingShell_76: -7795956815195567077
+      RisingShell_77: -5622591692052574970
+      RisingShell_78: 3917061495726902823
+      RisingShell_79: 378091187778281092
+      RisingShell_8: -2578919387997695890
+      RisingShell_80: 6410587327742357647
+      RisingShell_81: -1741722841117096551
+      RisingShell_82: -867205693283836641
+      RisingShell_83: 7843767196802870530
+      RisingShell_84: 5217482084318350319
+      RisingShell_85: -4404660079207954239
+      RisingShell_86: 811699335312587684
+      RisingShell_87: 2515835495170658328
+      RisingShell_88: -9191017905006626178
+      RisingShell_89: -5767118782860702416
+      RisingShell_9: 4779039450840309815
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

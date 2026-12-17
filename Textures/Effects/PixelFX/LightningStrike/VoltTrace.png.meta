@@ -1,0 +1,1313 @@
+fileFormatVersion: 2
+guid: b44b2786ce751c7419afb461a3b49e57
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1748506739216268935
+    second: VoltTrace_0
+  - first:
+      213: -1139172910770045380
+    second: VoltTrace_1
+  - first:
+      213: -4083816680103902701
+    second: VoltTrace_2
+  - first:
+      213: 5966194885829905022
+    second: VoltTrace_3
+  - first:
+      213: 2453710163164308483
+    second: VoltTrace_4
+  - first:
+      213: 4739716129502303391
+    second: VoltTrace_5
+  - first:
+      213: -1017903216549828942
+    second: VoltTrace_6
+  - first:
+      213: -5719682703462123086
+    second: VoltTrace_7
+  - first:
+      213: -2497738262265819147
+    second: VoltTrace_8
+  - first:
+      213: -6389392318208196660
+    second: VoltTrace_9
+  - first:
+      213: -6534459643543480185
+    second: VoltTrace_10
+  - first:
+      213: -5568170261496888079
+    second: VoltTrace_11
+  - first:
+      213: 1153841661321288875
+    second: VoltTrace_12
+  - first:
+      213: 8441069604738151531
+    second: VoltTrace_13
+  - first:
+      213: 4517513002746375198
+    second: VoltTrace_14
+  - first:
+      213: -7292881893266161790
+    second: VoltTrace_15
+  - first:
+      213: 248216903281945380
+    second: VoltTrace_16
+  - first:
+      213: -3827436233403660962
+    second: VoltTrace_17
+  - first:
+      213: 5461182049485494401
+    second: VoltTrace_18
+  - first:
+      213: -8705394997457388250
+    second: VoltTrace_19
+  - first:
+      213: 3304943954136943432
+    second: VoltTrace_20
+  - first:
+      213: 4148048037241898609
+    second: VoltTrace_21
+  - first:
+      213: -5403502241956441108
+    second: VoltTrace_22
+  - first:
+      213: -3569697576528630379
+    second: VoltTrace_23
+  - first:
+      213: -1215039280902669998
+    second: VoltTrace_24
+  - first:
+      213: 6332218379723514759
+    second: VoltTrace_25
+  - first:
+      213: -4711245163779470415
+    second: VoltTrace_26
+  - first:
+      213: -6960353198175150792
+    second: VoltTrace_27
+  - first:
+      213: -116656950908939277
+    second: VoltTrace_28
+  - first:
+      213: -8316871344282479137
+    second: VoltTrace_29
+  - first:
+      213: -8342393648713514461
+    second: VoltTrace_30
+  - first:
+      213: -4581754662502607484
+    second: VoltTrace_31
+  - first:
+      213: 1046886255508530006
+    second: VoltTrace_32
+  - first:
+      213: 7715033767507292213
+    second: VoltTrace_33
+  - first:
+      213: -6223829190596714509
+    second: VoltTrace_34
+  - first:
+      213: -4364781887946813329
+    second: VoltTrace_35
+  - first:
+      213: -7604409038690513841
+    second: VoltTrace_36
+  - first:
+      213: 8320867740835840298
+    second: VoltTrace_37
+  - first:
+      213: -318827020844822723
+    second: VoltTrace_38
+  - first:
+      213: 7364146281040888833
+    second: VoltTrace_39
+  - first:
+      213: -5117271415519211504
+    second: VoltTrace_40
+  - first:
+      213: 2359651101729599541
+    second: VoltTrace_41
+  - first:
+      213: -506140499837836500
+    second: VoltTrace_42
+  - first:
+      213: 5162733232950234188
+    second: VoltTrace_43
+  - first:
+      213: -56670423833601869
+    second: VoltTrace_44
+  - first:
+      213: 2490870905956467216
+    second: VoltTrace_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: VoltTrace_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 180
+        width: 44
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97143a9726e0cb7e0800000000000000
+      internalID: -1748506739216268935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 425
+        width: 8
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3ebdc3f548d030f0800000000000000
+      internalID: -1139172910770045380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_2
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 124
+        width: 83
+        height: 302
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 312879ecd5e5357c0800000000000000
+      internalID: -4083816680103902701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_3
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 424
+        width: 8
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ac4ae63ae2cc250800000000000000
+      internalID: 5966194885829905022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_4
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 411
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 304ac21a4645d0220800000000000000
+      internalID: 2453710163164308483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_5
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 236
+        width: 34
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f949c2b25bad6c140800000000000000
+      internalID: 4739716129502303391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_6
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 425
+        width: 8
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6e1d9ea6eafd1f0800000000000000
+      internalID: -1017903216549828942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_7
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 410
+        width: 8
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b9b138a2ea9f90b0800000000000000
+      internalID: -5719682703462123086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_8
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 373
+        width: 12
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff8eb7b840465dd0800000000000000
+      internalID: -2497738262265819147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_9
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 400
+        width: 72
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccf379ef9815457a0800000000000000
+      internalID: -6389392318208196660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_10
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 401
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7881773439fe055a0800000000000000
+      internalID: -6534459643543480185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_11
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 385
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4859a06a2e9b2b0800000000000000
+      internalID: -5568170261496888079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_12
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 384
+        width: 6
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bac1a1ea0e4430010800000000000000
+      internalID: 1153841661321288875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_13
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 356
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64b3c23514b42570800000000000000
+      internalID: 8441069604738151531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_14
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 368
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ce7e4242e61be30800000000000000
+      internalID: 4517513002746375198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_15
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 373
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ffdf2be8a7aca90800000000000000
+      internalID: -7292881893266161790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_16
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 356
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42b2e5b55f7d17300800000000000000
+      internalID: 248216903281945380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_17
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 343
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55048b360732eac0800000000000000
+      internalID: -3827436233403660962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_18
+      rect:
+        serializedVersion: 2
+        x: 254
+        y: 356
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1889251b3240acb40800000000000000
+      internalID: 5461182049485494401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_19
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 349
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62df61b7f59303780800000000000000
+      internalID: -8705394997457388250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_20
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 349
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b48e414058ddd20800000000000000
+      internalID: 3304943954136943432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_21
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 3
+        width: 154
+        height: 341
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1764f0b66b3d09930800000000000000
+      internalID: 4148048037241898609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_22
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 236
+        width: 31
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce3d8250757e205b0800000000000000
+      internalID: -5403502241956441108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_23
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 343
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d207b97f2e57ec0800000000000000
+      internalID: -3569697576528630379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_24
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 279
+        width: 11
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25976a92630532fe0800000000000000
+      internalID: -1215039280902669998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_25
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 330
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 783ae9b111f80e750800000000000000
+      internalID: 6332218379723514759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_26
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 236
+        width: 22
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bbc52b1c7b4e9eb0800000000000000
+      internalID: -4711245163779470415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_27
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 122
+        width: 22
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d148fc4abd76f90800000000000000
+      internalID: -6960353198175150792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_28
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 107
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f31e780f1d816ef0800000000000000
+      internalID: -116656950908939277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_29
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 99
+        width: 16
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5da69b399849c80800000000000000
+      internalID: -8316871344282479137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_30
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 101
+        width: 13
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 322c4f72d2dd93c80800000000000000
+      internalID: -8342393648713514461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_31
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 59
+        width: 9
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485da8dd8665a60c0800000000000000
+      internalID: -4581754662502607484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_32
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 84
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65323d3b089478e00800000000000000
+      internalID: 1046886255508530006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_33
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 77
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5307a66e55e411b60800000000000000
+      internalID: 7715033767507292213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_34
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 54
+        width: 6
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff96cf835480a9a0800000000000000
+      internalID: -6223829190596714509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_35
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 78
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f601fde9ffd2d63c0800000000000000
+      internalID: -4364781887946813329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_36
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 61
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4c051ae446b77690800000000000000
+      internalID: -7604409038690513841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_37
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 27
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a21078bdf19a97370800000000000000
+      internalID: 8320867740835840298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_38
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 41
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3f8fb5838c439bf0800000000000000
+      internalID: -318827020844822723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_39
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 4
+        width: 14
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 104c4739604b23660800000000000000
+      internalID: 7364146281040888833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_40
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 41
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01097b292cccbf8b0800000000000000
+      internalID: -5117271415519211504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_41
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 47
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530b370dc2a2fb020800000000000000
+      internalID: 2359651101729599541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_42
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 6
+        width: 14
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c232ab4a5e3d9f8f0800000000000000
+      internalID: -506140499837836500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_43
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 40
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c4a14a586b5a740800000000000000
+      internalID: 5162733232950234188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_44
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 34
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b8902ebc8aa63ff0800000000000000
+      internalID: -56670423833601869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: VoltTrace_45
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 4
+        width: 7
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01204ea44e9519220800000000000000
+      internalID: 2490870905956467216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      VoltTrace_0: -1748506739216268935
+      VoltTrace_1: -1139172910770045380
+      VoltTrace_10: -6534459643543480185
+      VoltTrace_11: -5568170261496888079
+      VoltTrace_12: 1153841661321288875
+      VoltTrace_13: 8441069604738151531
+      VoltTrace_14: 4517513002746375198
+      VoltTrace_15: -7292881893266161790
+      VoltTrace_16: 248216903281945380
+      VoltTrace_17: -3827436233403660962
+      VoltTrace_18: 5461182049485494401
+      VoltTrace_19: -8705394997457388250
+      VoltTrace_2: -4083816680103902701
+      VoltTrace_20: 3304943954136943432
+      VoltTrace_21: 4148048037241898609
+      VoltTrace_22: -5403502241956441108
+      VoltTrace_23: -3569697576528630379
+      VoltTrace_24: -1215039280902669998
+      VoltTrace_25: 6332218379723514759
+      VoltTrace_26: -4711245163779470415
+      VoltTrace_27: -6960353198175150792
+      VoltTrace_28: -116656950908939277
+      VoltTrace_29: -8316871344282479137
+      VoltTrace_3: 5966194885829905022
+      VoltTrace_30: -8342393648713514461
+      VoltTrace_31: -4581754662502607484
+      VoltTrace_32: 1046886255508530006
+      VoltTrace_33: 7715033767507292213
+      VoltTrace_34: -6223829190596714509
+      VoltTrace_35: -4364781887946813329
+      VoltTrace_36: -7604409038690513841
+      VoltTrace_37: 8320867740835840298
+      VoltTrace_38: -318827020844822723
+      VoltTrace_39: 7364146281040888833
+      VoltTrace_4: 2453710163164308483
+      VoltTrace_40: -5117271415519211504
+      VoltTrace_41: 2359651101729599541
+      VoltTrace_42: -506140499837836500
+      VoltTrace_43: 5162733232950234188
+      VoltTrace_44: -56670423833601869
+      VoltTrace_45: 2490870905956467216
+      VoltTrace_5: 4739716129502303391
+      VoltTrace_6: -1017903216549828942
+      VoltTrace_7: -5719682703462123086
+      VoltTrace_8: -2497738262265819147
+      VoltTrace_9: -6389392318208196660
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

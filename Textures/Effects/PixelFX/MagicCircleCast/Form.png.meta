@@ -1,0 +1,4849 @@
+fileFormatVersion: 2
+guid: a4e5bb03b1ed3f64cbcc65d80f541e05
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7567691821590671079
+    second: Form_0
+  - first:
+      213: -3959333126540815040
+    second: Form_1
+  - first:
+      213: -97702231631844886
+    second: Form_2
+  - first:
+      213: 8990411610066405771
+    second: Form_3
+  - first:
+      213: 7038930179361542698
+    second: Form_4
+  - first:
+      213: 5188088742979360921
+    second: Form_5
+  - first:
+      213: -2872707162766438749
+    second: Form_6
+  - first:
+      213: 2434387691429579457
+    second: Form_7
+  - first:
+      213: -1534225026118150487
+    second: Form_8
+  - first:
+      213: -7282040842767922141
+    second: Form_9
+  - first:
+      213: -4145538068889800532
+    second: Form_10
+  - first:
+      213: 8906936408066426670
+    second: Form_11
+  - first:
+      213: -6494668733752685660
+    second: Form_12
+  - first:
+      213: 2489152825742345836
+    second: Form_13
+  - first:
+      213: -6294099417327500041
+    second: Form_14
+  - first:
+      213: -2226060381789357767
+    second: Form_15
+  - first:
+      213: -5757567810864783954
+    second: Form_16
+  - first:
+      213: 3663380623688589498
+    second: Form_17
+  - first:
+      213: -4876107351384152447
+    second: Form_18
+  - first:
+      213: 6875463212268377453
+    second: Form_19
+  - first:
+      213: -2601225437844113629
+    second: Form_20
+  - first:
+      213: -7233573305506031167
+    second: Form_21
+  - first:
+      213: -6638069509649287678
+    second: Form_22
+  - first:
+      213: 5727118445024976074
+    second: Form_23
+  - first:
+      213: -8152711100284886458
+    second: Form_24
+  - first:
+      213: 2433912307780277143
+    second: Form_25
+  - first:
+      213: -1396548727264417927
+    second: Form_26
+  - first:
+      213: -1372164359802938722
+    second: Form_27
+  - first:
+      213: 2023656711384968717
+    second: Form_28
+  - first:
+      213: -7470463248247471969
+    second: Form_29
+  - first:
+      213: 2012017909190960014
+    second: Form_30
+  - first:
+      213: 3322108307181835044
+    second: Form_31
+  - first:
+      213: 5628956214251662367
+    second: Form_32
+  - first:
+      213: 2364141526795155013
+    second: Form_33
+  - first:
+      213: 2722949376213550940
+    second: Form_34
+  - first:
+      213: -701817672492850386
+    second: Form_35
+  - first:
+      213: 8219053591122446514
+    second: Form_36
+  - first:
+      213: 9018552367604425329
+    second: Form_37
+  - first:
+      213: -6798570727875387917
+    second: Form_38
+  - first:
+      213: 192062831734326179
+    second: Form_39
+  - first:
+      213: 5976274949933141038
+    second: Form_40
+  - first:
+      213: 4905429977545504493
+    second: Form_41
+  - first:
+      213: -7612604221292959377
+    second: Form_42
+  - first:
+      213: 482380781472521927
+    second: Form_43
+  - first:
+      213: 7114593662714167678
+    second: Form_44
+  - first:
+      213: -1415080565305971473
+    second: Form_45
+  - first:
+      213: 1919054646189835304
+    second: Form_46
+  - first:
+      213: 9115920335144271494
+    second: Form_47
+  - first:
+      213: 7088578153620614215
+    second: Form_48
+  - first:
+      213: -6001957382274170974
+    second: Form_49
+  - first:
+      213: 3801437063647916584
+    second: Form_50
+  - first:
+      213: 7235987537543228517
+    second: Form_51
+  - first:
+      213: 3493054756625251498
+    second: Form_52
+  - first:
+      213: 936982888355953058
+    second: Form_53
+  - first:
+      213: 7410516145437181299
+    second: Form_54
+  - first:
+      213: -5622639661536831676
+    second: Form_55
+  - first:
+      213: -6758325145439140851
+    second: Form_56
+  - first:
+      213: 2263244435057173516
+    second: Form_57
+  - first:
+      213: 4839519371230419651
+    second: Form_58
+  - first:
+      213: -2546270188424578264
+    second: Form_59
+  - first:
+      213: -3496547058301472798
+    second: Form_60
+  - first:
+      213: 2442405688818995824
+    second: Form_61
+  - first:
+      213: 9006984690351914364
+    second: Form_62
+  - first:
+      213: -5000253472775244695
+    second: Form_63
+  - first:
+      213: 8425633149142220961
+    second: Form_64
+  - first:
+      213: 1152833235117897945
+    second: Form_65
+  - first:
+      213: -3874967313439567362
+    second: Form_66
+  - first:
+      213: 156627389064646729
+    second: Form_67
+  - first:
+      213: -659064576142975299
+    second: Form_68
+  - first:
+      213: -6355296829300893630
+    second: Form_69
+  - first:
+      213: 7631078002878684225
+    second: Form_70
+  - first:
+      213: -4896272388419901871
+    second: Form_71
+  - first:
+      213: 2836075661170159457
+    second: Form_72
+  - first:
+      213: 6833904684903837356
+    second: Form_73
+  - first:
+      213: 296037897201283594
+    second: Form_74
+  - first:
+      213: -2726943824404169037
+    second: Form_75
+  - first:
+      213: 1941950920338529120
+    second: Form_76
+  - first:
+      213: -1231404029427533363
+    second: Form_77
+  - first:
+      213: 6632005583883668339
+    second: Form_78
+  - first:
+      213: 4486747453882071472
+    second: Form_79
+  - first:
+      213: 467080067771571452
+    second: Form_80
+  - first:
+      213: 2119260101250307911
+    second: Form_81
+  - first:
+      213: 5251884447546223988
+    second: Form_82
+  - first:
+      213: 9043037605090987199
+    second: Form_83
+  - first:
+      213: -1796520915632303310
+    second: Form_84
+  - first:
+      213: -4835941767809509280
+    second: Form_85
+  - first:
+      213: -8619137587701567888
+    second: Form_86
+  - first:
+      213: 6128220743230673041
+    second: Form_87
+  - first:
+      213: -8020227259955796832
+    second: Form_88
+  - first:
+      213: 6925450943698996555
+    second: Form_89
+  - first:
+      213: 5814118287299660248
+    second: Form_90
+  - first:
+      213: -6468107504919922070
+    second: Form_91
+  - first:
+      213: 420616218558289222
+    second: Form_92
+  - first:
+      213: 7810667805978306136
+    second: Form_93
+  - first:
+      213: 6663812565204981693
+    second: Form_94
+  - first:
+      213: -6336267601566552435
+    second: Form_95
+  - first:
+      213: 7055343026753686413
+    second: Form_96
+  - first:
+      213: -1825263719203168907
+    second: Form_97
+  - first:
+      213: 7492178458057607178
+    second: Form_98
+  - first:
+      213: -5013821592470836241
+    second: Form_99
+  - first:
+      213: -6140377614553146964
+    second: Form_100
+  - first:
+      213: 6176414966947234357
+    second: Form_101
+  - first:
+      213: -5877124016911325357
+    second: Form_102
+  - first:
+      213: -6916329032766399429
+    second: Form_103
+  - first:
+      213: -4891255049402303014
+    second: Form_104
+  - first:
+      213: 2987746291993573584
+    second: Form_105
+  - first:
+      213: 841348172923830361
+    second: Form_106
+  - first:
+      213: 3407815549318471052
+    second: Form_107
+  - first:
+      213: 534692190503296111
+    second: Form_108
+  - first:
+      213: 1143147806805957951
+    second: Form_109
+  - first:
+      213: -6167527462989418866
+    second: Form_110
+  - first:
+      213: -4382751584570137774
+    second: Form_111
+  - first:
+      213: 6097705962455644511
+    second: Form_112
+  - first:
+      213: 2714878907413348412
+    second: Form_113
+  - first:
+      213: -1957545371211733336
+    second: Form_114
+  - first:
+      213: -2686123419019878642
+    second: Form_115
+  - first:
+      213: -4917228026162138941
+    second: Form_116
+  - first:
+      213: -8156250532946045830
+    second: Form_117
+  - first:
+      213: -3159406471574659218
+    second: Form_118
+  - first:
+      213: 5078260401777807614
+    second: Form_119
+  - first:
+      213: 6061769070764826853
+    second: Form_120
+  - first:
+      213: -4888083091800499510
+    second: Form_121
+  - first:
+      213: 2201721557037447297
+    second: Form_122
+  - first:
+      213: 6333507865844453507
+    second: Form_123
+  - first:
+      213: -451127847507792604
+    second: Form_124
+  - first:
+      213: 2735612895473408891
+    second: Form_125
+  - first:
+      213: -5594663070161373900
+    second: Form_126
+  - first:
+      213: 3909552263267781721
+    second: Form_127
+  - first:
+      213: 8954432497451698940
+    second: Form_128
+  - first:
+      213: -6825845418937213971
+    second: Form_129
+  - first:
+      213: 4858959578976822355
+    second: Form_130
+  - first:
+      213: -6926114475983320797
+    second: Form_131
+  - first:
+      213: 8474042057174832602
+    second: Form_132
+  - first:
+      213: -739959541128528290
+    second: Form_133
+  - first:
+      213: 5581119194907671208
+    second: Form_134
+  - first:
+      213: -4573806066542761964
+    second: Form_135
+  - first:
+      213: 9194437087430593509
+    second: Form_136
+  - first:
+      213: 4882469387707237998
+    second: Form_137
+  - first:
+      213: -3621063912283583133
+    second: Form_138
+  - first:
+      213: 110077530313944740
+    second: Form_139
+  - first:
+      213: -4237832783421083680
+    second: Form_140
+  - first:
+      213: 3666042249744165996
+    second: Form_141
+  - first:
+      213: -278106045447519540
+    second: Form_142
+  - first:
+      213: 181290152020592512
+    second: Form_143
+  - first:
+      213: 7109875545124157537
+    second: Form_144
+  - first:
+      213: 4320179376732570535
+    second: Form_145
+  - first:
+      213: -2788143979186017130
+    second: Form_146
+  - first:
+      213: 2918570942262462601
+    second: Form_147
+  - first:
+      213: -6668377038551718303
+    second: Form_148
+  - first:
+      213: -7949350987253920964
+    second: Form_149
+  - first:
+      213: 4837985102152068234
+    second: Form_150
+  - first:
+      213: 8490918049776183821
+    second: Form_151
+  - first:
+      213: -8190657134523624915
+    second: Form_152
+  - first:
+      213: 5368889331955226704
+    second: Form_153
+  - first:
+      213: -7301684730360593622
+    second: Form_154
+  - first:
+      213: -834975601697691460
+    second: Form_155
+  - first:
+      213: -1250306022471609999
+    second: Form_156
+  - first:
+      213: 2952090917726798834
+    second: Form_157
+  - first:
+      213: -5945866467498762283
+    second: Form_158
+  - first:
+      213: 7787825056929067086
+    second: Form_159
+  - first:
+      213: -1375611117343194058
+    second: Form_160
+  - first:
+      213: 2940309844639878721
+    second: Form_161
+  - first:
+      213: -5189030139448464489
+    second: Form_162
+  - first:
+      213: 271434555968826400
+    second: Form_163
+  - first:
+      213: -8013800377061243918
+    second: Form_164
+  - first:
+      213: 3880909285528867452
+    second: Form_165
+  - first:
+      213: -2660176303098458797
+    second: Form_166
+  - first:
+      213: 1021843286331297380
+    second: Form_167
+  - first:
+      213: 3299756989263426734
+    second: Form_168
+  - first:
+      213: 1798537740290763334
+    second: Form_169
+  - first:
+      213: 3043512115127804891
+    second: Form_170
+  - first:
+      213: 1864626452922312962
+    second: Form_171
+  - first:
+      213: 6288765965607728239
+    second: Form_172
+  - first:
+      213: -7106434438028228864
+    second: Form_173
+  - first:
+      213: -4186700373397322773
+    second: Form_174
+  - first:
+      213: 4965111014426918777
+    second: Form_175
+  - first:
+      213: 7065321410954531431
+    second: Form_176
+  - first:
+      213: 1942390413334216071
+    second: Form_177
+  - first:
+      213: -179977817624801268
+    second: Form_178
+  - first:
+      213: 1635538910493379694
+    second: Form_179
+  - first:
+      213: -1485735778763114269
+    second: Form_180
+  - first:
+      213: -2814190510630583180
+    second: Form_181
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 25
+    textureCompression: 2
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Form_0
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 906
+        width: 24
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee6a8bcd97d50960800000000000000
+      internalID: 7567691821590671079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_1
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 907
+        width: 46
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0451915bf7f9d09c0800000000000000
+      internalID: -3959333126540815040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_2
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 908
+        width: 62
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae922d58654e4aef0800000000000000
+      internalID: -97702231631844886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_3
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 908
+        width: 76
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b894e82e9bb54cc70800000000000000
+      internalID: 8990411610066405771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_4
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 908
+        width: 84
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a221f9b44bd4fa160800000000000000
+      internalID: 7038930179361542698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_5
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 908
+        width: 86
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 998dc7c593bcff740800000000000000
+      internalID: 5188088742979360921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_6
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 852
+        width: 84
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ae06934e081228d0800000000000000
+      internalID: -2872707162766438749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_7
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 852
+        width: 82
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ca4e3915bea8c120800000000000000
+      internalID: 2434387691429579457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_8
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 869
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a696b8a77655bae0800000000000000
+      internalID: -1534225026118150487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_9
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 852
+        width: 82
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32c8ee67f6ef0fa90800000000000000
+      internalID: -7282040842767922141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_10
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 852
+        width: 82
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca0f6f027171876c0800000000000000
+      internalID: -4145538068889800532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_11
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 852
+        width: 82
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e270bcfd87bcb9b70800000000000000
+      internalID: 8906936408066426670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_12
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 852
+        width: 82
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4abc5d6623d4ed5a0800000000000000
+      internalID: -6494668733752685660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_13
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 796
+        width: 82
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6648029e4f3b8220800000000000000
+      internalID: 2489152825742345836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_14
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 796
+        width: 82
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f483317dedd6a8a0800000000000000
+      internalID: -6294099417327500041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_15
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 796
+        width: 82
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 939ffde70e17b11e0800000000000000
+      internalID: -2226060381789357767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_16
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 796
+        width: 82
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ead5e27b4920910b0800000000000000
+      internalID: -5757567810864783954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_17
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 796
+        width: 82
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab0e1009441f6d230800000000000000
+      internalID: 3663380623688589498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_18
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 796
+        width: 82
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 186a31ad236945cb0800000000000000
+      internalID: -4876107351384152447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_19
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 740
+        width: 82
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d65d5812d5d8a6f50800000000000000
+      internalID: 6875463212268377453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_20
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 740
+        width: 82
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32777940f3796ebd0800000000000000
+      internalID: -2601225437844113629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_21
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 740
+        width: 82
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9909c576f2d9b90800000000000000
+      internalID: -7233573305506031167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_22
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 740
+        width: 82
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 206b00373f6d0e3a0800000000000000
+      internalID: -6638069509649287678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_23
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 740
+        width: 82
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc1d46d1efca7f40800000000000000
+      internalID: 5727118445024976074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_24
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 740
+        width: 82
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642a22ff270cbde80800000000000000
+      internalID: -8152711100284886458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_25
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 684
+        width: 82
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 793d1b7395ef6c120800000000000000
+      internalID: 2433912307780277143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_26
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 684
+        width: 82
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97761efe4567e9ce0800000000000000
+      internalID: -1396548727264417927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_27
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 684
+        width: 82
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a9e78e8c715fce0800000000000000
+      internalID: -1372164359802938722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_28
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 684
+        width: 82
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0eaf65ae09751c10800000000000000
+      internalID: 2023656711384968717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_29
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 684
+        width: 82
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9049948145935890800000000000000
+      internalID: -7470463248247471969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_30
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 684
+        width: 82
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e832d07d0af1ceb10800000000000000
+      internalID: 2012017909190960014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_31
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 628
+        width: 82
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42392f277ef7a1e20800000000000000
+      internalID: 3322108307181835044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_32
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 628
+        width: 82
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1ca2b67ad11e1e40800000000000000
+      internalID: 5628956214251662367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_33
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 628
+        width: 82
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546ff5f513e1fc020800000000000000
+      internalID: 2364141526795155013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_34
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 628
+        width: 82
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c578496e70cd9c520800000000000000
+      internalID: 2722949376213550940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_35
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 628
+        width: 82
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23e8f59b84a246f0800000000000000
+      internalID: -701817672492850386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_36
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 628
+        width: 82
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b880c8d1b1ff0270800000000000000
+      internalID: 8219053591122446514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_37
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 572
+        width: 82
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172e1539895582d70800000000000000
+      internalID: 9018552367604425329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_38
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 572
+        width: 82
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fd5e9081ff96a1a0800000000000000
+      internalID: -6798570727875387917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_39
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 572
+        width: 82
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a3841cb0285aa200800000000000000
+      internalID: 192062831734326179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_40
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 572
+        width: 82
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c84de376effe250800000000000000
+      internalID: 5976274949933141038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_41
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 572
+        width: 82
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6f6221396931440800000000000000
+      internalID: 4905429977545504493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_42
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 572
+        width: 82
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69a1364bc89a5690800000000000000
+      internalID: -7612604221292959377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_43
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 516
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ce1526d3c2c1b600800000000000000
+      internalID: 482380781472521927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_44
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 516
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e71c253dd3d1cb260800000000000000
+      internalID: 7114593662714167678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_45
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 516
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fece06829bf9c5ce0800000000000000
+      internalID: -1415080565305971473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_46
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 516
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82445ba780ad1aa10800000000000000
+      internalID: 1919054646189835304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_47
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 513
+        width: 96
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68eb8012f31428e70800000000000000
+      internalID: 9115920335144271494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_48
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 511
+        width: 110
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74ca6291640bf5260800000000000000
+      internalID: 7088578153620614215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_49
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 454
+        width: 122
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2afb3808f83c4bca0800000000000000
+      internalID: -6001957382274170974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_50
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 452
+        width: 132
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 822fcb65eda61c430800000000000000
+      internalID: 3801437063647916584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_51
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 451
+        width: 142
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56cea66d3546b6460800000000000000
+      internalID: 7235987537543228517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_52
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 450
+        width: 85
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aacf2ad4bc2d97030800000000000000
+      internalID: 3493054756625251498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_53
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 450
+        width: 123
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a9731df8f4d00d00800000000000000
+      internalID: 936982888355953058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_54
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 450
+        width: 60
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3758413fb2177d660800000000000000
+      internalID: 7410516145437181299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_55
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 489
+        width: 18
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4471312940f58f1b0800000000000000
+      internalID: -5622639661536831676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_56
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 456
+        width: 82
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d04828d561b9532a0800000000000000
+      internalID: -6758325145439140851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_57
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 449
+        width: 95
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04667f82d8a86f10800000000000000
+      internalID: 2263244435057173516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_58
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 489
+        width: 25
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca9fcd2a3d692340800000000000000
+      internalID: 4839519371230419651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_59
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 459
+        width: 22
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b39cc11c4d9acd0800000000000000
+      internalID: -2546270188424578264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_60
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 448
+        width: 119
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2efe089d9f4c97fc0800000000000000
+      internalID: -3496547058301472798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_61
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 458
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0721377980b25e120800000000000000
+      internalID: 2442405688818995824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_62
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 480
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7dbec5dadc3ffc70800000000000000
+      internalID: 9006984690351914364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_63
+      rect:
+        serializedVersion: 2
+        x: 765
+        y: 473
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 964715085f78b9ab0800000000000000
+      internalID: -5000253472775244695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_64
+      rect:
+        serializedVersion: 2
+        x: 837
+        y: 469
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0c06e45bcdde470800000000000000
+      internalID: 8425633149142220961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_65
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 481
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d8777828bfafff00800000000000000
+      internalID: 1152833235117897945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_66
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 477
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef15f2642c9593ac0800000000000000
+      internalID: -3874967313439567362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_67
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 473
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9409b4fc7c37c2200800000000000000
+      internalID: 156627389064646729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_68
+      rect:
+        serializedVersion: 2
+        x: 761
+        y: 460
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe54f682488ad6f0800000000000000
+      internalID: -659064576142975299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_69
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 462
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2489a5f94337dc7a0800000000000000
+      internalID: -6355296829300893630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_70
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 464
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c91ee230907e960800000000000000
+      internalID: 7631078002878684225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_71
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 456
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156adac4432fc0cb0800000000000000
+      internalID: -4896272388419901871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_72
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 456
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16fad24a9c3cb5720800000000000000
+      internalID: 2836075661170159457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_73
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 453
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae22947a18e6de50800000000000000
+      internalID: 6833904684903837356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_74
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 419
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a027cb626ecbb1400800000000000000
+      internalID: 296037897201283594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_75
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 429
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3beb1f72a03f72ad0800000000000000
+      internalID: -2726943824404169037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_76
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 392
+        width: 129
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06b550ab21233fa10800000000000000
+      internalID: 1941950920338529120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_77
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 405
+        width: 12
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9bcfa3f8c29eee0800000000000000
+      internalID: -1231404029427533363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_78
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 392
+        width: 151
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b0bcfc0fd990c50800000000000000
+      internalID: 6632005583883668339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_79
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 417
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b977899901244e30800000000000000
+      internalID: 4486747453882071472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_80
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 392
+        width: 162
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc9031d8d66b7600800000000000000
+      internalID: 467080067771571452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_81
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 393
+        width: 161
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 747dea175df196d10800000000000000
+      internalID: 2119260101250307911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_82
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 393
+        width: 161
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47d2461541172e840800000000000000
+      internalID: 5251884447546223988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_83
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 404
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc82fd2ac25f7d70800000000000000
+      internalID: 9043037605090987199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_84
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 406
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2335d20eeb97117e0800000000000000
+      internalID: -1796520915632303310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_85
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 421
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0685d37859843ecb0800000000000000
+      internalID: -4835941767809509280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_86
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 405
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ea4d6b70ca26880800000000000000
+      internalID: -8619137587701567888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_87
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 421
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 190d1791c40db0550800000000000000
+      internalID: 6128220743230673041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_88
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 419
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a42e60dccd62b090800000000000000
+      internalID: -8020227259955796832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_89
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 407
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d8290d0f42c1060800000000000000
+      internalID: 6925450943698996555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_90
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 400
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d9499c17c5efa050800000000000000
+      internalID: 5814118287299660248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_91
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 405
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ab5386e7aac36a0800000000000000
+      internalID: -6468107504919922070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_92
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 409
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6455fe5e83456d500800000000000000
+      internalID: 420616218558289222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_93
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 406
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856aae1acf0156c60800000000000000
+      internalID: 7810667805978306136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_94
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 407
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db7d3deb83e9a7c50800000000000000
+      internalID: 6663812565204981693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_95
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 405
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e2fc6ff2e0118a0800000000000000
+      internalID: -6336267601566552435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_96
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 401
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8bce2e1a1d99e160800000000000000
+      internalID: 7055343026753686413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_97
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 348
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d9c7b615c5ba6e0800000000000000
+      internalID: -1825263719203168907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_98
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 348
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a088b52cc9099f760800000000000000
+      internalID: 7492178458057607178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_99
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 348
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feba79573d35b6ab0800000000000000
+      internalID: -5013821592470836241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_100
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 348
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca99cc9b71ff8caa0800000000000000
+      internalID: -6140377614553146964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_101
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 348
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532cb4a30b807b550800000000000000
+      internalID: 6176414966947234357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_102
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 348
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357651f48d2407ea0800000000000000
+      internalID: -5877124016911325357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_103
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 292
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3cdc3493634400a0800000000000000
+      internalID: -6916329032766399429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_104
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 292
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: add3a829275ce1cb0800000000000000
+      internalID: -4891255049402303014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_105
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 292
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8744d3c6b967920800000000000000
+      internalID: 2987746291993573584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_106
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 292
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9508c83a4b11dab00800000000000000
+      internalID: 841348172923830361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_107
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 292
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8d1e2dcf2efa4f20800000000000000
+      internalID: 3407815549318471052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_108
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 292
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6cdf1fd6bb9b6700800000000000000
+      internalID: 534692190503296111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_109
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 236
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d9f66afd64ddf00800000000000000
+      internalID: 1143147806805957951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_110
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 215
+        width: 82
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8eac0a037a886aa0800000000000000
+      internalID: -6167527462989418866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_111
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 236
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253aae697a65d23c0800000000000000
+      internalID: -4382751584570137774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_112
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 236
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5933fc04476f9450800000000000000
+      internalID: 6097705962455644511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_113
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 261
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30c2947bff2da520800000000000000
+      internalID: 2714878907413348412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_114
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 236
+        width: 82
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a6e63d3bd665d4e0800000000000000
+      internalID: -1957545371211733336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_115
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 271
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0f567a6bf8f8bad0800000000000000
+      internalID: -2686123419019878642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_116
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 236
+        width: 82
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c0b20da92f72cbb0800000000000000
+      internalID: -4917228026162138941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_117
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 180
+        width: 82
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7419ac9a5d2fce80800000000000000
+      internalID: -8156250532946045830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_118
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 180
+        width: 82
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6fd8b8ad888724d0800000000000000
+      internalID: -3159406471574659218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_119
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 180
+        width: 82
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef016ecfdea997640800000000000000
+      internalID: 5078260401777807614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_120
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 180
+        width: 82
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0236d6adabf1450800000000000000
+      internalID: 6061769070764826853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_121
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 180
+        width: 82
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca53a0835a0a2cb0800000000000000
+      internalID: -4888083091800499510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_122
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 180
+        width: 82
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188798547161e8e10800000000000000
+      internalID: 2201721557037447297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_123
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 124
+        width: 82
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3801dcdf8d325e750800000000000000
+      internalID: 6333507865844453507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_124
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 124
+        width: 82
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42de205ec954db9f0800000000000000
+      internalID: -451127847507792604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_125
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 124
+        width: 82
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7b9bad3f69d6f520800000000000000
+      internalID: 2735612895473408891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_126
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 124
+        width: 82
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435f8095493cb52b0800000000000000
+      internalID: -5594663070161373900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_127
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 124
+        width: 82
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95c86ead115814630800000000000000
+      internalID: 3909552263267781721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_128
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 124
+        width: 82
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa82dfe9e8844c70800000000000000
+      internalID: 8954432497451698940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_129
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 13
+        width: 82
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb1580a1c9b541a0800000000000000
+      internalID: -6825845418937213971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_130
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 70
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35425e24efd7e6340800000000000000
+      internalID: 4858959578976822355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_131
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 13
+        width: 81
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329c259849f71ef90800000000000000
+      internalID: -6926114475983320797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_132
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 72
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad550a58a58d99570800000000000000
+      internalID: 8474042057174832602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_133
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 68
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e7fd2c7b22bb5f0800000000000000
+      internalID: -739959541128528290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_134
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 80
+        width: 48
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aaf595765e147d40800000000000000
+      internalID: 5581119194907671208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_135
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 88
+        width: 41
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41821349d939680c0800000000000000
+      internalID: -4573806066542761964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_136
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 72
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb4af911d3399f70800000000000000
+      internalID: 9194437087430593509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_137
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 72
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6642092a0402c340800000000000000
+      internalID: 4882469387707237998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_138
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 72
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36dc9579e856fbdc0800000000000000
+      internalID: -3621063912283583133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_139
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 87
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae6d1c3ee2178100800000000000000
+      internalID: 110077530313944740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_140
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 77
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef6ea659813035c0800000000000000
+      internalID: -4237832783421083680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_141
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 70
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c239ba00660e230800000000000000
+      internalID: 3666042249744165996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_142
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 13
+        width: 79
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2463f6608f32cf0800000000000000
+      internalID: -278106045447519540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_143
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 74
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087c678ce62148200800000000000000
+      internalID: 181290152020592512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_144
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 69
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 168bc58732a5ba260800000000000000
+      internalID: 7109875545124157537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_145
+      rect:
+        serializedVersion: 2
+        x: 380
+        y: 72
+        width: 50
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a30d1cf04c54fb30800000000000000
+      internalID: 4320179376732570535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_146
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 74
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69c29f9b2d58e49d0800000000000000
+      internalID: -2788143979186017130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_147
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 88
+        width: 39
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988c4590fc8d08820800000000000000
+      internalID: 2918570942262462601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_148
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 72
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 166e0ccf96a2573a0800000000000000
+      internalID: -6668377038551718303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_149
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 68
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b44d1056b3ea190800000000000000
+      internalID: -7949350987253920964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_150
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 86
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ce76251d9f32340800000000000000
+      internalID: 4837985102152068234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_151
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 70
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0aacddbafcc5d570800000000000000
+      internalID: 8490918049776183821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_152
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 77
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2253bb6bb0f45e80800000000000000
+      internalID: -8190657134523624915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_153
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 70
+        width: 21
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 058539dd660228a40800000000000000
+      internalID: 5368889331955226704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_154
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 15
+        width: 79
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2386f87c643baa90800000000000000
+      internalID: -7301684730360593622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_155
+      rect:
+        serializedVersion: 2
+        x: 526
+        y: 74
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb8e0b83d129964f0800000000000000
+      internalID: -834975601697691460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_156
+      rect:
+        serializedVersion: 2
+        x: 541
+        y: 69
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1715c060c4506aee0800000000000000
+      internalID: -1250306022471609999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_157
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 88
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f343cf7c0fe7f820800000000000000
+      internalID: 2952090917726798834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_158
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 74
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df54da43f90c7da0800000000000000
+      internalID: -5945866467498762283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_159
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 81
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e40b42ba0a9e31c60800000000000000
+      internalID: 7787825056929067086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_160
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 83
+        width: 29
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6344ea12af8d8ece0800000000000000
+      internalID: -1375611117343194058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_161
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 68
+        width: 29
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e085ba9341ec820800000000000000
+      internalID: 2940309844639878721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_162
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 76
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79be061b49cdcf7b0800000000000000
+      internalID: -5189030139448464489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_163
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 68
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02ca9406a4454c300800000000000000
+      internalID: 271434555968826400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_164
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 70
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f38f58140349c090800000000000000
+      internalID: -8013800377061243918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_165
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 81
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c729679ee62cbd530800000000000000
+      internalID: 3880909285528867452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_166
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 80
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d87ed1fb7251bd0800000000000000
+      internalID: -2660176303098458797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_167
+      rect:
+        serializedVersion: 2
+        x: 688
+        y: 74
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46e05e11e015e2e00800000000000000
+      internalID: 1021843286331297380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_168
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 71
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea4b826bf771bcd20800000000000000
+      internalID: 3299756989263426734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_169
+      rect:
+        serializedVersion: 2
+        x: 698
+        y: 73
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a2a25bb80b5f810800000000000000
+      internalID: 1798537740290763334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_170
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 69
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd36acbb42abc3a20800000000000000
+      internalID: 3043512115127804891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_171
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 68
+        width: 45
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2092b3531eb70e910800000000000000
+      internalID: 1864626452922312962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_172
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 68
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f647d9f835f264750800000000000000
+      internalID: 6288765965607728239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_173
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 71
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00789b5b78fd06d90800000000000000
+      internalID: -7106434438028228864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_174
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 77
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be348a6413ad5e5c0800000000000000
+      internalID: -4186700373397322773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_175
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 75
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97fbb4d492e97e440800000000000000
+      internalID: 4965111014426918777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_176
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 71
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76218ebb3601d0260800000000000000
+      internalID: 7065321410954531431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_177
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 79
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78df8e92ac1c4fa10800000000000000
+      internalID: 1942390413334216071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_178
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 69
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c001601e027908df0800000000000000
+      internalID: -179977817624801268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_179
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 68
+        width: 63
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6c894049f992b610800000000000000
+      internalID: 1635538910493379694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_180
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 68
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e87cb45e2b916be0800000000000000
+      internalID: -1485735778763114269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Form_181
+      rect:
+        serializedVersion: 2
+        x: 918
+        y: 71
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474c69b04acf1f8d0800000000000000
+      internalID: -2814190510630583180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Form_0: 7567691821590671079
+      Form_1: -3959333126540815040
+      Form_10: -4145538068889800532
+      Form_100: -6140377614553146964
+      Form_101: 6176414966947234357
+      Form_102: -5877124016911325357
+      Form_103: -6916329032766399429
+      Form_104: -4891255049402303014
+      Form_105: 2987746291993573584
+      Form_106: 841348172923830361
+      Form_107: 3407815549318471052
+      Form_108: 534692190503296111
+      Form_109: 1143147806805957951
+      Form_11: 8906936408066426670
+      Form_110: -6167527462989418866
+      Form_111: -4382751584570137774
+      Form_112: 6097705962455644511
+      Form_113: 2714878907413348412
+      Form_114: -1957545371211733336
+      Form_115: -2686123419019878642
+      Form_116: -4917228026162138941
+      Form_117: -8156250532946045830
+      Form_118: -3159406471574659218
+      Form_119: 5078260401777807614
+      Form_12: -6494668733752685660
+      Form_120: 6061769070764826853
+      Form_121: -4888083091800499510
+      Form_122: 2201721557037447297
+      Form_123: 6333507865844453507
+      Form_124: -451127847507792604
+      Form_125: 2735612895473408891
+      Form_126: -5594663070161373900
+      Form_127: 3909552263267781721
+      Form_128: 8954432497451698940
+      Form_129: -6825845418937213971
+      Form_13: 2489152825742345836
+      Form_130: 4858959578976822355
+      Form_131: -6926114475983320797
+      Form_132: 8474042057174832602
+      Form_133: -739959541128528290
+      Form_134: 5581119194907671208
+      Form_135: -4573806066542761964
+      Form_136: 9194437087430593509
+      Form_137: 4882469387707237998
+      Form_138: -3621063912283583133
+      Form_139: 110077530313944740
+      Form_14: -6294099417327500041
+      Form_140: -4237832783421083680
+      Form_141: 3666042249744165996
+      Form_142: -278106045447519540
+      Form_143: 181290152020592512
+      Form_144: 7109875545124157537
+      Form_145: 4320179376732570535
+      Form_146: -2788143979186017130
+      Form_147: 2918570942262462601
+      Form_148: -6668377038551718303
+      Form_149: -7949350987253920964
+      Form_15: -2226060381789357767
+      Form_150: 4837985102152068234
+      Form_151: 8490918049776183821
+      Form_152: -8190657134523624915
+      Form_153: 5368889331955226704
+      Form_154: -7301684730360593622
+      Form_155: -834975601697691460
+      Form_156: -1250306022471609999
+      Form_157: 2952090917726798834
+      Form_158: -5945866467498762283
+      Form_159: 7787825056929067086
+      Form_16: -5757567810864783954
+      Form_160: -1375611117343194058
+      Form_161: 2940309844639878721
+      Form_162: -5189030139448464489
+      Form_163: 271434555968826400
+      Form_164: -8013800377061243918
+      Form_165: 3880909285528867452
+      Form_166: -2660176303098458797
+      Form_167: 1021843286331297380
+      Form_168: 3299756989263426734
+      Form_169: 1798537740290763334
+      Form_17: 3663380623688589498
+      Form_170: 3043512115127804891
+      Form_171: 1864626452922312962
+      Form_172: 6288765965607728239
+      Form_173: -7106434438028228864
+      Form_174: -4186700373397322773
+      Form_175: 4965111014426918777
+      Form_176: 7065321410954531431
+      Form_177: 1942390413334216071
+      Form_178: -179977817624801268
+      Form_179: 1635538910493379694
+      Form_18: -4876107351384152447
+      Form_180: -1485735778763114269
+      Form_181: -2814190510630583180
+      Form_19: 6875463212268377453
+      Form_2: -97702231631844886
+      Form_20: -2601225437844113629
+      Form_21: -7233573305506031167
+      Form_22: -6638069509649287678
+      Form_23: 5727118445024976074
+      Form_24: -8152711100284886458
+      Form_25: 2433912307780277143
+      Form_26: -1396548727264417927
+      Form_27: -1372164359802938722
+      Form_28: 2023656711384968717
+      Form_29: -7470463248247471969
+      Form_3: 8990411610066405771
+      Form_30: 2012017909190960014
+      Form_31: 3322108307181835044
+      Form_32: 5628956214251662367
+      Form_33: 2364141526795155013
+      Form_34: 2722949376213550940
+      Form_35: -701817672492850386
+      Form_36: 8219053591122446514
+      Form_37: 9018552367604425329
+      Form_38: -6798570727875387917
+      Form_39: 192062831734326179
+      Form_4: 7038930179361542698
+      Form_40: 5976274949933141038
+      Form_41: 4905429977545504493
+      Form_42: -7612604221292959377
+      Form_43: 482380781472521927
+      Form_44: 7114593662714167678
+      Form_45: -1415080565305971473
+      Form_46: 1919054646189835304
+      Form_47: 9115920335144271494
+      Form_48: 7088578153620614215
+      Form_49: -6001957382274170974
+      Form_5: 5188088742979360921
+      Form_50: 3801437063647916584
+      Form_51: 7235987537543228517
+      Form_52: 3493054756625251498
+      Form_53: 936982888355953058
+      Form_54: 7410516145437181299
+      Form_55: -5622639661536831676
+      Form_56: -6758325145439140851
+      Form_57: 2263244435057173516
+      Form_58: 4839519371230419651
+      Form_59: -2546270188424578264
+      Form_6: -2872707162766438749
+      Form_60: -3496547058301472798
+      Form_61: 2442405688818995824
+      Form_62: 9006984690351914364
+      Form_63: -5000253472775244695
+      Form_64: 8425633149142220961
+      Form_65: 1152833235117897945
+      Form_66: -3874967313439567362
+      Form_67: 156627389064646729
+      Form_68: -659064576142975299
+      Form_69: -6355296829300893630
+      Form_7: 2434387691429579457
+      Form_70: 7631078002878684225
+      Form_71: -4896272388419901871
+      Form_72: 2836075661170159457
+      Form_73: 6833904684903837356
+      Form_74: 296037897201283594
+      Form_75: -2726943824404169037
+      Form_76: 1941950920338529120
+      Form_77: -1231404029427533363
+      Form_78: 6632005583883668339
+      Form_79: 4486747453882071472
+      Form_8: -1534225026118150487
+      Form_80: 467080067771571452
+      Form_81: 2119260101250307911
+      Form_82: 5251884447546223988
+      Form_83: 9043037605090987199
+      Form_84: -1796520915632303310
+      Form_85: -4835941767809509280
+      Form_86: -8619137587701567888
+      Form_87: 6128220743230673041
+      Form_88: -8020227259955796832
+      Form_89: 6925450943698996555
+      Form_9: -7282040842767922141
+      Form_90: 5814118287299660248
+      Form_91: -6468107504919922070
+      Form_92: 420616218558289222
+      Form_93: 7810667805978306136
+      Form_94: 6663812565204981693
+      Form_95: -6336267601566552435
+      Form_96: 7055343026753686413
+      Form_97: -1825263719203168907
+      Form_98: 7492178458057607178
+      Form_99: -5013821592470836241
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

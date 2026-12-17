@@ -1,0 +1,663 @@
+fileFormatVersion: 2
+guid: 7d5ae006c97fab64c94e330471d7136c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1341090406375734871
+    second: Hoop_0
+  - first:
+      213: 2662384165034553781
+    second: Hoop_1
+  - first:
+      213: -7640417796101528469
+    second: Hoop_2
+  - first:
+      213: -3628861591314101717
+    second: Hoop_3
+  - first:
+      213: -5243792233180082896
+    second: Hoop_4
+  - first:
+      213: -2815004637857962171
+    second: Hoop_5
+  - first:
+      213: 493849547925088060
+    second: Hoop_6
+  - first:
+      213: -535409014588814955
+    second: Hoop_7
+  - first:
+      213: -1705676562555593577
+    second: Hoop_8
+  - first:
+      213: -2899362119226648002
+    second: Hoop_9
+  - first:
+      213: 210686266408592268
+    second: Hoop_10
+  - first:
+      213: -1194292827293625818
+    second: Hoop_11
+  - first:
+      213: -3805572383478644496
+    second: Hoop_12
+  - first:
+      213: 5820812685141106849
+    second: Hoop_13
+  - first:
+      213: 6447381287992533114
+    second: Hoop_14
+  - first:
+      213: -645099179667131399
+    second: Hoop_15
+  - first:
+      213: 2919355679475009387
+    second: Hoop_16
+  - first:
+      213: -8431729682729253912
+    second: Hoop_17
+  - first:
+      213: -453337301100904514
+    second: Hoop_18
+  - first:
+      213: 3599864860810954458
+    second: Hoop_19
+  - first:
+      213: -1307939500943267966
+    second: Hoop_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Hoop_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 84
+        width: 35
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a14a4c716d736de0800000000000000
+      internalID: -1341090406375734871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoop_1
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 70
+        width: 33
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b1728cca40b2f420800000000000000
+      internalID: 2662384165034553781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoop_2
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 84
+        width: 35
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b64abcfbe78c7f590800000000000000
+      internalID: -7640417796101528469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoop_3
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 70
+        width: 33
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a0aa6fb91b3adc0800000000000000
+      internalID: -3628861591314101717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoop_4
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 84
+        width: 35
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d49592fbe4a37b0800000000000000
+      internalID: -5243792233180082896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoop_5
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 71
+        width: 33
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 547266742381fe8d0800000000000000
+      internalID: -2815004637857962171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoop_6
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 57
+        width: 33
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c37ef8c1c818ad600800000000000000
+      internalID: 493849547925088060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoop_7
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 57
+        width: 31
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59944e38658d198f0800000000000000
+      internalID: -535409014588814955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoop_8
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 57
+        width: 31
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c1a2314383458e0800000000000000
+      internalID: -1705676562555593577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoop_9
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 43
+        width: 31
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a9548938563c7d0800000000000000
+      internalID: -2899362119226648002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoop_10
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 43
+        width: 31
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8366540b028ce200800000000000000
+      internalID: 210686266408592268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoop_11
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 43
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 622dd5f40050d6fe0800000000000000
+      internalID: -1194292827293625818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoop_12
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 29
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f008bb7414ef2bc0800000000000000
+      internalID: -3805572383478644496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoop_13
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 29
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a06ce11c4ea7c050800000000000000
+      internalID: 5820812685141106849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoop_14
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 29
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a70ab4a2f13b97950800000000000000
+      internalID: 6447381287992533114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoop_15
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 15
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f37b07c6b52c07f0800000000000000
+      internalID: -645099179667131399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoop_16
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 15
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b678028e582a38820800000000000000
+      internalID: 2919355679475009387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoop_17
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 15
+        width: 27
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e34ecad68a7cfa80800000000000000
+      internalID: -8431729682729253912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoop_18
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 2
+        width: 23
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf3274602c65b9f0800000000000000
+      internalID: -453337301100904514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoop_19
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 3
+        width: 17
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad64c0c940a45f130800000000000000
+      internalID: 3599864860810954458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Hoop_20
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 4
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 287239224f349dde0800000000000000
+      internalID: -1307939500943267966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Hoop_0: -1341090406375734871
+      Hoop_1: 2662384165034553781
+      Hoop_10: 210686266408592268
+      Hoop_11: -1194292827293625818
+      Hoop_12: -3805572383478644496
+      Hoop_13: 5820812685141106849
+      Hoop_14: 6447381287992533114
+      Hoop_15: -645099179667131399
+      Hoop_16: 2919355679475009387
+      Hoop_17: -8431729682729253912
+      Hoop_18: -453337301100904514
+      Hoop_19: 3599864860810954458
+      Hoop_2: -7640417796101528469
+      Hoop_20: -1307939500943267966
+      Hoop_3: -3628861591314101717
+      Hoop_4: -5243792233180082896
+      Hoop_5: -2815004637857962171
+      Hoop_6: 493849547925088060
+      Hoop_7: -535409014588814955
+      Hoop_8: -1705676562555593577
+      Hoop_9: -2899362119226648002
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
